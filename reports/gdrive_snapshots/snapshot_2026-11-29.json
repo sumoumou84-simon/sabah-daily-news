@@ -1,0 +1,307 @@
+{
+  "snapshot_id": "gdrive_snap_2026-11-29_a8ea0585",
+  "target_date": "2026-11-29",
+  "source_file_name": "西门看看网每日新闻_2026-11-29.md",
+  "source_file_id": "1m5YAhB6eLCLwHkXQsGB0EPhY6iNrVRXDfoAUGfySp_w",
+  "read_timestamp": "2026-11-29T05:50:04.699089+08:00",
+  "total_stories_found": 16,
+  "news_stories_count": 14,
+  "event_stories_count": 2,
+  "markdown_sha256": "a8ea0585c6d15f338e5d7389964b6edf42908252bcb7ba75fadc878bc1a42ade",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "沙巴东海岸大停电进入第四天，逾 15 万用户受影响",
+      "body": "自 11 月 26 日早上 6 时 04 分起，Ranau 一座输电塔因地面移动与持续豪雨倒塌，导致两条输电线路受损，沙巴东海岸八个县区停电，包括山打根、斗湖、拿笃、仙本那、古纳、比鲁兰、特鲁必与京那巴登岸，影响逾 15 万名用户。Sabah Electricity 以当地发电站独立供电与轮流供电方式维持系统稳定。沙巴首长 Hajiji Noor 表示，全网恢复目标为 12 月 2 日。山打根国会议员 Vivian Wong 促请州政府与 Sabah Electricity 交代事故原因并提出长远改善方案。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express",
+        "Malay Mail",
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 沙巴东海岸大停电进入第四天，逾 15 万用户受影响",
+      "title_bm": "沙巴东海岸大停电进入第四天，逾 15 万用户受影响",
+      "body_bm": "自 11 月 26 日早上 6 时 04 分起，Ranau 一座输电塔因地面移动与持续豪雨倒塌，导致两条输电线路受损，沙巴东海岸八个县区停电，包括山打根、斗湖、拿笃、仙本那、古纳、比鲁兰、特鲁必与京那巴登岸，影响逾 15 万名用户。Sabah Electricity 以当地发电站独立供电与轮流供电方式维持系统稳定。沙巴首长 Hajiji Noor 表示，全网恢复目标为 12 月 2 日。山打根国会议员 Vivian Wong 促请州政府与 Sabah Electricity 交代事故原因并提出长远改善方案。"
+    },
+    {
+      "index": 2,
+      "title": "沙巴三县水灾，842 人疏散至临时疏散中心",
+      "body": "沙巴州灾难管理委员会表示，截至 11 月 28 日晚上 8 时，沙巴共有 842 人因水灾被疏散，涉及 291 户家庭，来自 Beaufort、Sook 与 Nabawan 三个县九个村，安置在四个临时疏散中心。水灾由自 11 月 26 日起持续豪雨引发。尽管东海岸停电与部分地区水灾，沙巴 SPM 考生仍如期应考。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Bernama",
+        "Sinar Harian"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 沙巴三县水灾，842 人疏散至临时疏散中心",
+      "title_bm": "沙巴三县水灾，842 人疏散至临时疏散中心",
+      "body_bm": "沙巴州灾难管理委员会表示，截至 11 月 28 日晚上 8 时，沙巴共有 842 人因水灾被疏散，涉及 291 户家庭，来自 Beaufort、Sook 与 Nabawan 三个县九个村，安置在四个临时疏散中心。水灾由自 11 月 26 日起持续豪雨引发。尽管东海岸停电与部分地区水灾，沙巴 SPM 考生仍如期应考。"
+    },
+    {
+      "index": 3,
+      "title": "移民局全沙扫荡，15 场行动逮捕 122 名非法移民",
+      "body": "沙巴移民局表示，于 11 月 20 日至 26 日期间在全州多个策略性地点展开 15 场取缔行动，共检查 333 人，逮捕 122 名非法移民。行动旨在严厉打击偷渡及遏止滝用移民局便利的行为。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "星洲日报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 移民局全沙扫荡，15 场行动逮捕 122 名非法移民",
+      "title_bm": "移民局全沙扫荡，15 场行动逮捕 122 名非法移民",
+      "body_bm": "沙巴移民局表示，于 11 月 20 日至 26 日期间在全州多个策略性地点展开 15 场取缔行动，共检查 333 人，逮捕 122 名非法移民。行动旨在严厉打击偷渡及遏止滝用移民局便利的行为。"
+    },
+    {
+      "index": 4,
+      "title": "安华促加快抢修，优先保障 SPM 考生与重要设施",
+      "body": "首相 Anwar Ibrahim 促请 Sabah Electricity 加快抢修 Ranau 倒塌输电塔的工作，优先为学校、考试中心及重要公共设施提供临时电供。沙巴东海岸八个县区因电塔倒塌而电供中断，当局正以分阶段恢复与轮流供电方式应对。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 安华促加快抢修，优先保障 SPM 考生与重要设施",
+      "title_bm": "安华促加快抢修，优先保障 SPM 考生与重要设施",
+      "body_bm": "首相 Anwar Ibrahim 促请 Sabah Electricity 加快抢修 Ranau 倒塌输电塔的工作，优先为学校、考试中心及重要公共设施提供临时电供。沙巴东海岸八个县区因电塔倒塌而电供中断，当局正以分阶段恢复与轮流供电方式应对。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴政府大幅增加教育拨款，首长强调改善民祉",
+      "body": "沙巴首长 Hajiji Noor 表示，州政府今年大幅增加拨予教育及人力资本发展的拨款，彰显州政府落实改善沙巴人民福祉的承诺，确保沙巴民众能持续进步及享受发展成果。州政府今年也拨出 9000 万令吉援助州内各源流学校及宗教团体，比去年增加 2000 万令吉。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "星洲日报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴政府大幅增加教育拨款，首长强调改善民祉",
+      "title_bm": "沙巴政府大幅增加教育拨款，首长强调改善民祉",
+      "body_bm": "沙巴首长 Hajiji Noor 表示，州政府今年大幅增加拨予教育及人力资本发展的拨款，彰显州政府落实改善沙巴人民福祉的承诺，确保沙巴民众能持续进步及享受发展成果。州政府今年也拨出 9000 万令吉援助州内各源流学校及宗教团体，比去年增加 2000 万令吉。"
+    },
+    {
+      "index": 6,
+      "title": "MySiren 今日全国同步测试，民众受促勿惊慌",
+      "body": "国家预警系统 MySiren 于今日 11 月 29 日上午 10 时 10 分至 10 时 30 分在全国同步测试，以评估系统在紧急情况下向手机快速发送警报通知的能力，并让民众熟悉警报声响。通讯及多媒体委员会表示，测试透过 4G 与 5G 网络进行，不耗用手机数据，涵盖恶劣天气、水灾、海啸等情况。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Bernama",
+        "南洋商报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. MySiren 今日全国同步测试，民众受促勿惊慌",
+      "title_bm": "MySiren 今日全国同步测试，民众受促勿惊慌",
+      "body_bm": "国家预警系统 MySiren 于今日 11 月 29 日上午 10 时 10 分至 10 时 30 分在全国同步测试，以评估系统在紧急情况下向手机快速发送警报通知的能力，并让民众熟悉警报声响。通讯及多媒体委员会表示，测试透过 4G 与 5G 网络进行，不耗用手机数据，涵盖恶劣天气、水灾、海啸等情况。"
+    },
+    {
+      "index": 7,
+      "title": "吉隆坡突发水灾，司机受困车内获救，另一辆车被冲入河中",
+      "body": "吉隆坡发生突发水灾，一名司机受困车内获救，另一辆车辆被冲入河中。当局提醒民众在强降雨期间避免前往低洼与水灾高风险路段，并留意气象局与灾难管理委员会通告。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 吉隆坡突发水灾，司机受困车内获救，另一辆车被冲入河中",
+      "title_bm": "吉隆坡突发水灾，司机受困车内获救，另一辆车被冲入河中",
+      "body_bm": "吉隆坡发生突发水灾，一名司机受困车内获救，另一辆车辆被冲入河中。当局提醒民众在强降雨期间避免前往低洼与水灾高风险路段，并留意气象局与灾难管理委员会通告。"
+    },
+    {
+      "index": 8,
+      "title": "公正党拒绝不在沙巴上阵呼吁，强调沙砂情况不同",
+      "body": "沙巴公正党拒绝沙巴立新党主席 Jeffrey Kitingan 要求沙巴公正党在来届大选不在沙巴上阵的呼吁，强调沙巴与砂拉越的情况不同，不能相提并论。有关表态在 11 月 27 日作出。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "星洲日报",
+        "Sinar Harian"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 公正党拒绝不在沙巴上阵呼吁，强调沙砂情况不同",
+      "title_bm": "公正党拒绝不在沙巴上阵呼吁，强调沙砂情况不同",
+      "body_bm": "沙巴公正党拒绝沙巴立新党主席 Jeffrey Kitingan 要求沙巴公正党在来届大选不在沙巴上阵的呼吁，强调沙巴与砂拉越的情况不同，不能相提并论。有关表态在 11 月 27 日作出。"
+    },
+    {
+      "index": 9,
+      "title": "军方设施贩毒案受国会关注，涉案交易总值 1 亿 5600 万令吉",
+      "body": "国会被告知，一个涉嫌利用沙巴军方航空设施的贩毒集团已运作多年，警方情报指过往交易涉及约 3 公吨毒品，总值 1 亿 5600 万令吉。警方早前已逮捕多名涉案者，案件持续调查中。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "AsiaOne"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 军方设施贩毒案受国会关注，涉案交易总值 1 亿 5600 万令吉",
+      "title_bm": "军方设施贩毒案受国会关注，涉案交易总值 1 亿 5600 万令吉",
+      "body_bm": "国会被告知，一个涉嫌利用沙巴军方航空设施的贩毒集团已运作多年，警方情报指过往交易涉及约 3 公吨毒品，总值 1 亿 5600 万令吉。警方早前已逮捕多名涉案者，案件持续调查中。"
+    },
+    {
+      "index": 10,
+      "title": "澳洲 3 比 1 击败大马，大马无缘苏丹阿兹兰沙杯冠军",
+      "body": "在 Ipoh 举行的第 32 届苏丹阿兹兰沙杯钩球赛决赛中，大马男子钩球队 Speedy Tigers 以 1 比 3 不敌澳洲，无缘冠军。大马早前在循环赛末轮逼和巴基斯坦，凭净胜球优势闯入决赛。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sinar Harian",
+        "Utusan Malaysia"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 澳洲 3 比 1 击败大马，大马无缘苏丹阿兹兰沙杯冠军",
+      "title_bm": "澳洲 3 比 1 击败大马，大马无缘苏丹阿兹兰沙杯冠军",
+      "body_bm": "在 Ipoh 举行的第 32 届苏丹阿兹兰沙杯钩球赛决赛中，大马男子钩球队 Speedy Tigers 以 1 比 3 不敌澳洲，无缘冠军。大马早前在循环赛末轮逼和巴基斯坦，凭净胜球优势闯入决赛。"
+    },
+    {
+      "index": 11,
+      "title": "大马女足曲棍球出战亚洲冠军杯，迎战日本争取佳绩",
+      "body": "大马女子曲棍球队 Speedy Tigresses 在印度 Bhopal 举行的女子亚洲冠军杯中出战日本，争取佳绩。球队此前在半决赛不敌印度，无缘决赛，接下来将争取季军。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sinar Harian"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 大马女足曲棍球出战亚洲冠军杯，迎战日本争取佳绩",
+      "title_bm": "大马女足曲棍球出战亚洲冠军杯，迎战日本争取佳绩",
+      "body_bm": "大马女子曲棍球队 Speedy Tigresses 在印度 Bhopal 举行的女子亚洲冠军杯中出战日本，争取佳绩。球队此前在半决赛不敌印度，无缘决赛，接下来将争取季军。"
+    },
+    {
+      "index": 12,
+      "title": "TNB Thunderstars 夺得 2026 年马来西亚曲棍球联赛冠军",
+      "body": "TNB Thunderstars 在 2026 年马来西亚曲棍球联赛中夺得冠军，为本赛季写下佳绩。有关成绩在联赛收官阶段确认。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sinar Harian"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. TNB Thunderstars 夺得 2026 年马来西亚曲棍球联赛冠军",
+      "title_bm": "TNB Thunderstars 夺得 2026 年马来西亚曲棍球联赛冠军",
+      "body_bm": "TNB Thunderstars 在 2026 年马来西亚曲棍球联赛中夺得冠军，为本赛季写下佳绩。有关成绩在联赛收官阶段确认。"
+    },
+    {
+      "index": 13,
+      "title": "全国东北季风防灾准备加强，NADMA 动员逾 10 万人",
+      "body": "配合 2026/2027 年东北季风，NADMA 已动员近 102,000 名人员与 40,000 件行动资产，应对水灾等灾害。沙巴、吉隆坡等多地近日已出现强降雨与水灾，民众受促留意官方通告。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 全国东北季风防灾准备加强，NADMA 动员逾 10 万人",
+      "title_bm": "全国东北季风防灾准备加强，NADMA 动员逾 10 万人",
+      "body_bm": "配合 2026/2027 年东北季风，NADMA 已动员近 102,000 名人员与 40,000 件行动资产，应对水灾等灾害。沙巴、吉隆坡等多地近日已出现强降雨与水灾，民众受促留意官方通告。"
+    },
+    {
+      "index": 14,
+      "title": "男子辞职卖袋装仁当，九年创下 3000 万令吉生意",
+      "body": "一名男子辞职创业售卖袋装仁当，九年后生意额达 3000 万令吉。有关创业故事在 11 月 28 日受到关注，反映本地美食品牌透过包装与线上销售开拓市场。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Sinar Daily"
+      ],
+      "source_urls": [],
+      "date": "2026-11-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 男子辞职卖袋装仁当，九年创下 3000 万令吉生意",
+      "title_bm": "男子辞职卖袋装仁当，九年创下 3000 万令吉生意",
+      "body_bm": "一名男子辞职创业售卖袋装仁当，九年后生意额达 3000 万令吉。有关创业故事在 11 月 28 日受到关注，反映本地美食品牌透过包装与线上销售开拓市场。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Karnival CIMIC 2026",
+      "body": "军事资产演示、Kawad Senyap 无声操表演、军乐队表演、Boat Ride 乘船体验、展览、演唱会、售卖摊位、幸运抽奖及 Sandakan Navy Fleet Run 2026",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Markas Wilayah Laut 2 【活动目的与亮点】拉近军民关系，让民众近距离了解海军资产与任务。现场有军事演示、无声操与军乐队表演，还有乘船体验、展览、演唱会与幸运抽奖，适合一家大小参与。 【参与与咨询方式】门票与报名细节暂未公布，请留意 Markas Wilayah Laut 2 官方 Facebook 专页最新公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-05",
+      "is_event": true,
+      "event_metadata": {
+        "time": "8:00 AM 至 10:00 PM",
+        "location": "山打根 Pangkalan TLDM Sandakan",
+        "organizer": "Markas Wilayah Laut 2 【活动目的与亮点】拉近军民关系，让民众近距离了解海军资产与任务。现场有军事演示、无声操与军乐队表演，还有乘船体验、展览、演唱会与幸运抽奖，适合一家大小参与。 【参与与咨询方式】门票与报名细节暂未公布，请留意 Markas Wilayah Laut 2 官方 Facebook 专页最新公布",
+        "tel": "",
+        "end_date": "2026-12-06",
+        "raw_date_str": "2026-12-05 至 2026-12-06"
+      },
+      "raw_header": "### Karnival CIMIC 2026",
+      "title_bm": "Karnival CIMIC 2026",
+      "body_bm": "军事资产演示、Kawad Senyap 无声操表演、军乐队表演、Boat Ride 乘船体验、展览、演唱会、售卖摊位、幸运抽奖及 Sandakan Navy Fleet Run 2026"
+    },
+    {
+      "index": 16,
+      "title": "Sandakan Meow Run 2026",
+      "body": "以猫咪为主题的休闲跑活动，详情以主办方公布为准",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】推广健康生活与社区交流，以轻松有趣的猫咪主题吸引跑步爱好者与家庭参与。现场细节以主办方最新公布为准。 【参与与咨询方式】报名与收费细节暂未公布，请留意主办方官方公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": true,
+      "event_metadata": {
+        "time": "暂未公布",
+        "location": "山打根，集合地点暂未公布",
+        "organizer": "暂未公布 【活动目的与亮点】推广健康生活与社区交流，以轻松有趣的猫咪主题吸引跑步爱好者与家庭参与。现场细节以主办方最新公布为准。 【参与与咨询方式】报名与收费细节暂未公布，请留意主办方官方公布",
+        "tel": "",
+        "end_date": "2026-12-12",
+        "raw_date_str": "2026-12-06"
+      },
+      "raw_header": "### Sandakan Meow Run 2026",
+      "title_bm": "Sandakan Meow Run 2026",
+      "body_bm": "以猫咪为主题的休闲跑活动，详情以主办方公布为准"
+    }
+  ]
+}
