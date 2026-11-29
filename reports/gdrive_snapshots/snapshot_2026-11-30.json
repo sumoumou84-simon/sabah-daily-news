@@ -1,0 +1,301 @@
+{
+  "snapshot_id": "gdrive_snap_2026-11-30_0df4a941",
+  "target_date": "2026-11-30",
+  "source_file_name": "西门看看网每日新闻_2026-11-30.md",
+  "source_file_id": "1wrLAQKetPlzSy1ydGyhygNgks9_Yw7IvpGtY4woZnMM",
+  "read_timestamp": "2026-11-30T05:50:09.156712+08:00",
+  "total_stories_found": 16,
+  "news_stories_count": 14,
+  "event_stories_count": 2,
+  "markdown_sha256": "0df4a94110b40e39ff76e51a21fb67a57d73bd5297b81f35bc5cc1c0bc1e73d8",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "东海岸大停电进入第五天，抢修提前见效",
+      "body": "沙巴电力公司指出，东海岸供电自11月29日傍晚起逐步恢复，比原定目标提前。兰瑙应急抢修塔已完成，输电恢复工作随即展开。截至29日晚，比鲁兰、特鲁必和京那巴当岸全面恢复，山打根、斗湖和拿笃仍在逐步恢复中。27组流动发电机已在七个受影响县投入运作。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 东海岸大停电进入第五天，抢修提前见效",
+      "title_bm": "东海岸大停电进入第五天，抢修提前见效",
+      "body_bm": "沙巴电力公司指出，东海岸供电自11月29日傍晚起逐步恢复，比原定目标提前。兰瑙应急抢修塔已完成，输电恢复工作随即展开。截至29日晚，比鲁兰、特鲁必和京那巴当岸全面恢复，山打根、斗湖和拿笃仍在逐步恢复中。27组流动发电机已在七个受影响县投入运作。"
+    },
+    {
+      "index": 2,
+      "title": "山打根州议员拜会沙巴电力公司，反映居民商家困难",
+      "body": "针对东海岸包括山打根面对电供中断和轮流停电，民兴党丹绒巴拔区州议员偕同加拉敏丁区州议员拜会沙巴电力公司管理层，了解停电原因、目前供电情况和抢修进展，并反映居民和商家在轮流停电期间面对的困难。议员提醒居民密切关注沙巴电力有限公司官方脸书专页的最新轮流停电时间表。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "星洲日报沙巴"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 山打根州议员拜会沙巴电力公司，反映居民商家困难",
+      "title_bm": "山打根州议员拜会沙巴电力公司，反映居民商家困难",
+      "body_bm": "针对东海岸包括山打根面对电供中断和轮流停电，民兴党丹绒巴拔区州议员偕同加拉敏丁区州议员拜会沙巴电力公司管理层，了解停电原因、目前供电情况和抢修进展，并反映居民和商家在轮流停电期间面对的困难。议员提醒居民密切关注沙巴电力有限公司官方脸书专页的最新轮流停电时间表。"
+    },
+    {
+      "index": 3,
+      "title": "沙巴水灾灾民增至935人，三县九甘榜受影响",
+      "body": "沙巴水灾灾民持续增加，截至11月29日傍晚，灾民增至935人，来自317户家庭，较早上883人再增52人。受影响地区为保佛、苏克和纳巴湾共九个甘榜，灾民安置在四个临时疏散中心。当局未接获死亡病例或疏散中心以外灾民等待救援的报告。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "马新社"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 沙巴水灾灾民增至935人，三县九甘榜受影响",
+      "title_bm": "沙巴水灾灾民增至935人，三县九甘榜受影响",
+      "body_bm": "沙巴水灾灾民持续增加，截至11月29日傍晚，灾民增至935人，来自317户家庭，较早上883人再增52人。受影响地区为保佛、苏克和纳巴湾共九个甘榜，灾民安置在四个临时疏散中心。当局未接获死亡病例或疏散中心以外灾民等待救援的报告。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴首席部长：兰瑙应急塔提前完成，东海岸输电恢复展开",
+      "body": "沙巴首席部长拿督斯里哈芝芝指出，兰瑙应急抢修系统输电塔已在11月29日傍晚顺利完成，东海岸输电恢复工作随即展开。编号T313输电塔位于兰瑙Sungai Liwagu河岸，因持续降雨和河水侵蚀倒塌，导致东海岸大停电。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "马来邮报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴首席部长：兰瑙应急塔提前完成，东海岸输电恢复展开",
+      "title_bm": "沙巴首席部长：兰瑙应急塔提前完成，东海岸输电恢复展开",
+      "body_bm": "沙巴首席部长拿督斯里哈芝芝指出，兰瑙应急抢修系统输电塔已在11月29日傍晚顺利完成，东海岸输电恢复工作随即展开。编号T313输电塔位于兰瑙Sungai Liwagu河岸，因持续降雨和河水侵蚀倒塌，导致东海岸大停电。"
+    },
+    {
+      "index": 5,
+      "title": "山打根滤水站受停电影响，配水安排延续至12月7日",
+      "body": "山打根区灾难管理委员会主席拿督Walter Kenson指出，四座主要滤水站受供电中断和电压不稳影响，产量和储水受限，多区须配水。沙巴水务局配水安排从11月27日开始，延续至12月7日，居民受促留意官方通告并节约用水。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "马来邮报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 山打根滤水站受停电影响，配水安排延续至12月7日",
+      "title_bm": "山打根滤水站受停电影响，配水安排延续至12月7日",
+      "body_bm": "山打根区灾难管理委员会主席拿督Walter Kenson指出，四座主要滤水站受供电中断和电压不稳影响，产量和储水受限，多区须配水。沙巴水务局配水安排从11月27日开始，延续至12月7日，居民受促留意官方通告并节约用水。"
+    },
+    {
+      "index": 6,
+      "title": "MySiren全国测试顺利完成，政府将提全面报告",
+      "body": "马来西亚国家早期预警系统MySiren于11月29日早上10时10分至10时30分展开首次全国同步测试，手机同步收到国家警报测试讯息。通讯部长拿督斯里法米法兹在SMART总部视察测试情况。政府将准备全面报告，包括找出可能收不到警报的盲点地区。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "新海峡时报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. MySiren全国测试顺利完成，政府将提全面报告",
+      "title_bm": "MySiren全国测试顺利完成，政府将提全面报告",
+      "body_bm": "马来西亚国家早期预警系统MySiren于11月29日早上10时10分至10时30分展开首次全国同步测试，手机同步收到国家警报测试讯息。通讯部长拿督斯里法米法兹在SMART总部视察测试情况。政府将准备全面报告，包括找出可能收不到警报的盲点地区。"
+    },
+    {
+      "index": 7,
+      "title": "政府推出Yayasan Waqaf Malaysia人道基金，援助巴勒斯坦人民",
+      "body": "政府在布城举行的马来西亚与巴勒斯坦集会上，推出Yayasan Waqaf Malaysia人道基金，协助巴勒斯坦人民。首相署宗教事务部长拿督祖基菲里哈山为基金主持推介。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "阳光日报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 政府推出Yayasan Waqaf Malaysia人道基金，援助巴勒斯坦人民",
+      "title_bm": "政府推出Yayasan Waqaf Malaysia人道基金，援助巴勒斯坦人民",
+      "body_bm": "政府在布城举行的马来西亚与巴勒斯坦集会上，推出Yayasan Waqaf Malaysia人道基金，协助巴勒斯坦人民。首相署宗教事务部长拿督祖基菲里哈山为基金主持推介。"
+    },
+    {
+      "index": 8,
+      "title": "沙巴泛婆大道课题，民兴党主席促公共账目委员会全面调查",
+      "body": "民兴党主席拿督斯里莫哈末沙菲益阿达促请公共账目委员会全面调查沙巴泛婆大道计划，包括前项目交付伙伴的委任和拥有权。他强调自己并非指控任何一方有不当行为，而是希望通过调查厘清事实。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Sinar Daily"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 沙巴泛婆大道课题，民兴党主席促公共账目委员会全面调查",
+      "title_bm": "沙巴泛婆大道课题，民兴党主席促公共账目委员会全面调查",
+      "body_bm": "民兴党主席拿督斯里莫哈末沙菲益阿达促请公共账目委员会全面调查沙巴泛婆大道计划，包括前项目交付伙伴的委任和拥有权。他强调自己并非指控任何一方有不当行为，而是希望通过调查厘清事实。"
+    },
+    {
+      "index": 9,
+      "title": "内陆税收局：采购订单和报价单不征收印花税",
+      "body": "内陆税收局指出，采购订单和报价单不属于须征收印花税的文件。有关说明有助于商家厘清日常商业文件的税务处理，避免误以为所有商业单据都须缴付印花税。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "新海峡时报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 内陆税收局：采购订单和报价单不征收印花税",
+      "title_bm": "内陆税收局：采购订单和报价单不征收印花税",
+      "body_bm": "内陆税收局指出，采购订单和报价单不属于须征收印花税的文件。有关说明有助于商家厘清日常商业文件的税务处理，避免误以为所有商业单据都须缴付印花税。"
+    },
+    {
+      "index": 10,
+      "title": "世界摩托车锦标赛收官战，Raul Fernandez瓦伦西亚夺冠",
+      "body": "2026年世界摩托车锦标赛收官战在瓦伦西亚举行，Trackhouse车队Raul Fernandez夺冠。新科世界冠军Marc Marquez在告别战中获得第二名，KTM车手Pedro Acosta获得第三名。这场比赛也标志1000cc时代落幕。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "路透社"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 世界摩托车锦标赛收官战，Raul Fernandez瓦伦西亚夺冠",
+      "title_bm": "世界摩托车锦标赛收官战，Raul Fernandez瓦伦西亚夺冠",
+      "body_bm": "2026年世界摩托车锦标赛收官战在瓦伦西亚举行，Trackhouse车队Raul Fernandez夺冠。新科世界冠军Marc Marquez在告别战中获得第二名，KTM车手Pedro Acosta获得第三名。这场比赛也标志1000cc时代落幕。"
+    },
+    {
+      "index": 11,
+      "title": "Marc Marquez告别战获亚军，结束辉煌摩托车生涯",
+      "body": "八届世界冠军Marc Marquez在瓦伦西亚完成最后一场世界摩托车锦标赛，以第二名告别赛场。Raul Fernandez从第二圈起领先并最终夺冠，两人最后一次同登颁奖台。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "海峡时报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. Marc Marquez告别战获亚军，结束辉煌摩托车生涯",
+      "title_bm": "Marc Marquez告别战获亚军，结束辉煌摩托车生涯",
+      "body_bm": "八届世界冠军Marc Marquez在瓦伦西亚完成最后一场世界摩托车锦标赛，以第二名告别赛场。Raul Fernandez从第二圈起领先并最终夺冠，两人最后一次同登颁奖台。"
+    },
+    {
+      "index": 12,
+      "title": "菲律宾副总统莎拉杜特尔特将于弹劾审讯中作证",
+      "body": "菲律宾副总统莎拉杜特尔特将于下周在弹劾审讯中作证。有关审讯备受关注，发展将影响菲律宾政局走向。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "新海峡时报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 菲律宾副总统莎拉杜特尔特将于弹劾审讯中作证",
+      "title_bm": "菲律宾副总统莎拉杜特尔特将于弹劾审讯中作证",
+      "body_bm": "菲律宾副总统莎拉杜特尔特将于下周在弹劾审讯中作证。有关审讯备受关注，发展将影响菲律宾政局走向。"
+    },
+    {
+      "index": 13,
+      "title": "东北季风持续，沙巴三州水灾灾民仍在疏散中心",
+      "body": "截至11月29日傍晚，沙巴、雪兰莪和霹雳三州仍有1284人安置在九个临时疏散中心。沙巴灾民人数持续上升，雪兰莪和霹雳则逐渐减少。民众受促留意气象局和灾难管理委员会通告，低洼地区居民提前做好防灾准备。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "马新社"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 东北季风持续，沙巴三州水灾灾民仍在疏散中心",
+      "title_bm": "东北季风持续，沙巴三州水灾灾民仍在疏散中心",
+      "body_bm": "截至11月29日傍晚，沙巴、雪兰莪和霹雳三州仍有1284人安置在九个临时疏散中心。沙巴灾民人数持续上升，雪兰莪和霹雳则逐渐减少。民众受促留意气象局和灾难管理委员会通告，低洼地区居民提前做好防灾准备。"
+    },
+    {
+      "index": 14,
+      "title": "马来西亚糖尿病问题受关注，久坐与不健康饮食是主因",
+      "body": "马来西亚糖尿病比率偏高，缺乏运动和不健康饮食被视为主要原因。专家提醒民众减少含糖饮料和加工食品，多运动并定期检查血糖，及早预防慢性疾病。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "新海峡时报"
+      ],
+      "source_urls": [],
+      "date": "2026-11-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 马来西亚糖尿病问题受关注，久坐与不健康饮食是主因",
+      "title_bm": "马来西亚糖尿病问题受关注，久坐与不健康饮食是主因",
+      "body_bm": "马来西亚糖尿病比率偏高，缺乏运动和不健康饮食被视为主要原因。专家提醒民众减少含糖饮料和加工食品，多运动并定期检查血糖，及早预防慢性疾病。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Karnival CIMIC 2026",
+      "body": "军事资产演示、Kawad Senyap无声操表演、军乐队表演、Boat Ride乘船体验、展览、演唱会、售卖摊位、幸运抽奖及Sandakan Navy Fleet Run 2026。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Markas Wilayah Laut 2"
+      ],
+      "source_urls": [],
+      "date": "2026-12-05",
+      "is_event": true,
+      "event_metadata": {
+        "time": "8:00 AM 至 10:00 PM",
+        "location": "山打根 Pangkalan TLDM Sandakan",
+        "organizer": "Markas Wilayah Laut 2",
+        "tel": "",
+        "end_date": "2026-12-06",
+        "raw_date_str": "2026-12-05 至 2026-12-06"
+      },
+      "raw_header": "### Karnival CIMIC 2026",
+      "title_bm": "Karnival CIMIC 2026",
+      "body_bm": "军事资产演示、Kawad Senyap无声操表演、军乐队表演、Boat Ride乘船体验、展览、演唱会、售卖摊位、幸运抽奖及Sandakan Navy Fleet Run 2026。"
+    },
+    {
+      "index": 16,
+      "title": "Sandakan Meow Run 2026",
+      "body": "暂未公布",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": true,
+      "event_metadata": {
+        "time": "暂未公布",
+        "location": "山打根，暂未公布",
+        "organizer": "暂未公布",
+        "tel": "",
+        "end_date": "2026-12-12",
+        "raw_date_str": "2026-12-06"
+      },
+      "raw_header": "### Sandakan Meow Run 2026",
+      "title_bm": "Sandakan Meow Run 2026",
+      "body_bm": "暂未公布"
+    }
+  ]
+}
