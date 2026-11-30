@@ -1,0 +1,301 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-01_bf8b3144",
+  "target_date": "2026-12-01",
+  "source_file_name": "西门看看网每日新闻_2026-12-01.md",
+  "source_file_id": "1PpQrDBbCsZfA98gy9jx2CWOgzesUXne9vTr3rQ32cYg",
+  "read_timestamp": "2026-12-01T05:50:11.943539+08:00",
+  "total_stories_found": 16,
+  "news_stories_count": 14,
+  "event_stories_count": 2,
+  "markdown_sha256": "bf8b31443bbfd401d667b3928242b525bcd47a8b3b72b2beac15725ae7765047",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "东海岸7县提前3天全面复电",
+      "body": "沙巴电力公司宣布，东海岸受输电塔倒塌影响的7个县，已于11月29日晚9时02分全面恢复供电，比原定6天抢修目标提前3天完成。事故源于11月26日兰瑙甘榜沙金带一座输电塔倒塌，导致东西海岸输电回路中断，多达153599名注册用户受影响。抢修团队架设临时紧急修复系统输电塔并完成电缆连接，让电供提前恢复。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 东海岸7县提前3天全面复电",
+      "title_bm": "东海岸7县提前3天全面复电",
+      "body_bm": "沙巴电力公司宣布，东海岸受输电塔倒塌影响的7个县，已于11月29日晚9时02分全面恢复供电，比原定6天抢修目标提前3天完成。事故源于11月26日兰瑙甘榜沙金带一座输电塔倒塌，导致东西海岸输电回路中断，多达153599名注册用户受影响。抢修团队架设临时紧急修复系统输电塔并完成电缆连接，让电供提前恢复。"
+    },
+    {
+      "index": 2,
+      "title": "山打根配水延续至12月7日",
+      "body": "山打根四座主要滤水站早前受停电与电压波动影响，生产与储水能力下降，沙巴水务局自11月27日晚8时起实施配水安排，时间表延续至12月7日。山打根区灾难管理委员会主席呼吁居民保持耐心，节约用水，配合配水安排。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 山打根配水延续至12月7日",
+      "title_bm": "山打根配水延续至12月7日",
+      "body_bm": "山打根四座主要滤水站早前受停电与电压波动影响，生产与储水能力下降，沙巴水务局自11月27日晚8时起实施配水安排，时间表延续至12月7日。山打根区灾难管理委员会主席呼吁居民保持耐心，节约用水，配合配水安排。"
+    },
+    {
+      "index": 3,
+      "title": "沙巴获9亿令吉中期特别拨款",
+      "body": "首相安华宣布，联邦政府将于12月1日发放沙巴中期特别拨款安排下剩余的9亿令吉，在沙巴2027年财政预算案提呈前履行拨款承诺。这笔拨款被视为联邦与沙巴财政安排的重要进展。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Business Today"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 沙巴获9亿令吉中期特别拨款",
+      "title_bm": "沙巴获9亿令吉中期特别拨款",
+      "body_bm": "首相安华宣布，联邦政府将于12月1日发放沙巴中期特别拨款安排下剩余的9亿令吉，在沙巴2027年财政预算案提呈前履行拨款承诺。这笔拨款被视为联邦与沙巴财政安排的重要进展。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴水灾灾民仍需关注",
+      "body": "东北季风期间，沙巴三县水灾灾民人数早前增至935人，部分灾民仍暂住疏散中心。相关单位继续留意降雨与水位变化，并为受影响居民提供援助。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Melody"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴水灾灾民仍需关注",
+      "title_bm": "沙巴水灾灾民仍需关注",
+      "body_bm": "东北季风期间，沙巴三县水灾灾民人数早前增至935人，部分灾民仍暂住疏散中心。相关单位继续留意降雨与水位变化，并为受影响居民提供援助。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴电力项目受促加快推进",
+      "body": "部长呼吁加快推进沙巴电力项目，包括 SSML 与 Ulu Padas Dam 项目，以加强电力供应保障。同时，他肯定沙巴电力公司与各相关机构在抢修东海岸供电方面的效率与坚持。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴电力项目受促加快推进",
+      "title_bm": "沙巴电力项目受促加快推进",
+      "body_bm": "部长呼吁加快推进沙巴电力项目，包括 SSML 与 Ulu Padas Dam 项目，以加强电力供应保障。同时，他肯定沙巴电力公司与各相关机构在抢修东海岸供电方面的效率与坚持。"
+    },
+    {
+      "index": 6,
+      "title": "全国燃油供应料维持至明年初",
+      "body": "副经济部长表示，马来西亚石油供应预计可维持至明年初，但政府正考虑干预措施，以应对油价波动可能推高补贴成本与燃油通胀的风险，保障消费者与公共财政。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 全国燃油供应料维持至明年初",
+      "title_bm": "全国燃油供应料维持至明年初",
+      "body_bm": "副经济部长表示，马来西亚石油供应预计可维持至明年初，但政府正考虑干预措施，以应对油价波动可能推高补贴成本与燃油通胀的风险，保障消费者与公共财政。"
+    },
+    {
+      "index": 7,
+      "title": "MySiren 合约经公开招标，未动用公帑",
+      "body": "通讯及多媒体委员会说明，MySiren 合约是经过公开招标程序，并未动用公帑。早前全国同步测试期间，部分手机响起警报，属系统测试安排。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "光明日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. MySiren 合约经公开招标，未动用公帑",
+      "title_bm": "MySiren 合约经公开招标，未动用公帑",
+      "body_bm": "通讯及多媒体委员会说明，MySiren 合约是经过公开招标程序，并未动用公帑。早前全国同步测试期间，部分手机响起警报，属系统测试安排。"
+    },
+    {
+      "index": 8,
+      "title": "槟城捣破网赌诈骗据点逮捕92人",
+      "body": "警方在槟城连破6个网赌诈骗据点，逮捕92人。槟城首席部长表示，通讯及多媒体委员会与国能将严打网赌，采取封锁 IP 地址与切断电源等措施。警方也提醒公众警惕网络诈骗。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "光华日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 槟城捣破网赌诈骗据点逮捕92人",
+      "title_bm": "槟城捣破网赌诈骗据点逮捕92人",
+      "body_bm": "警方在槟城连破6个网赌诈骗据点，逮捕92人。槟城首席部长表示，通讯及多媒体委员会与国能将严打网赌，采取封锁 IP 地址与切断电源等措施。警方也提醒公众警惕网络诈骗。"
+    },
+    {
+      "index": 9,
+      "title": "隆市捣破贩毒集团逮捕6人",
+      "body": "吉隆坡警方捣破两个贩毒集团，逮捕6人，起获总值逾202万令吉毒品。警方将继续追查毒品供应链与相关网络。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "光明日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 隆市捣破贩毒集团逮捕6人",
+      "title_bm": "隆市捣破贩毒集团逮捕6人",
+      "body_bm": "吉隆坡警方捣破两个贩毒集团，逮捕6人，起获总值逾202万令吉毒品。警方将继续追查毒品供应链与相关网络。"
+    },
+    {
+      "index": 10,
+      "title": "大马或抵制2028年汤尤杯",
+      "body": "大马羽总会长扎夫鲁批评世界羽联将汤姆斯杯与尤伯杯每场对决场数由5场减至3场的决定，要求羽联重新检讨赛制。大马不排除抵制2028年汤尤杯。李宗伟也批评世界羽联只顾自身利益，力挺大马羽总的立场。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "光华日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 大马或抵制2028年汤尤杯",
+      "title_bm": "大马或抵制2028年汤尤杯",
+      "body_bm": "大马羽总会长扎夫鲁批评世界羽联将汤姆斯杯与尤伯杯每场对决场数由5场减至3场的决定，要求羽联重新检讨赛制。大马不排除抵制2028年汤尤杯。李宗伟也批评世界羽联只顾自身利益，力挺大马羽总的立场。"
+    },
+    {
+      "index": 11,
+      "title": "CAS 驳回大马足总上诉",
+      "body": "体育仲裁法庭驳回大马足总有关7名归化球员文件案的上诉，马来亚虎晋级2027年亚洲杯决赛圈的前景面临更大风险。越南已以不败战绩完成 F 组赛事。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Berita Harian"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. CAS 驳回大马足总上诉",
+      "title_bm": "CAS 驳回大马足总上诉",
+      "body_bm": "体育仲裁法庭驳回大马足总有关7名归化球员文件案的上诉，马来亚虎晋级2027年亚洲杯决赛圈的前景面临更大风险。越南已以不败战绩完成 F 组赛事。"
+    },
+    {
+      "index": 12,
+      "title": "步行赛裁判争议，马田总调查",
+      "body": "马来西亚田径总会将调查早前一场步行赛的裁判程序与技术管理争议，并向受影响的8岁小运动员与家人道歉。相关单位也表示将在2027年东运会前检讨标准。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "SCOOP Malaysia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 步行赛裁判争议，马田总调查",
+      "title_bm": "步行赛裁判争议，马田总调查",
+      "body_bm": "马来西亚田径总会将调查早前一场步行赛的裁判程序与技术管理争议，并向受影响的8岁小运动员与家人道歉。相关单位也表示将在2027年东运会前检讨标准。"
+    },
+    {
+      "index": 13,
+      "title": "大马医疗成本料涨14.7%",
+      "body": "一项全球医疗趋势调查显示，大马医疗成本预计上涨14.7%。调查提醒公众与相关单位关注医疗开销走势，提前做好健康与财务规划。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "光明日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 大马医疗成本料涨14.7%",
+      "title_bm": "大马医疗成本料涨14.7%",
+      "body_bm": "一项全球医疗趋势调查显示，大马医疗成本预计上涨14.7%。调查提醒公众与相关单位关注医疗开销走势，提前做好健康与财务规划。"
+    },
+    {
+      "index": 14,
+      "title": "大马大学 QS 亚洲排名展现竞争力",
+      "body": "马来西亚大学在 QS 世界大学排名亚洲版2027中的表现，被视为国家高等教育竞争力正在提升的指标。在区域学术竞争日益激烈的情况下，相关表现不仅是排名变化，也反映整体发展态势。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Sinar Harian"
+      ],
+      "source_urls": [],
+      "date": "2026-12-01",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 大马大学 QS 亚洲排名展现竞争力",
+      "title_bm": "大马大学 QS 亚洲排名展现竞争力",
+      "body_bm": "马来西亚大学在 QS 世界大学排名亚洲版2027中的表现，被视为国家高等教育竞争力正在提升的指标。在区域学术竞争日益激烈的情况下，相关表现不仅是排名变化，也反映整体发展态势。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Karnival CIMIC 2026",
+      "body": "军事资产演示、Kawad Senyap 无声操表演、军乐队表演、Boat Ride 乘船体验、展览、演唱会、售卖摊位、幸运抽奖及 Sandakan Navy Fleet Run 2026。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Markas Wilayah Laut 2 【活动目的与亮点】拉近军民关系，让公众近距离了解海军资产与任务。现场活动丰富，既有操演与军乐表演，也有乘船体验、展览、演唱会与摊位市集，适合一家大小参与。 【参与与咨询方式】门票与报名细节暂未公布，咨询请留意 Markas Wilayah Laut 2 官方 Facebook 专页。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-05",
+      "is_event": true,
+      "event_metadata": {
+        "time": "8:00 AM 至 10:00 PM",
+        "location": "山打根 Pangkalan TLDM Sandakan",
+        "organizer": "Markas Wilayah Laut 2 【活动目的与亮点】拉近军民关系，让公众近距离了解海军资产与任务。现场活动丰富，既有操演与军乐表演，也有乘船体验、展览、演唱会与摊位市集，适合一家大小参与。 【参与与咨询方式】门票与报名细节暂未公布，咨询请留意 Markas Wilayah Laut 2 官方 Facebook 专页。",
+        "tel": "",
+        "end_date": "2026-12-06",
+        "raw_date_str": "2026-12-05 至 2026-12-06"
+      },
+      "raw_header": "### Karnival CIMIC 2026",
+      "title_bm": "Karnival CIMIC 2026",
+      "body_bm": "军事资产演示、Kawad Senyap 无声操表演、军乐队表演、Boat Ride 乘船体验、展览、演唱会、售卖摊位、幸运抽奖及 Sandakan Navy Fleet Run 2026。"
+    },
+    {
+      "index": 16,
+      "title": "Sandakan Meow Run 2026",
+      "body": "暂未公布",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】暂未公布 【参与与咨询方式】报名与咨询方式暂未公布，请留意主办方后续官方公布。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": true,
+      "event_metadata": {
+        "time": "暂未公布",
+        "location": "山打根，详细地点暂未公布",
+        "organizer": "暂未公布 【活动目的与亮点】暂未公布 【参与与咨询方式】报名与咨询方式暂未公布，请留意主办方后续官方公布。",
+        "tel": "",
+        "end_date": "2026-12-12",
+        "raw_date_str": "2026-12-06"
+      },
+      "raw_header": "### Sandakan Meow Run 2026",
+      "title_bm": "Sandakan Meow Run 2026",
+      "body_bm": "暂未公布"
+    }
+  ]
+}
