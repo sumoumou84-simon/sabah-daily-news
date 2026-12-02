@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
   "timezone": "Asia/Kuala_Lumpur",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "reserved_count": 1,
   "daily_limit": 5,
   "reservations": [
     {
-      "reservation_id": "res_2026-12-02_1_58d97c9f",
-      "timestamp": "2026-12-02T05:56:56.563632+08:00",
+      "reservation_id": "res_2026-12-03_1_2ed382fe",
+      "timestamp": "2026-12-03T01:00:30.334862+08:00",
       "model": "gemini-3.5-flash-lite",
-      "status": "FAILED_UNEXPECTED"
+      "status": "RESERVED"
     }
   ],
-  "last_updated": "2026-12-02T05:58:13.318835+08:00",
-  "status": "FAILED_UNEXPECTED",
+  "last_updated": "2026-12-03T01:00:30.334862+08:00",
+  "status": "RESERVED",
   "initialization_mode": "AUTHORIZED_PHASE_N4"
 }
