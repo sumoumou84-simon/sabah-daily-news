@@ -1,0 +1,342 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-06_2c3c4048",
+  "target_date": "2026-12-06",
+  "source_file_name": "西门看看网每日新闻_2026-12-06.md",
+  "source_file_id": "1CRsesXbyqyioSniT1stpg5U87udPn2o4aIt4iKW2yGE",
+  "read_timestamp": "2026-12-06T05:50:19.076704+08:00",
+  "total_stories_found": 18,
+  "news_stories_count": 15,
+  "event_stories_count": 3,
+  "markdown_sha256": "2c3c404839e5cf66b19b70f0589606756e2fa578d6602154dc7245f8be9b38fe",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "山打根捣破两宗补贴柴油弊案 逮6男起125万证物",
+      "body": "沙巴第四海域水警行动部队近日在山打根捣破两宗补贴柴油弊案，起获总值 125 万令吉的证物，包括船只与柴油，共逮捕 6 名男子助查。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 山打根捣破两宗补贴柴油弊案 逮6男起125万证物",
+      "title_bm": "山打根捣破两宗补贴柴油弊案 逮6男起125万证物",
+      "body_bm": "沙巴第四海域水警行动部队近日在山打根捣破两宗补贴柴油弊案，起获总值 125 万令吉的证物，包括船只与柴油，共逮捕 6 名男子助查。"
+    },
+    {
+      "index": 2,
+      "title": "山打根建筑业放缓 自民党促州政府确保水泥供应",
+      "body": "自民党副主席 Chong Thien Ming 促请州政府紧急确保替代水泥供应，指山打根建筑业过去两三个月已严重放缓，盼避免工程进一步受影响。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 山打根建筑业放缓 自民党促州政府确保水泥供应",
+      "title_bm": "山打根建筑业放缓 自民党促州政府确保水泥供应",
+      "body_bm": "自民党副主席 Chong Thien Ming 促请州政府紧急确保替代水泥供应，指山打根建筑业过去两三个月已严重放缓，盼避免工程进一步受影响。"
+    },
+    {
+      "index": 3,
+      "title": "东海岸电力逐步恢复 山打根供水仍需留意",
+      "body": "沙巴东海岸早前因输电塔倒塌出现停电与配水，Beluran、Telupid 与 Kinabatangan 电力已完全恢复，Sandakan、Tawau 与 Lahad Datu 恢复工作仍在进行，居民仍需留意水电最新通告。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "The Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 东海岸电力逐步恢复 山打根供水仍需留意",
+      "title_bm": "东海岸电力逐步恢复 山打根供水仍需留意",
+      "body_bm": "沙巴东海岸早前因输电塔倒塌出现停电与配水，Beluran、Telupid 与 Kinabatangan 电力已完全恢复，Sandakan、Tawau 与 Lahad Datu 恢复工作仍在进行，居民仍需留意水电最新通告。"
+    },
+    {
+      "index": 4,
+      "title": "山打根水供仍受关注 议员促派水槽车",
+      "body": "山打根多个住宅区早前受水供中断影响，伊罗普拉区州议员促请水务局派水槽车到受影响地区送水，直至供水恢复稳定。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "星洲日报沙巴要闻"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 山打根水供仍受关注 议员促派水槽车",
+      "title_bm": "山打根水供仍受关注 议员促派水槽车",
+      "body_bm": "山打根多个住宅区早前受水供中断影响，伊罗普拉区州议员促请水务局派水槽车到受影响地区送水，直至供水恢复稳定。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴40%净税收已鉴定算法 明年商讨支付",
+      "body": "首相署沙巴及砂拉越事务部长 Mustapha Sakmud 表示，沙巴 40% 净税收的鉴定算法已完成，建议将于明年提呈马来西亚建国契约协商理事会技术委员会讨论。",
+      "category": "sabah",
+      "geo_scope": "sabah",
+      "sources": [
+        "星洲日报沙巴要闻"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴40%净税收已鉴定算法 明年商讨支付",
+      "title_bm": "沙巴40%净税收已鉴定算法 明年商讨支付",
+      "body_bm": "首相署沙巴及砂拉越事务部长 Mustapha Sakmud 表示，沙巴 40% 净税收的鉴定算法已完成，建议将于明年提呈马来西亚建国契约协商理事会技术委员会讨论。"
+    },
+    {
+      "index": 6,
+      "title": "沙巴预算案拨27.5亿强化基建 水务局获10.5亿",
+      "body": "2027 年沙巴财政预算案拨出 27 亿 5143 万令吉加强基建与公用事业，其中沙巴水务局获 10 亿 5180 万令吉提升供水系统。",
+      "category": "sabah",
+      "geo_scope": "sabah",
+      "sources": [
+        "星洲日报沙巴要闻"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 沙巴预算案拨27.5亿强化基建 水务局获10.5亿",
+      "title_bm": "沙巴预算案拨27.5亿强化基建 水务局获10.5亿",
+      "body_bm": "2027 年沙巴财政预算案拨出 27 亿 5143 万令吉加强基建与公用事业，其中沙巴水务局获 10 亿 5180 万令吉提升供水系统。"
+    },
+    {
+      "index": 7,
+      "title": "沙巴水灾好转 四个临时疏散中心关闭",
+      "body": "沙巴早前受水灾影响的 Penampang、Putatan、Tuaran 与 Tamparuli 灾情好转，自上周日运作的四个临时疏散中心已于 2026-12-05 下午关闭。",
+      "category": "sabah",
+      "geo_scope": "sabah",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 沙巴水灾好转 四个临时疏散中心关闭",
+      "title_bm": "沙巴水灾好转 四个临时疏散中心关闭",
+      "body_bm": "沙巴早前受水灾影响的 Penampang、Putatan、Tuaran 与 Tamparuli 灾情好转，自上周日运作的四个临时疏散中心已于 2026-12-05 下午关闭。"
+    },
+    {
+      "index": 8,
+      "title": "古纳两个甘榜突发水灾 持续豪雨所致",
+      "body": "古纳 Kampung Sungai Langgas 与 Kampung Sungai Atas 在持续豪雨后发生突发水灾，详情以官方最新公布为准。",
+      "category": "sabah",
+      "geo_scope": "sabah",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 古纳两个甘榜突发水灾 持续豪雨所致",
+      "title_bm": "古纳两个甘榜突发水灾 持续豪雨所致",
+      "body_bm": "古纳 Kampung Sungai Langgas 与 Kampung Sungai Atas 在持续豪雨后发生突发水灾，详情以官方最新公布为准。"
+    },
+    {
+      "index": 9,
+      "title": "马新峰会达成三项协议 涵盖领海边界与核安全",
+      "body": "马来西亚与新加坡在怡保举行的第 13 届马新领导人非正式峰会上交换一项协议及两项谅解备忘录，合作涵盖领海边界、核安全，以及青年与体育交流。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 马新峰会达成三项协议 涵盖领海边界与核安全",
+      "title_bm": "马新峰会达成三项协议 涵盖领海边界与核安全",
+      "body_bm": "马来西亚与新加坡在怡保举行的第 13 届马新领导人非正式峰会上交换一项协议及两项谅解备忘录，合作涵盖领海边界、核安全，以及青年与体育交流。"
+    },
+    {
+      "index": 10,
+      "title": "SPM泄题案 三名教师再延扣三天",
+      "body": "SPM 试卷外泄案持续调查，涉嫌泄露试卷的三名男教师获准延扣三天至 2026-12-07，警方已向 23 人录取口供，不排除扩大追查包括考卷买卖。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "百格新闻"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. SPM泄题案 三名教师再延扣三天",
+      "title_bm": "SPM泄题案 三名教师再延扣三天",
+      "body_bm": "SPM 试卷外泄案持续调查，涉嫌泄露试卷的三名男教师获准延扣三天至 2026-12-07，警方已向 23 人录取口供，不排除扩大追查包括考卷买卖。"
+    },
+    {
+      "index": 11,
+      "title": "国民登记局否认逾千外籍人士持有大马卡",
+      "body": "国民登记局否认逾千名外籍人士持有大马卡的说法，指有关说法涉及 2019 年旧案，呼吁公众以官方说明为准。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Astro AWANI"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 国民登记局否认逾千外籍人士持有大马卡",
+      "title_bm": "国民登记局否认逾千外籍人士持有大马卡",
+      "body_bm": "国民登记局否认逾千名外籍人士持有大马卡的说法，指有关说法涉及 2019 年旧案，呼吁公众以官方说明为准。"
+    },
+    {
+      "index": 12,
+      "title": "全民慈悯基本援金尚余约2亿 使用期限至12月31日",
+      "body": "全民慈悯基本援金尚余约 2 亿令吉，使用期限至 2026-12-31，民众受促在期限前使用。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "东方日报"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 全民慈悯基本援金尚余约2亿 使用期限至12月31日",
+      "title_bm": "全民慈悯基本援金尚余约2亿 使用期限至12月31日",
+      "body_bm": "全民慈悯基本援金尚余约 2 亿令吉，使用期限至 2026-12-31，民众受促在期限前使用。"
+    },
+    {
+      "index": 13,
+      "title": "羽毛球 世界巡回赛总决赛抽签出炉 Pearly-Thinaah 迎战世界冠军",
+      "body": "2026 年世界羽联世界巡回赛总决赛将于 2026-12-09 至 2026-12-13 在中国杭州举行，大马女双头号种子 Pearly Tan 与 M. Thinaah 被分入 A 组，同组包括韩国世界冠军 Baek Ha-na 与 Lee So-hee、日本组合 Rin Iwanaga 与 Kie Nakanishi，以及印尼组合 Amallia Cahaya Pratiwi 与 Siti Fadia Silva Ramadhanti。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 羽毛球 世界巡回赛总决赛抽签出炉 Pearly-Thinaah 迎战世界冠军",
+      "title_bm": "羽毛球 世界巡回赛总决赛抽签出炉 Pearly-Thinaah 迎战世界冠军",
+      "body_bm": "2026 年世界羽联世界巡回赛总决赛将于 2026-12-09 至 2026-12-13 在中国杭州举行，大马女双头号种子 Pearly Tan 与 M. Thinaah 被分入 A 组，同组包括韩国世界冠军 Baek Ha-na 与 Lee So-hee、日本组合 Rin Iwanaga 与 Kie Nakanishi，以及印尼组合 Amallia Cahaya Pratiwi 与 Siti Fadia Silva Ramadhanti。"
+    },
+    {
+      "index": 14,
+      "title": "羽毛球 Guwahati 大师赛 Wee Yee Hern 与 Vannee Gobi 闯混双决赛",
+      "body": "大马混双组合 Wee Yee Hern 与 Vannee Gobi 在 Guwahati 大师赛闯入决赛，将于星期日迎战英格兰组合 Callum Hemming 与 Estelle van Leeuwen，力争三连冠。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "iBET.news"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 羽毛球 Guwahati 大师赛 Wee Yee Hern 与 Vannee Gobi 闯混双决赛",
+      "title_bm": "羽毛球 Guwahati 大师赛 Wee Yee Hern 与 Vannee Gobi 闯混双决赛",
+      "body_bm": "大马混双组合 Wee Yee Hern 与 Vannee Gobi 在 Guwahati 大师赛闯入决赛，将于星期日迎战英格兰组合 Callum Hemming 与 Estelle van Leeuwen，力争三连冠。"
+    },
+    {
+      "index": 15,
+      "title": "足球 Sabah FC 主场 3 比 0 胜 Melaka FC",
+      "body": "Sabah FC 在 Likas Stadium 主场以 3 比 0 战胜 Melaka FC，Gonzalo Di Renzo 上演帽子戏法。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-06",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 15. 足球 Sabah FC 主场 3 比 0 胜 Melaka FC",
+      "title_bm": "足球 Sabah FC 主场 3 比 0 胜 Melaka FC",
+      "body_bm": "Sabah FC 在 Likas Stadium 主场以 3 比 0 战胜 Melaka FC，Gonzalo Di Renzo 上演帽子戏法。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 16,
+      "title": "Karnival CIMIC 2026",
+      "body": "军事资产演示、Kawad Senyap 无声操表演、军乐队表演、Boat Ride 乘船体验、展览、演唱会、售卖摊位、幸运抽奖及 Sandakan Navy Fleet Run 2026。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Markas Wilayah Laut 2 【活动目的与亮点】促进军民合作与交流，现场有军事演示与家庭活动，适合一家大小参与。 【参与与咨询方式】门票与报名细节暂未公布，咨询请留意 Markas Wilayah Laut 2 官方 Facebook 专页"
+      ],
+      "source_urls": [],
+      "date": "2026-12-04",
+      "is_event": true,
+      "event_metadata": {
+        "time": "8:00 AM 至 10:00 PM",
+        "location": "山打根 Pangkalan TLDM Sandakan",
+        "organizer": "Markas Wilayah Laut 2 【活动目的与亮点】促进军民合作与交流，现场有军事演示与家庭活动，适合一家大小参与。 【参与与咨询方式】门票与报名细节暂未公布，咨询请留意 Markas Wilayah Laut 2 官方 Facebook 专页",
+        "tel": "",
+        "end_date": "2026-12-06",
+        "raw_date_str": "2026-12-04 至 2026-12-06"
+      },
+      "raw_header": "### Karnival CIMIC 2026",
+      "title_bm": "Karnival CIMIC 2026",
+      "body_bm": "军事资产演示、Kawad Senyap 无声操表演、军乐队表演、Boat Ride 乘船体验、展览、演唱会、售卖摊位、幸运抽奖及 Sandakan Navy Fleet Run 2026。"
+    },
+    {
+      "index": 17,
+      "title": "圣诞之光 SANDAKAN 2026",
+      "body": "圣诞市集、美食摊位、降雪体验，12 月 5 日有捐血活动。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】营造圣诞氛围与社区聚会，现场有市集与美食，适合家庭与朋友同行。 【参与与咨询方式】暂未公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-04",
+      "is_event": true,
+      "event_metadata": {
+        "time": "星期五及星期六下午 4:00 至晚上 10:00，星期日下午 2:00 至晚上 10:00",
+        "location": "山打根 Eagles Rugby Club，Bandar Utama",
+        "organizer": "暂未公布 【活动目的与亮点】营造圣诞氛围与社区聚会，现场有市集与美食，适合家庭与朋友同行。 【参与与咨询方式】暂未公布",
+        "tel": "",
+        "end_date": "2026-12-06",
+        "raw_date_str": "2026-12-04 至 2026-12-06"
+      },
+      "raw_header": "### 圣诞之光 SANDAKAN 2026",
+      "title_bm": "圣诞之光 SANDAKAN 2026",
+      "body_bm": "圣诞市集、美食摊位、降雪体验，12 月 5 日有捐血活动。"
+    },
+    {
+      "index": 18,
+      "title": "Midnight Sky Countdown at Bayu",
+      "body": "迎接 2027 年跨年倒数，现场有音乐、节日饮品、派对包及烟花表演。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Sandakan 【活动目的与亮点】在海边泳池旁迎接新年，适合与家人朋友一起倒数迎新年。 【参与与咨询方式】每人 RM 100 nett，包括派对包及一杯饮品，详情请留意 Ormond Sandakan 官方公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM",
+        "location": "Ormond Hotel Sandakan，Bayu Level 13",
+        "organizer": "Ormond Sandakan 【活动目的与亮点】在海边泳池旁迎接新年，适合与家人朋友一起倒数迎新年。 【参与与咨询方式】每人 RM 100 nett，包括派对包及一杯饮品，详情请留意 Ormond Sandakan 官方公布",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Midnight Sky Countdown at Bayu",
+      "title_bm": "Midnight Sky Countdown at Bayu",
+      "body_bm": "迎接 2027 年跨年倒数，现场有音乐、节日饮品、派对包及烟花表演。"
+    }
+  ]
+}
