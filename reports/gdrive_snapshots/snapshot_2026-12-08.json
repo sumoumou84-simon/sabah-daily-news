@@ -1,0 +1,277 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-08_119961a6",
+  "target_date": "2026-12-08",
+  "source_file_name": "西门看看网每日新闻_2026-12-08.md",
+  "source_file_id": "1ALHL8loF1ozjRy6MMZGWIwHG6RfWxpd4",
+  "read_timestamp": "2026-12-08T05:50:07.634576+08:00",
+  "total_stories_found": 15,
+  "news_stories_count": 14,
+  "event_stories_count": 1,
+  "markdown_sha256": "119961a6d260827be799ec4d0a2af9c7987cf2db233b544035b4218d7a435236",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "沙巴山打根】【1】山打根海域查获补贴柴油案，6 男被捕，充公总值 125 万",
+      "body": "沙巴第四区水警在山打根海域展开两次 separate 行动，揭发船只油箱非法改装及船只之间转移补贴柴油的情况。行动中逮捕 6 名男子，充公 3 艘船只及 8,250 公升柴油，充公总值达 125 万令吉。案件仍在进一步调查中。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 沙巴山打根】【1】山打根海域查获补贴柴油案，6 男被捕，充公总值 125 万",
+      "title_bm": "沙巴山打根】【1】山打根海域查获补贴柴油案，6 男被捕，充公总值 125 万",
+      "body_bm": "沙巴第四区水警在山打根海域展开两次 separate 行动，揭发船只油箱非法改装及船只之间转移补贴柴油的情况。行动中逮捕 6 名男子，充公 3 艘船只及 8,250 公升柴油，充公总值达 125 万令吉。案件仍在进一步调查中。"
+    },
+    {
+      "index": 2,
+      "title": "沙巴山打根】【2】Sandakan Navy Fleet Run 吸引 4,620 人参加，规模较去年扩大",
+      "body": "第二届 Sandakan Navy Fleet Run 于 2026-12-05 在山打根皇家马来西亚海军基地举行，吸引 4,620 名报名参加者，较去年约 3,000 人明显增加。活动为 5 公里欢乐跑，与 Karnival CIMIC 2026 同期举行，现场气氛热烈。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 沙巴山打根】【2】Sandakan Navy Fleet Run 吸引 4,620 人参加，规模较去年扩大",
+      "title_bm": "沙巴山打根】【2】Sandakan Navy Fleet Run 吸引 4,620 人参加，规模较去年扩大",
+      "body_bm": "第二届 Sandakan Navy Fleet Run 于 2026-12-05 在山打根皇家马来西亚海军基地举行，吸引 4,620 名报名参加者，较去年约 3,000 人明显增加。活动为 5 公里欢乐跑，与 Karnival CIMIC 2026 同期举行，现场气氛热烈。"
+    },
+    {
+      "index": 3,
+      "title": "沙巴山打根】【3】山打根遗产步道获关注，沙巴 2027 年预算拨 2,244 万保护文化遗产",
+      "body": "Sandakan Heritage Trail 创办人兼主席 Lai King Hang 欢迎沙巴 2027 年州预算拨款 2,244 万令吉，用于遗产保护、记录及保育。拨款将由沙巴州博物馆局用于鉴定、保育及宪报公布建筑物、纪念碑及历史地点为州遗产。山打根遗产步道方面认为，这笔拨款有助推动山打根历史保育及设立博物馆的呼声。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 沙巴山打根】【3】山打根遗产步道获关注，沙巴 2027 年预算拨 2,244 万保护文化遗产",
+      "title_bm": "沙巴山打根】【3】山打根遗产步道获关注，沙巴 2027 年预算拨 2,244 万保护文化遗产",
+      "body_bm": "Sandakan Heritage Trail 创办人兼主席 Lai King Hang 欢迎沙巴 2027 年州预算拨款 2,244 万令吉，用于遗产保护、记录及保育。拨款将由沙巴州博物馆局用于鉴定、保育及宪报公布建筑物、纪念碑及历史地点为州遗产。山打根遗产步道方面认为，这笔拨款有助推动山打根历史保育及设立博物馆的呼声。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴山打根】【4】山打根周日晨跑活动据称未能如期举行，参加者感到困惑",
+      "body": "山打根一项跑步活动据称于 2026-12-07 星期日早上未能如期举行，令到场参加者感到困惑与失望。有关说法仍有待主办方进一步说明，本报不作单方面定论，提醒读者以主办方官方说明为准。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴山打根】【4】山打根周日晨跑活动据称未能如期举行，参加者感到困惑",
+      "title_bm": "沙巴山打根】【4】山打根周日晨跑活动据称未能如期举行，参加者感到困惑",
+      "body_bm": "山打根一项跑步活动据称于 2026-12-07 星期日早上未能如期举行，令到场参加者感到困惑与失望。有关说法仍有待主办方进一步说明，本报不作单方面定论，提醒读者以主办方官方说明为准。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴山打根】【5】山打根取缔飙车，充公 11 辆摩托，开出 37 张罚单",
+      "body": "执法单位在山打根 Batu 4 展开 Op Samseng Jalanan 行动，针对非法飙车活动展开取缔。行动中充公 11 辆摩托车，并开出 37 张罚单。当局提醒道路使用者遵守交通规则，切勿参与非法飙车。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴山打根】【5】山打根取缔飙车，充公 11 辆摩托，开出 37 张罚单",
+      "title_bm": "沙巴山打根】【5】山打根取缔飙车，充公 11 辆摩托，开出 37 张罚单",
+      "body_bm": "执法单位在山打根 Batu 4 展开 Op Samseng Jalanan 行动，针对非法飙车活动展开取缔。行动中充公 11 辆摩托车，并开出 37 张罚单。当局提醒道路使用者遵守交通规则，切勿参与非法飙车。"
+    },
+    {
+      "index": 6,
+      "title": "全国】【1】国会聚焦退伍军人加入边境机构及数据中心绿色合规",
+      "body": "2026-12-07 国会下议院会议聚焦多项课题，包括建议吸纳退伍军人加入 Malaysian Border Control and Protection Agency（AKPS），以及数据中心是否符合能源、水源及碳效率目标。会议也预计提呈 2026 年大学及大学学院（修正）法案等法案。本届国会第三次会议第五会期为期 37 天，于 2026-12-08 结束。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 全国】【1】国会聚焦退伍军人加入边境机构及数据中心绿色合规",
+      "title_bm": "全国】【1】国会聚焦退伍军人加入边境机构及数据中心绿色合规",
+      "body_bm": "2026-12-07 国会下议院会议聚焦多项课题，包括建议吸纳退伍军人加入 Malaysian Border Control and Protection Agency（AKPS），以及数据中心是否符合能源、水源及碳效率目标。会议也预计提呈 2026 年大学及大学学院（修正）法案等法案。本届国会第三次会议第五会期为期 37 天，于 2026-12-08 结束。"
+    },
+    {
+      "index": 7,
+      "title": "全国】【2】上议院关注先买后付信用检查及朝圣轮候新规",
+      "body": "2026-12-07 国会上议院会议关注 2025 年消费信贷法令（CCA 2025）全面执法，以及先买后付（BNPL）交易强制信用记录检查等课题。朝圣轮候名单重组及最低 15,000 令吉储蓄要求等课题，也在会议中被提出讨论。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Malaysian Reserve"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 全国】【2】上议院关注先买后付信用检查及朝圣轮候新规",
+      "title_bm": "全国】【2】上议院关注先买后付信用检查及朝圣轮候新规",
+      "body_bm": "2026-12-07 国会上议院会议关注 2025 年消费信贷法令（CCA 2025）全面执法，以及先买后付（BNPL）交易强制信用记录检查等课题。朝圣轮候名单重组及最低 15,000 令吉储蓄要求等课题，也在会议中被提出讨论。"
+    },
+    {
+      "index": 8,
+      "title": "全国】【3】大马展开第二轮遣返缅甸国民行动，涉 1,450 人",
+      "body": "马来西亚于 2026-12-07 在 Lumut 展开第二轮遣返缅甸国民行动，涉及约 1,450 人。人权组织担忧被遣返者返回战乱地区的安全问题，当局则称被遣返者为扣留者，并非难民。有关安排仍受外界关注。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Channel News Asia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 全国】【3】大马展开第二轮遣返缅甸国民行动，涉 1,450 人",
+      "title_bm": "全国】【3】大马展开第二轮遣返缅甸国民行动，涉 1,450 人",
+      "body_bm": "马来西亚于 2026-12-07 在 Lumut 展开第二轮遣返缅甸国民行动，涉及约 1,450 人。人权组织担忧被遣返者返回战乱地区的安全问题，当局则称被遣返者为扣留者，并非难民。有关安排仍受外界关注。"
+    },
+    {
+      "index": 9,
+      "title": "全国】【4】SPM 试卷泄漏案，3 名教师否认有罪",
+      "body": "3 名教师于 2026-12-07 在怡保地庭否认涉及今年大马教育文凭（SPM）试卷泄漏案的控罪。教育部长已在国会承诺加强防范措施，避免类似事件重演。案件将进一步审理。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 全国】【4】SPM 试卷泄漏案，3 名教师否认有罪",
+      "title_bm": "全国】【4】SPM 试卷泄漏案，3 名教师否认有罪",
+      "body_bm": "3 名教师于 2026-12-07 在怡保地庭否认涉及今年大马教育文凭（SPM）试卷泄漏案的控罪。教育部长已在国会承诺加强防范措施，避免类似事件重演。案件将进一步审理。"
+    },
+    {
+      "index": 10,
+      "title": "体育】【1】BWF 年终总决赛 12 月 9 日杭州开打，大马两组均列 A 组",
+      "body": "2026 年 BWF World Tour Finals 将于 2026-12-09 至 2026-12-13 在杭州举行，只有各项目年度排名前八的选手及组合参赛。大马两组参赛组合均被列入 A 组，其中女双 Pearly Tan 与 Thinaah Muralitharan 将迎战强敌。半决赛定于 2026-12-12，决赛定于 2026-12-13。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Badminton Planet"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 体育】【1】BWF 年终总决赛 12 月 9 日杭州开打，大马两组均列 A 组",
+      "title_bm": "体育】【1】BWF 年终总决赛 12 月 9 日杭州开打，大马两组均列 A 组",
+      "body_bm": "2026 年 BWF World Tour Finals 将于 2026-12-09 至 2026-12-13 在杭州举行，只有各项目年度排名前八的选手及组合参赛。大马两组参赛组合均被列入 A 组，其中女双 Pearly Tan 与 Thinaah Muralitharan 将迎战强敌。半决赛定于 2026-12-12，决赛定于 2026-12-13。"
+    },
+    {
+      "index": 11,
+      "title": "体育】【2】Sabah FC 3 比 0 胜 Melaka FC，Di Renzo 上演帽子戏法",
+      "body": "Sabah FC 于 2026-12-05 在 Likas Stadium 举行的马来西亚超级联赛第 9 轮比赛中，以 3 比 0 战胜 Melaka FC。3 个进球均由 G. Di Renzo 攻入，分别在第 9 分钟、第 23 分钟及补时第 90 加 5 分钟取得。Sabah FC 积分升至 13 分，暂列第 5 位。下一场将于 2026-12-11 主场迎战 Kuala Lumpur City FC。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sportradar"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 体育】【2】Sabah FC 3 比 0 胜 Melaka FC，Di Renzo 上演帽子戏法",
+      "title_bm": "体育】【2】Sabah FC 3 比 0 胜 Melaka FC，Di Renzo 上演帽子戏法",
+      "body_bm": "Sabah FC 于 2026-12-05 在 Likas Stadium 举行的马来西亚超级联赛第 9 轮比赛中，以 3 比 0 战胜 Melaka FC。3 个进球均由 G. Di Renzo 攻入，分别在第 9 分钟、第 23 分钟及补时第 90 加 5 分钟取得。Sabah FC 积分升至 13 分，暂列第 5 位。下一场将于 2026-12-11 主场迎战 Kuala Lumpur City FC。"
+    },
+    {
+      "index": 12,
+      "title": "综合】【1】沙巴议员促暂停 e-Lestari 强制执照条件，质疑法律依据",
+      "body": "沙巴受委议员 Datuk Roger Chin 呼吁沙巴政府暂停 e-Lestari 外劳培训计划下的强制执照条件，质疑其法律依据及透明度。有关计划将于 2027-01-01 全面执法，议员要求政府先厘清法律问题再推行。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 综合】【1】沙巴议员促暂停 e-Lestari 强制执照条件，质疑法律依据",
+      "title_bm": "综合】【1】沙巴议员促暂停 e-Lestari 强制执照条件，质疑法律依据",
+      "body_bm": "沙巴受委议员 Datuk Roger Chin 呼吁沙巴政府暂停 e-Lestari 外劳培训计划下的强制执照条件，质疑其法律依据及透明度。有关计划将于 2027-01-01 全面执法，议员要求政府先厘清法律问题再推行。"
+    },
+    {
+      "index": 13,
+      "title": "综合】【2】沙巴 13MP 第二滚动计划 10 项优先项目仅 4 项获批",
+      "body": "沙巴首席部长 Datuk Seri Panglima Hajiji Noor 在州议会指出，沙巴政府在第 13 大马计划（13MP）第二滚动计划（RP2）下提呈的 10 项优先项目中，仅 4 项获得批准。他同时指出，多项已宣布的联邦拨款在执行层面仍面对不足的问题。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Malaysianow"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 综合】【2】沙巴 13MP 第二滚动计划 10 项优先项目仅 4 项获批",
+      "title_bm": "综合】【2】沙巴 13MP 第二滚动计划 10 项优先项目仅 4 项获批",
+      "body_bm": "沙巴首席部长 Datuk Seri Panglima Hajiji Noor 在州议会指出，沙巴政府在第 13 大马计划（13MP）第二滚动计划（RP2）下提呈的 10 项优先项目中，仅 4 项获得批准。他同时指出，多项已宣布的联邦拨款在执行层面仍面对不足的问题。"
+    },
+    {
+      "index": 14,
+      "title": "综合】【3】沙巴州级圣诞庆典 12 月 8 日至 11 日在 Padang Merdeka 举行",
+      "body": "2026 年沙巴州级圣诞庆典将于 2026-12-08 至 2026-12-11 在亚庇 Padang Merdeka 举行，为期 4 天 4 夜，预计吸引约 35,000 名访客出席。活动为州级庆典，山打根读者如有意前往，需自行留意交通及住宿安排。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-08",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 综合】【3】沙巴州级圣诞庆典 12 月 8 日至 11 日在 Padang Merdeka 举行",
+      "title_bm": "综合】【3】沙巴州级圣诞庆典 12 月 8 日至 11 日在 Padang Merdeka 举行",
+      "body_bm": "2026 年沙巴州级圣诞庆典将于 2026-12-08 至 2026-12-11 在亚庇 Padang Merdeka 举行，为期 4 天 4 夜，预计吸引约 35,000 名访客出席。活动为州级庆典，山打根读者如有意前往，需自行留意交通及住宿安排。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Midnight Sky Countdown at Bayu",
+      "body": "跨年倒数晚会，在酒店泳池畔迎接新年，含派对包及一杯饮料。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Sandakan"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM",
+        "location": "Ormond Sandakan，Bayu Level 13 Poolside",
+        "organizer": "Ormond Sandakan",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Midnight Sky Countdown at Bayu",
+      "title_bm": "Midnight Sky Countdown at Bayu",
+      "body_bm": "跨年倒数晚会，在酒店泳池畔迎接新年，含派对包及一杯饮料。"
+    }
+  ]
+}
