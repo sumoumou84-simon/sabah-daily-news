@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 05:50:07",
+  "updated_at": "2026-12-07 10:43:04",
   "date": "2026-12-07",
   "utilities": [
     {
@@ -8,11 +8,11 @@
       "titleBM": "Amaran Hujan Berterusan (Waspada) MetMalaysia Pantai Timur Sabah [Disahkan MetMalaysia]",
       "label": "大马气象局 (MetMalaysia) 季风警报",
       "labelBM": "Amaran Hujan Berterusan MetMalaysia",
-      "time": "05:50",
+      "time": "10:43",
       "status": "LIVE 预警中",
       "statusBM": "LANGSUNG Amaran Aktif",
       "official_source_url": "https://www.met.gov.my/",
-      "source_timestamp": "2026-12-07 05:50",
+      "source_timestamp": "2026-12-07 10:43",
       "issue": "大马气象局持续发布东北季候风强降雨警报（Waspada）：受低压槽活跃影响，山打根、特鲁必、比鲁兰、京那巴当岸及沙巴东海岸未来数日将出现持续强降雨。低洼地区居民需提防闪电水灾与河流水位上涨。",
       "issueBM": "Notis Amaran MetMalaysia: Hujan berterusan tahap waspada dijangka melanda pantai timur Sabah (Sandakan, Telupid, Kinabatangan, Beluran). Penduduk kawasan rendah dinasihatkan sentiasa berwaspada.",
       "pressure": "预警区域：山打根、特鲁必、比鲁兰、京那巴当岸及沿海低洼带",
@@ -34,11 +34,11 @@
       "titleBM": "Pemantauan Bekalan Air JANS Tawau Kuhara [Menunggu Pengesahan]",
       "label": "沙巴水务局 (JANS) 斗湖供水",
       "labelBM": "Bekalan Air JANS Tawau Kuhara",
-      "time": "05:50",
+      "time": "10:43",
       "status": "待核实",
       "statusBM": "Dalam Pengesahan",
       "official_source_url": "https://water.sabah.gov.my/",
-      "source_timestamp": "2026-12-07 05:50",
+      "source_timestamp": "2026-12-07 10:43",
       "issue": "今日官方信源暂无突发紧急抢修通告。斗湖古哈拉抽水主站维持常态平稳供水，水务局正进行全区例行巡检与水压监测，待官方通告发布后实时更新。",
       "issueBM": "Tiada notis gangguan bekalan air kecemasan hari ini. Stesen Kuhara Tawau beroperasi secara berkala dan pemantauan tekanan air sedang dijalankan.",
       "pressure": "供水状态：斗湖市区及沿海片区维持例行供水监测",
@@ -59,9 +59,34 @@
     {
       "id": "art_sabah_01",
       "category": "sabah",
-      "title": "马来西亚、文莱考虑在沙巴、砂拉越和文莱之间旅行使用单一数字通行证",
+      "title": "【沙巴要闻】 Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric",
+      "titleBM": "Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5\" target=\"_blank\">Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+      "source": "Jesselton Times",
+      "sources": [
+        "Jesselton Times"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-07T00:32:10+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_01_6e4555f4.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_01_6e4555f4.jpg"
+    },
+    {
+      "id": "art_sabah_02",
+      "category": "sabah",
+      "title": "【沙巴要闻】 Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
       "titleBM": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVm OERPadNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0E wdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVG pxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5\" target=\"_blank\">Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
       "source": "Malay Mail",
       "sources": [
@@ -75,45 +100,20 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T12:14:04+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_01_9179e44a.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_01_9179e44a.jpg"
-    },
-    {
-      "id": "art_national_02",
-      "category": "national",
-      "title": "比利亚雷亚尔",
-      "titleBM": "Villarreal",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXR USmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5\" target=\"_blank\">比利亚雷亚尔 - 沙巴足球俱乐部</a>  <font color=\"#6f6f6f\">Flashscore.com</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5\" target=\"_blank\">Villarreal - Sabah FC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Flashscore.com</font>",
-      "source": "Flashscore.com",
-      "sources": [
-        "Flashscore.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-06T14:29:06+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
-      "is_updated": false,
-      "geo_scope": "national",
-      "cover": "./assets/covers/cover_20261207_national_art_national_02_91faa6f3.jpg",
-      "cover_image": "./assets/covers/cover_20261207_national_art_national_02_91faa6f3.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_02_36daff3c.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_02_36daff3c.jpg"
     },
     {
       "id": "art_sabah_03",
       "category": "sabah",
-      "title": "延迟的 MACC 沙巴综合体 95 件已完成",
+      "title": "【沙巴要闻】 Delayed MACC Sabah complex 95pc complete",
       "titleBM": "Delayed MACC Sabah complex 95pc complete",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1Fla UZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">延迟的 MACC 沙巴综合体 95 件已完成</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1FlaUZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">Delayed MACC Sabah complex 95pc complete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1FlaUZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">Delayed MACC Sabah complex 95pc complete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
       "source": "Daily Express Malaysia",
       "sources": [
@@ -125,20 +125,20 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T21:14:07+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_03_b9082f28.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_03_b9082f28.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_03_7a9a3036.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_03_7a9a3036.jpg"
     },
     {
       "id": "art_sabah_04",
       "category": "sabah",
-      "title": "沙巴代表敦促对孟加达输电塔附近的斜坡进行永久性修复",
+      "title": "【沙巴要闻】 Sabah rep urges permanent slope repairs near Menggatal transmission tower",
       "titleBM": "Sabah rep urges permanent slope repairs near Menggatal transmission tower",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFusXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQe VBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHR VX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">沙巴代表敦促对孟加达输电线路附近的斜坡进行永久性修复",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFuSXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQeVBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHRVX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">Sabah rep urges permanent slope repairs near Menggatal transmission",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFuSXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQeVBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHRVX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">Sabah rep urges permanent slope repairs near Menggatal transmission tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
       "source": "The Star",
       "sources": [
@@ -150,70 +150,20 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T09:18:00+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_04_094e3960.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_04_094e3960.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_04_22e924c9.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_04_22e924c9.jpg"
     },
     {
       "id": "art_sabah_05",
       "category": "sabah",
-      "title": "原则上同意数字单程通行证可简化斯瓦克、沙巴和文莱之间的旅行",
-      "titleBM": "Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJ PYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTz hLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP？oc=5\" target=\"_blank\">原则上同意数字单程通行证，以方便斯瓦克、沙巴和文莱之间的旅行</a>&nbsp",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DayakDaily</font>",
-      "source": "DayakDaily",
-      "sources": [
-        "DayakDaily"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-06T09:09:17+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_05_e1bb7db9.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_05_e1bb7db9.jpg"
-    },
-    {
-      "id": "art_sabah_06",
-      "category": "sabah",
-      "title": "观看 比利亚雷亚尔 VS 沙巴",
-      "titleBM": "Watch Villarreal vs Sabah",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2M GJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">观看比利亚雷亚尔 vs 沙巴</a>  <font color=\"#6f6f6f\">TOD</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">Watch Villarreal vs Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TOD</font>",
-      "source": "TOD",
-      "sources": [
-        "TOD"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-06T20:37:50+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_06_0fcb50d9.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_06_0fcb50d9.jpg"
-    },
-    {
-      "id": "art_sabah_07",
-      "category": "sabah",
-      "title": "新加坡计划于 2027 年在沙巴和砂拉越设立领事馆",
+      "title": "【沙巴要闻】 Singapore plans Sabah and Sarawak consulates for 2027",
       "titleBM": "Singapore plans Sabah and Sarawak consulates for 2027",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZT VMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">新加坡计划于 2027 年在沙巴和砂拉越设立领事馆</a>  <font color=\"#6f6f6f\">公民杂志</font>",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZTVMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">Singapore plans Sabah and Sarawak consulates for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizens Journal</font>",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZTVMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">Singapore plans Sabah and Sarawak consulates for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizens Journal</font>",
       "source": "Citizens Journal",
       "sources": [
@@ -225,124 +175,146 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T19:00:00+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_07_6c294851.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_07_6c294851.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_05_b5598ced.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_05_b5598ced.jpg"
     },
     {
-      "id": "art_sabah_08",
+      "id": "art_sabah_06",
       "category": "sabah",
-      "title": "JULITA 欢迎沙巴 2027 年预算重点关注福利、医疗保健和妇女发展",
+      "title": "【沙巴要闻】 Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
+      "titleBM": "Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DayakDaily</font>",
+      "source": "DayakDaily",
+      "sources": [
+        "DayakDaily"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-06T09:09:17+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_06_0f219146.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_06_0f219146.jpg"
+    },
+    {
+      "id": "art_sabah_07",
+      "category": "sabah",
+      "title": "【沙巴要闻】 JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT",
       "titleBM": "JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2pt WjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bm JDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA 欢迎沙巴 2027 年预算重点关注福利、医疗保健和",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Daily Bulletin</font>",
       "source": "Borneo Daily Bulletin",
       "sources": [
-        "Borneo Daily Bulletin",
-        "Daily Express Malaysia",
-        "Newswav"
+        "Borneo Daily Bulletin"
       ],
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNV9LNTRTUDRMOUlBam5yMHhIdDljUGtra1lCck5DNTVRV2dPdDhFSnJQTy1reGVyM0JrXzM2eFdwbGxHSnhCYkVMM1ZzWDRCNW9EYnYwb3QwMDlNREMwTXllRllCX3ZqRENzYWwyZUhOZWF5Q3RPV0dGMlBGWUMta3M4SGlvcmEyeDMyeXBVUGZ6NFVPZ1gxUVVNR0xmY3Jj?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVl2MWtpTm1PMElKRk1uWjl3N2Z5N3k3c3ZoWEhnRUtpNkZpVGxOTUtUZlhoeHZLb0tUVUdhMTVsRXVqQzk1RE9GZ2FJNFRycDhoMTd4aWxMa3JJQzRpaFpoT2ZCTW5rUkxKRVhVeVBKVS1KUmdEUXBLVzltbE5MbWtmQ05TSUZwRE5JWWdjQ2xmcUNrNjNNaEtFdUh4Tnl5ai1VNw?oc=5",
         "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5"
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T18:15:01+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_08_ee944ac7.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_08_ee944ac7.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_07_282fc5c0.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_07_282fc5c0.jpg"
+    },
+    {
+      "id": "art_sabah_08",
+      "category": "sabah",
+      "title": "【沙巴要闻】 Single Digital Pass For Sarawak, Sabah & Brunei Under Study - Unit Komunikasi Awam Sarawak (UKAS)",
+      "titleBM": "Single Digital Pass For Sarawak, Sabah & Brunei Under Study - Unit Komunikasi Awam Sarawak (UKAS)",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5\" target=\"_blank\">Single Digital Pass For Sarawak, Sabah & Brunei Under Study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit Komunikasi Awam Sarawak (UKAS)</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5\" target=\"_blank\">Single Digital Pass For Sarawak, Sabah & Brunei Under Study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit Komunikasi Awam Sarawak (UKAS)</font>",
+      "source": "Google News Sabah (ZH)",
+      "sources": [
+        "Google News Sabah (EN)",
+        "Google News Sabah (ZH)"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-07T01:46:52+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_08_b7293b56.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_08_b7293b56.jpg"
     },
     {
       "id": "art_sabah_09",
       "category": "sabah",
-      "title": "沙巴提议为2027年沙巴旅游年举办国际美食节",
-      "titleBM": "Sabah proposes international food festival for Visit Sabah Year 2027",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5T OGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDF KTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYULc1dS1veHRjSkw40g G-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUm",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5\" target=\"_blank\">Sabah proposes international food festival for Visit Sabah Year 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
-      "source": "NST Online",
+      "title": "【沙巴要闻】 Sabah's strength lies in the middle of path, not division",
+      "titleBM": "Sabah's strength lies in the middle of path, not division",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LW",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5\" target=\"_blank\">Sabah's strength lies in the middle of path, not division</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+      "source": "Jesselton Times",
       "sources": [
-        "NST Online"
+        "Jesselton Times"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5"
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-06T04:52:41+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "original_published_at": "2026-12-07T00:21:50+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_09_c814058b.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_09_c814058b.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_09_ba6b1f58.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_09_ba6b1f58.jpg"
     },
     {
-      "id": "art_sabah_10",
-      "category": "sabah",
-      "title": "Pejuang：不要让沙巴学生为SPM泄露付出代价",
-      "titleBM": "Don’t make Sabah students pay for SPM leak: Pejuang",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4b l9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZ ycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5\" target=\"_blank\">不要让沙巴学生为 SPM 泄露付出代价：Pejuang<",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5\" target=\"_blank\">Don’t make Sabah students pay for SPM leak: Pejuang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "source": "Daily Express Malaysia",
+      "id": "art_national_10",
+      "category": "national",
+      "title": "【全国要闻】 Growing old, growing costs",
+      "titleBM": "Growing old, growing costs",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5\" target=\"_blank\">Growing old, growing costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5\" target=\"_blank\">Growing old, growing costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+      "source": "The Star",
       "sources": [
-        "Daily Express Malaysia"
+        "The Star"
       ],
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5"
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-06T14:29:08+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "original_published_at": "2026-12-07T00:14:02+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_10_81b8bc8e.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_10_81b8bc8e.jpg"
+      "geo_scope": "national",
+      "cover": "./assets/covers/cover_20261207_national_art_national_10_7821db8e.jpg",
+      "cover_image": "./assets/covers/cover_20261207_national_art_national_10_7821db8e.jpg"
     },
     {
       "id": "art_sabah_11",
       "category": "sabah",
-      "title": "沙巴水警破获125万令吉涉嫌走私柴油案",
-      "titleBM": "Sabah marine police uncover suspected diesel smuggling operations in RM1.25m bust",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyN TBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUPUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZH VXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUTVbS1jQUE1VkxZcHRxeGF RcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5\" target=\"_blank\">沙巴水警发现疑似死亡",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5\" target=\"_blank\">Sabah marine police uncover suspected diesel smuggling operations in RM1.25m bust</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
-      "source": "Malay Mail",
-      "sources": [
-        "Malay Mail"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-06T03:09:48+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_11_1912ef7f.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_11_1912ef7f.jpg"
-    },
-    {
-      "id": "art_sabah_12",
-      "category": "sabah",
-      "title": "UMS 旨在促进公民科学，将沙巴社区转变为研究共同创造者",
+      "title": "【沙巴要闻】 UMS aims to boost citizen science to turn Sabah communities into research co-creators",
       "titleBM": "UMS aims to boost citizen science to turn Sabah communities into research co-creators",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU 1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN 6WJI5SmpIOEPFY0FLZmFxczhfbEZRULFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZU VzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS 旨在促进公民科学，使沙巴社区变得社区化",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN6WjI5SmpIOEpFY0FLZmFxczhfbEZRUlFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZUVzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS aims to boost citizen science to turn Sabah communi",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN6WjI5SmpIOEpFY0FLZmFxczhfbEZRUlFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZUVzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS aims to boost citizen science to turn Sabah communities into research co-creators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
       "source": "Daily Express Malaysia",
       "sources": [
@@ -354,20 +326,95 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T11:05:53+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_12_087d5f89.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_12_087d5f89.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_11_4718f05b.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_11_4718f05b.jpg"
     },
     {
-      "id": "art_sabah_13",
+      "id": "art_national_12",
+      "category": "national",
+      "title": "【全国要闻】 Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"",
+      "titleBM": "Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5\" target=\"_blank\">Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+      "source": "Jesselton Times",
+      "sources": [
+        "Jesselton Times"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-07T00:36:22+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
+      "is_updated": false,
+      "geo_scope": "national",
+      "cover": "./assets/covers/cover_20261207_national_art_national_12_8a24a61c.jpg",
+      "cover_image": "./assets/covers/cover_20261207_national_art_national_12_8a24a61c.jpg"
+    },
+    {
+      "id": "art_national_13",
+      "category": "national",
+      "title": "【全国要闻】 Students need clear updates and practical help, says academic",
+      "titleBM": "Students need clear updates and practical help, says academic",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5\" target=\"_blank\">Students need clear updates and practical help, says academic</a>&nbsp;&nbsp;<font color=\"#",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5\" target=\"_blank\">Students need clear updates and practical help, says academic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+      "source": "The Star",
+      "sources": [
+        "The Star"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-06T23:29:32+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
+      "is_updated": false,
+      "geo_scope": "national",
+      "cover": "./assets/covers/cover_20261207_national_art_national_13_e1268eb6.jpg",
+      "cover_image": "./assets/covers/cover_20261207_national_art_national_13_e1268eb6.jpg"
+    },
+    {
+      "id": "art_national_14",
+      "category": "national",
+      "title": "【全国要闻】 A kinder way to parent",
+      "titleBM": "A kinder way to parent",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5\" target=\"_blank\">A kinder way to parent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5\" target=\"_blank\">A kinder way to parent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+      "source": "The Star",
+      "sources": [
+        "The Star"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-07T00:09:49+00:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
+      "is_updated": false,
+      "geo_scope": "national",
+      "cover": "./assets/covers/cover_20261207_national_art_national_14_eb226527.jpg",
+      "cover_image": "./assets/covers/cover_20261207_national_art_national_14_eb226527.jpg"
+    },
+    {
+      "id": "art_sabah_15",
       "category": "sabah",
-      "title": "沙巴总公司应该明确立场或退出：杰弗里",
+      "title": "【沙巴要闻】 Sabah AG should be clear on stand or quit: Jeffrey",
       "titleBM": "Sabah AG should be clear on stand or quit: Jeffrey",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ 2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">沙巴股份公司应该明确立场：杰弗里</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">Sabah AG should be clear on stand or quit: Jeffrey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">Sabah AG should be clear on stand or quit: Jeffrey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
       "source": "Daily Express Malaysia",
       "sources": [
@@ -379,68 +426,13 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-06T07:40:35+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
+      "collected_at": "2026-12-07T10:43:52.666441+08:00",
+      "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+      "updated_at": "2026-12-07T10:44:56.021386+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_13_6f8b6366.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_13_6f8b6366.jpg"
-    },
-    {
-      "id": "art_national_14",
-      "category": "national",
-      "title": "2,000 人参加 Majaps 35 周年慈善跑",
-      "titleBM": "2,000 join Majaps 35th anniversary charity run",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVc nVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5\" target=\"_blank\">2,000 人参加 Majaps 35 周年慈善跑</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5\" target=\"_blank\">2,000 join Majaps 35th anniversary charity run</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "source": "Daily Express Malaysia",
-      "sources": [
-        "Daily Express Malaysia"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-06T16:08:27+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
-      "is_updated": false,
-      "geo_scope": "national",
-      "cover": "./assets/covers/cover_20261207_national_art_national_14_a71cc0ee.jpg",
-      "cover_image": "./assets/covers/cover_20261207_national_art_national_14_a71cc0ee.jpg"
-    },
-    {
-      "id": "art_sabah_15",
-      "category": "sabah",
-      "title": "超越西必洛：山打根寻求将旅游资金带入城镇",
-      "titleBM": "Beyond Sepilok: Sandakan seeks to bring tourism dollars into town",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUN HbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1 pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5\" target=\"_blank\">超越西必洛：山打根寻求将旅游业收入引入城镇</a>  <font color=\"#6",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5\" target=\"_blank\">Beyond Sepilok: Sandakan seeks to bring tourism dollars into town</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "source": "Daily Express Malaysia",
-      "sources": [
-        "Daily Express Malaysia"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nYjlHa1RNbTdGNjFwR1RUeVh6aDg2MTFQZnZGVXBiSzZhNlpXSThuN0xhNVp4NEhpVU9abDBJRVdKRG8xWTNvb0FBckl0Y3Yya0hfVFZnaFZBdUxzMTJiQy1BYw?oc=5",
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54aEdnQkY5c0pUd3draXpENFJlV3lDQWNfQ2VUWWluc214OVpoQ0hQSllhNzhUMkdCRm5zcnZpZmllYVZDbWNPNGhRMk5uWmNUckpvckxsZ1RUaXhmcU1hNG1B?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUNMRWhZNnlzal9JX0RldnZEWnBOWkQ1NUhsTzBiemlvVC05N3B0cXFnT0s1MFVYUHkzeGtBRFFsdE5KbHhUeFQ1Z3RVaHhqUkhKZDE0TEdNRVFLaTZBV1J0dUV5dUF1d0tWQ3VNS3pwZDVhTjRtOUJDSVNVZWVob1dUS1pkMTVlbUJ5X2hpZEJNbnFwb1c0?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXRNcDMtbkwtTkxCekdjeHhTRk1xSTBXd2dXWGJTTWlvMDU0UWhKMnRaWWVuZVpBc3lOUkpPeVlnUDJqemU0NElzWk4wNXpuSU1aVUFEQ3RHTm5WS3BnR2NPU1FPU2txTkktdnE4QnJMbHA0M3hUaURsdzBiUFdNRmNVZHdaUkZjdUtuMWxCbjNkLUZjSHV0eTYxUGJHUlhYanlPM19yTUVIZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFlPR0NrYmt2OVNIbmNWSk93SUdweVJDMVdXak82Q3dNQXkyQTBYcXRlREx1LWpZMlNkYWpWa082T21ya0Rob2JfUm44ZEVZeFNrZFdtbUVDOTd1QWluR0pMWmx4NTcyU0pxMDZhc2ZMbkZDTXJxOHlyWV9iOXM2c3F5dWwzd3FENUdrRVpQbFZieXNsdmZUdFRoLTltaEpBMU5sWmZXV09UdHQ4MjlxNkNkdERncV8wQ3dYdzFWS0tlSkFmcE1HUw?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-06T06:03:37+00:00",
-      "collected_at": "2026-12-07T05:50:55.341624+08:00",
-      "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-      "updated_at": "2026-12-07T05:51:53.706118+08:00",
-      "is_updated": false,
-      "geo_scope": "sandakan",
-      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_15_5170adbe.jpg",
-      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_15_5170adbe.jpg"
+      "cover": "./assets/covers/cover_20261207_sabah_art_sabah_15_d4170c5b.jpg",
+      "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_15_d4170c5b.jpg"
     }
   ],
   "events": [
@@ -494,9 +486,34 @@
       {
         "id": "art_sabah_01",
         "category": "sabah",
-        "title": "马来西亚、文莱考虑在沙巴、砂拉越和文莱之间旅行使用单一数字通行证",
+        "title": "【沙巴要闻】 Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric",
+        "titleBM": "Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5\" target=\"_blank\">Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+        "source": "Jesselton Times",
+        "sources": [
+          "Jesselton Times"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T00:32:10+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_01_6e4555f4.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_01_6e4555f4.jpg"
+      },
+      {
+        "id": "art_sabah_02",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
         "titleBM": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVm OERPadNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0E wdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVG pxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5\" target=\"_blank\">Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
         "source": "Malay Mail",
         "sources": [
@@ -510,45 +527,20 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T12:14:04+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_01_9179e44a.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_01_9179e44a.jpg"
-      },
-      {
-        "id": "art_national_02",
-        "category": "national",
-        "title": "比利亚雷亚尔",
-        "titleBM": "Villarreal",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXR USmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5\" target=\"_blank\">比利亚雷亚尔 - 沙巴足球俱乐部</a>  <font color=\"#6f6f6f\">Flashscore.com</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5\" target=\"_blank\">Villarreal - Sabah FC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Flashscore.com</font>",
-        "source": "Flashscore.com",
-        "sources": [
-          "Flashscore.com"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T14:29:06+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "national",
-        "cover": "./assets/covers/cover_20261207_national_art_national_02_91faa6f3.jpg",
-        "cover_image": "./assets/covers/cover_20261207_national_art_national_02_91faa6f3.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_02_36daff3c.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_02_36daff3c.jpg"
       },
       {
         "id": "art_sabah_03",
         "category": "sabah",
-        "title": "延迟的 MACC 沙巴综合体 95 件已完成",
+        "title": "【沙巴要闻】 Delayed MACC Sabah complex 95pc complete",
         "titleBM": "Delayed MACC Sabah complex 95pc complete",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1Fla UZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">延迟的 MACC 沙巴综合体 95 件已完成</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1FlaUZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">Delayed MACC Sabah complex 95pc complete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1FlaUZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">Delayed MACC Sabah complex 95pc complete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "source": "Daily Express Malaysia",
         "sources": [
@@ -560,20 +552,20 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T21:14:07+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_03_b9082f28.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_03_b9082f28.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_03_7a9a3036.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_03_7a9a3036.jpg"
       },
       {
         "id": "art_sabah_04",
         "category": "sabah",
-        "title": "沙巴代表敦促对孟加达输电塔附近的斜坡进行永久性修复",
+        "title": "【沙巴要闻】 Sabah rep urges permanent slope repairs near Menggatal transmission tower",
         "titleBM": "Sabah rep urges permanent slope repairs near Menggatal transmission tower",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFusXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQe VBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHR VX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">沙巴代表敦促对孟加达输电线路附近的斜坡进行永久性修复",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFuSXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQeVBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHRVX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">Sabah rep urges permanent slope repairs near Menggatal transmission",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFuSXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQeVBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHRVX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">Sabah rep urges permanent slope repairs near Menggatal transmission tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
         "source": "The Star",
         "sources": [
@@ -585,70 +577,20 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T09:18:00+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_04_094e3960.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_04_094e3960.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_04_22e924c9.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_04_22e924c9.jpg"
       },
       {
         "id": "art_sabah_05",
         "category": "sabah",
-        "title": "原则上同意数字单程通行证可简化斯瓦克、沙巴和文莱之间的旅行",
-        "titleBM": "Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJ PYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTz hLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP？oc=5\" target=\"_blank\">原则上同意数字单程通行证，以方便斯瓦克、沙巴和文莱之间的旅行</a>&nbsp",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DayakDaily</font>",
-        "source": "DayakDaily",
-        "sources": [
-          "DayakDaily"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T09:09:17+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_05_e1bb7db9.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_05_e1bb7db9.jpg"
-      },
-      {
-        "id": "art_sabah_06",
-        "category": "sabah",
-        "title": "观看 比利亚雷亚尔 VS 沙巴",
-        "titleBM": "Watch Villarreal vs Sabah",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2M GJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">观看比利亚雷亚尔 vs 沙巴</a>  <font color=\"#6f6f6f\">TOD</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">Watch Villarreal vs Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TOD</font>",
-        "source": "TOD",
-        "sources": [
-          "TOD"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T20:37:50+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_06_0fcb50d9.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_06_0fcb50d9.jpg"
-      },
-      {
-        "id": "art_sabah_07",
-        "category": "sabah",
-        "title": "新加坡计划于 2027 年在沙巴和砂拉越设立领事馆",
+        "title": "【沙巴要闻】 Singapore plans Sabah and Sarawak consulates for 2027",
         "titleBM": "Singapore plans Sabah and Sarawak consulates for 2027",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZT VMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">新加坡计划于 2027 年在沙巴和砂拉越设立领事馆</a>  <font color=\"#6f6f6f\">公民杂志</font>",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZTVMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">Singapore plans Sabah and Sarawak consulates for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizens Journal</font>",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZTVMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">Singapore plans Sabah and Sarawak consulates for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizens Journal</font>",
         "source": "Citizens Journal",
         "sources": [
@@ -660,124 +602,146 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T19:00:00+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_07_6c294851.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_07_6c294851.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_05_b5598ced.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_05_b5598ced.jpg"
       },
       {
-        "id": "art_sabah_08",
+        "id": "art_sabah_06",
         "category": "sabah",
-        "title": "JULITA 欢迎沙巴 2027 年预算重点关注福利、医疗保健和妇女发展",
+        "title": "【沙巴要闻】 Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
+        "titleBM": "Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DayakDaily</font>",
+        "source": "DayakDaily",
+        "sources": [
+          "DayakDaily"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-06T09:09:17+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_06_0f219146.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_06_0f219146.jpg"
+      },
+      {
+        "id": "art_sabah_07",
+        "category": "sabah",
+        "title": "【沙巴要闻】 JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT",
         "titleBM": "JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2pt WjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bm JDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA 欢迎沙巴 2027 年预算重点关注福利、医疗保健和",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Daily Bulletin</font>",
         "source": "Borneo Daily Bulletin",
         "sources": [
-          "Borneo Daily Bulletin",
-          "Daily Express Malaysia",
-          "Newswav"
+          "Borneo Daily Bulletin"
         ],
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNV9LNTRTUDRMOUlBam5yMHhIdDljUGtra1lCck5DNTVRV2dPdDhFSnJQTy1reGVyM0JrXzM2eFdwbGxHSnhCYkVMM1ZzWDRCNW9EYnYwb3QwMDlNREMwTXllRllCX3ZqRENzYWwyZUhOZWF5Q3RPV0dGMlBGWUMta3M4SGlvcmEyeDMyeXBVUGZ6NFVPZ1gxUVVNR0xmY3Jj?oc=5",
-          "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVl2MWtpTm1PMElKRk1uWjl3N2Z5N3k3c3ZoWEhnRUtpNkZpVGxOTUtUZlhoeHZLb0tUVUdhMTVsRXVqQzk1RE9GZ2FJNFRycDhoMTd4aWxMa3JJQzRpaFpoT2ZCTW5rUkxKRVhVeVBKVS1KUmdEUXBLVzltbE5MbWtmQ05TSUZwRE5JWWdjQ2xmcUNrNjNNaEtFdUh4Tnl5ai1VNw?oc=5",
           "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T18:15:01+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_08_ee944ac7.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_08_ee944ac7.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_07_282fc5c0.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_07_282fc5c0.jpg"
+      },
+      {
+        "id": "art_sabah_08",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Single Digital Pass For Sarawak, Sabah & Brunei Under Study - Unit Komunikasi Awam Sarawak (UKAS)",
+        "titleBM": "Single Digital Pass For Sarawak, Sabah & Brunei Under Study - Unit Komunikasi Awam Sarawak (UKAS)",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5\" target=\"_blank\">Single Digital Pass For Sarawak, Sabah & Brunei Under Study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit Komunikasi Awam Sarawak (UKAS)</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5\" target=\"_blank\">Single Digital Pass For Sarawak, Sabah & Brunei Under Study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit Komunikasi Awam Sarawak (UKAS)</font>",
+        "source": "Google News Sabah (ZH)",
+        "sources": [
+          "Google News Sabah (EN)",
+          "Google News Sabah (ZH)"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T01:46:52+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_08_b7293b56.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_08_b7293b56.jpg"
       },
       {
         "id": "art_sabah_09",
         "category": "sabah",
-        "title": "沙巴提议为2027年沙巴旅游年举办国际美食节",
-        "titleBM": "Sabah proposes international food festival for Visit Sabah Year 2027",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5T OGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDF KTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYULc1dS1veHRjSkw40g G-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUm",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5\" target=\"_blank\">Sabah proposes international food festival for Visit Sabah Year 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
-        "source": "NST Online",
+        "title": "【沙巴要闻】 Sabah's strength lies in the middle of path, not division",
+        "titleBM": "Sabah's strength lies in the middle of path, not division",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LW",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5\" target=\"_blank\">Sabah's strength lies in the middle of path, not division</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+        "source": "Jesselton Times",
         "sources": [
-          "NST Online"
+          "Jesselton Times"
         ],
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5"
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-06T04:52:41+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "original_published_at": "2026-12-07T00:21:50+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_09_c814058b.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_09_c814058b.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_09_ba6b1f58.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_09_ba6b1f58.jpg"
       },
       {
-        "id": "art_sabah_10",
-        "category": "sabah",
-        "title": "Pejuang：不要让沙巴学生为SPM泄露付出代价",
-        "titleBM": "Don’t make Sabah students pay for SPM leak: Pejuang",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4b l9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZ ycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5\" target=\"_blank\">不要让沙巴学生为 SPM 泄露付出代价：Pejuang<",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5\" target=\"_blank\">Don’t make Sabah students pay for SPM leak: Pejuang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
+        "id": "art_national_10",
+        "category": "national",
+        "title": "【全国要闻】 Growing old, growing costs",
+        "titleBM": "Growing old, growing costs",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5\" target=\"_blank\">Growing old, growing costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5\" target=\"_blank\">Growing old, growing costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
         "sources": [
-          "Daily Express Malaysia"
+          "The Star"
         ],
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5"
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-06T14:29:08+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "original_published_at": "2026-12-07T00:14:02+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_10_81b8bc8e.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_10_81b8bc8e.jpg"
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_10_7821db8e.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_10_7821db8e.jpg"
       },
       {
         "id": "art_sabah_11",
         "category": "sabah",
-        "title": "沙巴水警破获125万令吉涉嫌走私柴油案",
-        "titleBM": "Sabah marine police uncover suspected diesel smuggling operations in RM1.25m bust",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyN TBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUPUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZH VXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUTVbS1jQUE1VkxZcHRxeGF RcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5\" target=\"_blank\">沙巴水警发现疑似死亡",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5\" target=\"_blank\">Sabah marine police uncover suspected diesel smuggling operations in RM1.25m bust</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
-        "source": "Malay Mail",
-        "sources": [
-          "Malay Mail"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T03:09:48+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_11_1912ef7f.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_11_1912ef7f.jpg"
-      },
-      {
-        "id": "art_sabah_12",
-        "category": "sabah",
-        "title": "UMS 旨在促进公民科学，将沙巴社区转变为研究共同创造者",
+        "title": "【沙巴要闻】 UMS aims to boost citizen science to turn Sabah communities into research co-creators",
         "titleBM": "UMS aims to boost citizen science to turn Sabah communities into research co-creators",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU 1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN 6WJI5SmpIOEPFY0FLZmFxczhfbEZRULFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZU VzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS 旨在促进公民科学，使沙巴社区变得社区化",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN6WjI5SmpIOEpFY0FLZmFxczhfbEZRUlFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZUVzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS aims to boost citizen science to turn Sabah communi",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN6WjI5SmpIOEpFY0FLZmFxczhfbEZRUlFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZUVzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS aims to boost citizen science to turn Sabah communities into research co-creators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "source": "Daily Express Malaysia",
         "sources": [
@@ -789,20 +753,95 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T11:05:53+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_12_087d5f89.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_12_087d5f89.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_11_4718f05b.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_11_4718f05b.jpg"
       },
       {
-        "id": "art_sabah_13",
+        "id": "art_national_12",
+        "category": "national",
+        "title": "【全国要闻】 Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"",
+        "titleBM": "Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5\" target=\"_blank\">Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+        "source": "Jesselton Times",
+        "sources": [
+          "Jesselton Times"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T00:36:22+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_12_8a24a61c.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_12_8a24a61c.jpg"
+      },
+      {
+        "id": "art_national_13",
+        "category": "national",
+        "title": "【全国要闻】 Students need clear updates and practical help, says academic",
+        "titleBM": "Students need clear updates and practical help, says academic",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5\" target=\"_blank\">Students need clear updates and practical help, says academic</a>&nbsp;&nbsp;<font color=\"#",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5\" target=\"_blank\">Students need clear updates and practical help, says academic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
+        "sources": [
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-06T23:29:32+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_13_e1268eb6.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_13_e1268eb6.jpg"
+      },
+      {
+        "id": "art_national_14",
+        "category": "national",
+        "title": "【全国要闻】 A kinder way to parent",
+        "titleBM": "A kinder way to parent",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5\" target=\"_blank\">A kinder way to parent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5\" target=\"_blank\">A kinder way to parent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
+        "sources": [
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T00:09:49+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_14_eb226527.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_14_eb226527.jpg"
+      },
+      {
+        "id": "art_sabah_15",
         "category": "sabah",
-        "title": "沙巴总公司应该明确立场或退出：杰弗里",
+        "title": "【沙巴要闻】 Sabah AG should be clear on stand or quit: Jeffrey",
         "titleBM": "Sabah AG should be clear on stand or quit: Jeffrey",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ 2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">沙巴股份公司应该明确立场：杰弗里</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">Sabah AG should be clear on stand or quit: Jeffrey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">Sabah AG should be clear on stand or quit: Jeffrey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "source": "Daily Express Malaysia",
         "sources": [
@@ -814,68 +853,13 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T07:40:35+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_13_6f8b6366.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_13_6f8b6366.jpg"
-      },
-      {
-        "id": "art_national_14",
-        "category": "national",
-        "title": "2,000 人参加 Majaps 35 周年慈善跑",
-        "titleBM": "2,000 join Majaps 35th anniversary charity run",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVc nVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5\" target=\"_blank\">2,000 人参加 Majaps 35 周年慈善跑</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5\" target=\"_blank\">2,000 join Majaps 35th anniversary charity run</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
-        "sources": [
-          "Daily Express Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T16:08:27+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "national",
-        "cover": "./assets/covers/cover_20261207_national_art_national_14_a71cc0ee.jpg",
-        "cover_image": "./assets/covers/cover_20261207_national_art_national_14_a71cc0ee.jpg"
-      },
-      {
-        "id": "art_sabah_15",
-        "category": "sabah",
-        "title": "超越西必洛：山打根寻求将旅游资金带入城镇",
-        "titleBM": "Beyond Sepilok: Sandakan seeks to bring tourism dollars into town",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUN HbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1 pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5\" target=\"_blank\">超越西必洛：山打根寻求将旅游业收入引入城镇</a>  <font color=\"#6",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5\" target=\"_blank\">Beyond Sepilok: Sandakan seeks to bring tourism dollars into town</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
-        "sources": [
-          "Daily Express Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nYjlHa1RNbTdGNjFwR1RUeVh6aDg2MTFQZnZGVXBiSzZhNlpXSThuN0xhNVp4NEhpVU9abDBJRVdKRG8xWTNvb0FBckl0Y3Yya0hfVFZnaFZBdUxzMTJiQy1BYw?oc=5",
-          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54aEdnQkY5c0pUd3draXpENFJlV3lDQWNfQ2VUWWluc214OVpoQ0hQSllhNzhUMkdCRm5zcnZpZmllYVZDbWNPNGhRMk5uWmNUckpvckxsZ1RUaXhmcU1hNG1B?oc=5",
-          "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUNMRWhZNnlzal9JX0RldnZEWnBOWkQ1NUhsTzBiemlvVC05N3B0cXFnT0s1MFVYUHkzeGtBRFFsdE5KbHhUeFQ1Z3RVaHhqUkhKZDE0TEdNRVFLaTZBV1J0dUV5dUF1d0tWQ3VNS3pwZDVhTjRtOUJDSVNVZWVob1dUS1pkMTVlbUJ5X2hpZEJNbnFwb1c0?oc=5",
-          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXRNcDMtbkwtTkxCekdjeHhTRk1xSTBXd2dXWGJTTWlvMDU0UWhKMnRaWWVuZVpBc3lOUkpPeVlnUDJqemU0NElzWk4wNXpuSU1aVUFEQ3RHTm5WS3BnR2NPU1FPU2txTkktdnE4QnJMbHA0M3hUaURsdzBiUFdNRmNVZHdaUkZjdUtuMWxCbjNkLUZjSHV0eTYxUGJHUlhYanlPM19yTUVIZw?oc=5",
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5",
-          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFlPR0NrYmt2OVNIbmNWSk93SUdweVJDMVdXak82Q3dNQXkyQTBYcXRlREx1LWpZMlNkYWpWa082T21ya0Rob2JfUm44ZEVZeFNrZFdtbUVDOTd1QWluR0pMWmx4NTcyU0pxMDZhc2ZMbkZDTXJxOHlyWV9iOXM2c3F5dWwzd3FENUdrRVpQbFZieXNsdmZUdFRoLTltaEpBMU5sWmZXV09UdHQ4MjlxNkNkdERncV8wQ3dYdzFWS0tlSkFmcE1HUw?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T06:03:37+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sandakan",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_15_5170adbe.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_15_5170adbe.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_15_d4170c5b.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_15_d4170c5b.jpg"
       }
     ],
     "2026-12-06": [
@@ -3298,9 +3282,34 @@
       {
         "id": "art_sabah_01",
         "category": "sabah",
-        "title": "马来西亚、文莱考虑在沙巴、砂拉越和文莱之间旅行使用单一数字通行证",
+        "title": "【沙巴要闻】 Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric",
+        "titleBM": "Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5\" target=\"_blank\">Constitutional Rights, Political Independence and Development: Why Sabah Needs More Than Political Rhetoric</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+        "source": "Jesselton Times",
+        "sources": [
+          "Jesselton Times"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXhGaGVDdWNxUWRJZVlmNllxTW1DcFRBVG1XS0FrTE1waXhKQ3MwdDlHcjBITnpSM1dHX1ZVdVk4RklEekxPZ1JxaDhhOC1LXy1hZU9fckgySGhWQ1JNYnc1WmlkNHBzSnU3VTNUMTA4dm03c2s1b1pBVnd2aEkwQU03LWZ3UXc5M1lDak9BTFhKVmJuRGVyTUU0eXByOE51bWNkQ2Fidm9PNXp6bGNSWEp1SHVZNTJfcGp1MUhnUEhpZHpXRHRFVFJuWllJYmkxanUtX2R5SE52VlVL0gHiAUFVX3lxTE5jcVFKdUNxWmM4UEZZT2EtVGFRaWVmbDdhdVN6N2FPWWxHVXQteHYxR0VaeE52RnVPUGlnQTJKQVh6TjdUWml1VjBaWkZzR0JBQ3VaTmJJdUFJdWp0U2tIODZRalVWend2QTYxREdKa2lSejhjTnF3X293dEpZQTFTb3doa3U5MlljREpuMmNEOTdCc1prM0c5am1DaGsxVGxvVDE5XzczYXBtTHhZVXlhUG93TV9lRDhjNDFzZ1lRWDdjSDBGWHpkWEFhSzNwUnRYbEo1TExjSFBKdzZZWGF4a0E?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T00:32:10+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_01_6e4555f4.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_01_6e4555f4.jpg"
+      },
+      {
+        "id": "art_sabah_02",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
         "titleBM": "Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVm OERPadNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0E wdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVG pxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQU9BRlF0VHcycmM2d1g2c2VuUDNUTU1hVDZjSmVmOERPaDNaZy11NzdjYUR5dWFQWk8zRkRXZEsxZ3ptb3ppWW93V25IME1XdEJBVVpzSENRMXVRZnZQZi1mSWtEcll4N1R4MEVlM0EwdGxYckNhR3JoSjBHM25YSWNQSVBVTExiZV9pN29qN2NYR1JEbEV0MWhsNU1FZGtYd2FRMGtfSnhZTzlON01ReUFGM3hTd1NNVGpxdmtFWFNmT2dHYWdUVTZ0SnFOWHc0OGdRbDhESl_SAd4BQVVfeXFMT0xUNkRJYVhyNkRielNBS05DMklwRXlXM3MwOUJ2NHpzT3RhOGNsMG9ld0VXTXdaZWlWSXVQX1o5ZWc2eWRfbS1zdWhQTnJzRmdoN05CX0pkaEUzTnVoNVdaS0hZV25CbnFqR1hEYzBnSVNlUXFxNkZPQWYyWHZ1Z2VzVUVmMDB4U0J5d3JGSTZqenAyTkV1a3ZxT0VMeEtDd2RBWmdjVUlGeUYxejhjUFhia1Fud1FqZ3REcWJzZVJFSlh5Vm9PNFJIWl84R1lyZ3VoaFV0MUxtQnltWThR?oc=5\" target=\"_blank\">Malaysia, Brunei eye single digital pass for travel between Sabah, Sarawak and Brunei</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
         "source": "Malay Mail",
         "sources": [
@@ -3314,45 +3323,20 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T12:14:04+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_01_9179e44a.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_01_9179e44a.jpg"
-      },
-      {
-        "id": "art_national_02",
-        "category": "national",
-        "title": "比利亚雷亚尔",
-        "titleBM": "Villarreal",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXR USmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5\" target=\"_blank\">比利亚雷亚尔 - 沙巴足球俱乐部</a>  <font color=\"#6f6f6f\">Flashscore.com</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5\" target=\"_blank\">Villarreal - Sabah FC</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Flashscore.com</font>",
-        "source": "Flashscore.com",
-        "sources": [
-          "Flashscore.com"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTBmWndaYS1aV1g2YldjNTNDMUNWY2d6NVlzREU2ZHdXbkFtYV8tNmszTXRUSmFxbFp0R2Nsa3JaNm10X2VVQUZud3ZtTG1XVzZhaUFkeXFaX2ZNMFM2S2VxUnB0SVVKc01DZnZBbXd5akI4Z2YwdEI2czVCVUJBOVFDd1BQT3c?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T14:29:06+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "national",
-        "cover": "./assets/covers/cover_20261207_national_art_national_02_91faa6f3.jpg",
-        "cover_image": "./assets/covers/cover_20261207_national_art_national_02_91faa6f3.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_02_36daff3c.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_02_36daff3c.jpg"
       },
       {
         "id": "art_sabah_03",
         "category": "sabah",
-        "title": "延迟的 MACC 沙巴综合体 95 件已完成",
+        "title": "【沙巴要闻】 Delayed MACC Sabah complex 95pc complete",
         "titleBM": "Delayed MACC Sabah complex 95pc complete",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1Fla UZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">延迟的 MACC 沙巴综合体 95 件已完成</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1FlaUZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">Delayed MACC Sabah complex 95pc complete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWNQcmJFRWlkajRaME5tdU0wV2RtUGFJR0hSSUVINXV0TFRLZUg2eUx0WG5BLVd2U1FlaUZ6NExCWDZmeHE4TWdEeS1JMDN1T1FQWXFNY05JR2V4T2JSVE9ENkJOUWQyT3pUa0w1c1h2aEM5WTZpclhUWjcyRkhnYlItd09CVXJlaHhDV1A4bzlCajdRdEE?oc=5\" target=\"_blank\">Delayed MACC Sabah complex 95pc complete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "source": "Daily Express Malaysia",
         "sources": [
@@ -3364,20 +3348,20 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T21:14:07+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_03_b9082f28.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_03_b9082f28.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_03_7a9a3036.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_03_7a9a3036.jpg"
       },
       {
         "id": "art_sabah_04",
         "category": "sabah",
-        "title": "沙巴代表敦促对孟加达输电塔附近的斜坡进行永久性修复",
+        "title": "【沙巴要闻】 Sabah rep urges permanent slope repairs near Menggatal transmission tower",
         "titleBM": "Sabah rep urges permanent slope repairs near Menggatal transmission tower",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFusXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQe VBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHR VX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">沙巴代表敦促对孟加达输电线路附近的斜坡进行永久性修复",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFuSXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQeVBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHRVX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">Sabah rep urges permanent slope repairs near Menggatal transmission",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXpoR3NOdVp2TktXM3dZTmR1NXlNbFJNczNIYVQxQWFuSXJrcUVxMzcyVk5COGVLUEkzR0ZiWlFLQm5YZVU3X0dPUkpRNHJQeVBoRml6WFRDb2pLckM3SFk2QXg3OUxGclZCSGFHMEJ1WDBYOW9haENEWFJuY1FWUG95WHgzOEZ3RHRVX3hHOG5DMjEta1ZlQ29abFBRa3AtNnFfZVA4QjUzQzQtUjRESzdjWk45OEJCemNjak5PWlk?oc=5\" target=\"_blank\">Sabah rep urges permanent slope repairs near Menggatal transmission tower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
         "source": "The Star",
         "sources": [
@@ -3389,70 +3373,20 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T09:18:00+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_04_094e3960.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_04_094e3960.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_04_22e924c9.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_04_22e924c9.jpg"
       },
       {
         "id": "art_sabah_05",
         "category": "sabah",
-        "title": "原则上同意数字单程通行证可简化斯瓦克、沙巴和文莱之间的旅行",
-        "titleBM": "Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJ PYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTz hLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP？oc=5\" target=\"_blank\">原则上同意数字单程通行证，以方便斯瓦克、沙巴和文莱之间的旅行</a>&nbsp",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DayakDaily</font>",
-        "source": "DayakDaily",
-        "sources": [
-          "DayakDaily"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T09:09:17+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_05_e1bb7db9.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_05_e1bb7db9.jpg"
-      },
-      {
-        "id": "art_sabah_06",
-        "category": "sabah",
-        "title": "观看 比利亚雷亚尔 VS 沙巴",
-        "titleBM": "Watch Villarreal vs Sabah",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2M GJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">观看比利亚雷亚尔 vs 沙巴</a>  <font color=\"#6f6f6f\">TOD</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">Watch Villarreal vs Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TOD</font>",
-        "source": "TOD",
-        "sources": [
-          "TOD"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T20:37:50+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_06_0fcb50d9.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_06_0fcb50d9.jpg"
-      },
-      {
-        "id": "art_sabah_07",
-        "category": "sabah",
-        "title": "新加坡计划于 2027 年在沙巴和砂拉越设立领事馆",
+        "title": "【沙巴要闻】 Singapore plans Sabah and Sarawak consulates for 2027",
         "titleBM": "Singapore plans Sabah and Sarawak consulates for 2027",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZT VMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">新加坡计划于 2027 年在沙巴和砂拉越设立领事馆</a>  <font color=\"#6f6f6f\">公民杂志</font>",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZTVMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">Singapore plans Sabah and Sarawak consulates for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizens Journal</font>",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0d6UUhrc09JVDQwY01CQkJicVhSeWhxYUE3bWg2MktMVEVrNjN4ZTVMejhLZFI1ZlNaTmpFWE1VT1FGS21hV29LUjNBR2pUTlpkRGJSdkxLZDdDMGllQURjcG9nOC1GblF0cy1WaV9OYVRIV3YxSW5kdWNibmZ0UQ?oc=5\" target=\"_blank\">Singapore plans Sabah and Sarawak consulates for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizens Journal</font>",
         "source": "Citizens Journal",
         "sources": [
@@ -3464,124 +3398,146 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T19:00:00+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_07_6c294851.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_07_6c294851.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_05_b5598ced.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_05_b5598ced.jpg"
       },
       {
-        "id": "art_sabah_08",
+        "id": "art_sabah_06",
         "category": "sabah",
-        "title": "JULITA 欢迎沙巴 2027 年预算重点关注福利、医疗保健和妇女发展",
+        "title": "【沙巴要闻】 Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
+        "titleBM": "Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5\" target=\"_blank\">Digital single pass to ease travel between S’wak, Sabah and Brunei agreed in principle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DayakDaily</font>",
+        "source": "DayakDaily",
+        "sources": [
+          "DayakDaily"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkdxbGFGSEdPdGZlVlZ0UldyOHVwY09Md3VQSjBvWDJWd0R6b3AtZVhVZldWSXNQTmhGbUcxUmtpbFliamJPYjF3dEpycVQ2c0U0SUJhbVo3Z3FaU2xDdnV6eE00MW5WcEJKTHJsZjM3RXg2cm93ekplTzhLcmtPZzY3MHprbm40N3JPek9OWWNDSWhoNTVaQkJ4bXlNdkhJVjBXU19hMndRSVZP?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-06T09:09:17+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_06_0f219146.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_06_0f219146.jpg"
+      },
+      {
+        "id": "art_sabah_07",
+        "category": "sabah",
+        "title": "【沙巴要闻】 JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT",
         "titleBM": "JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2pt WjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bm JDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA 欢迎沙巴 2027 年预算重点关注福利、医疗保健和",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5\" target=\"_blank\">JULITA WELCOMES SABAH BUDGET 2027’S FOCUS ON WELFARE, HEALTHCARE AND WOMEN’S DEVELOPMENT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Daily Bulletin</font>",
         "source": "Borneo Daily Bulletin",
         "sources": [
-          "Borneo Daily Bulletin",
-          "Daily Express Malaysia",
-          "Newswav"
+          "Borneo Daily Bulletin"
         ],
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNV9LNTRTUDRMOUlBam5yMHhIdDljUGtra1lCck5DNTVRV2dPdDhFSnJQTy1reGVyM0JrXzM2eFdwbGxHSnhCYkVMM1ZzWDRCNW9EYnYwb3QwMDlNREMwTXllRllCX3ZqRENzYWwyZUhOZWF5Q3RPV0dGMlBGWUMta3M4SGlvcmEyeDMyeXBVUGZ6NFVPZ1gxUVVNR0xmY3Jj?oc=5",
-          "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVl2MWtpTm1PMElKRk1uWjl3N2Z5N3k3c3ZoWEhnRUtpNkZpVGxOTUtUZlhoeHZLb0tUVUdhMTVsRXVqQzk1RE9GZ2FJNFRycDhoMTd4aWxMa3JJQzRpaFpoT2ZCTW5rUkxKRVhVeVBKVS1KUmdEUXBLVzltbE5MbWtmQ05TSUZwRE5JWWdjQ2xmcUNrNjNNaEtFdUh4Tnl5ai1VNw?oc=5",
           "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWNaSVBEcFYxdUdodDBnVnN3NmR4WmpvLWk0cl9MWWhrRjEtWkE5N0JYV0ZsTTlOMGg5b0RmMWZnV3pGWjBvRWQ1WGV3N2ptWjhweF9NMUlQRFZBU01ON2VlZ3R6MHE0cTFGSmVSMGI3YXA1WDlRUm1vSVdOdldPQzdCdnlFTTB3bmJDZ09OaVBmLXJ5UTdBZkJXdFkySHl2S2h6Y2laenpJV2E3MmNoYy1YRjdDMnlJcWZoWDAzYw?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T18:15:01+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_08_ee944ac7.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_08_ee944ac7.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_07_282fc5c0.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_07_282fc5c0.jpg"
+      },
+      {
+        "id": "art_sabah_08",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Single Digital Pass For Sarawak, Sabah & Brunei Under Study - Unit Komunikasi Awam Sarawak (UKAS)",
+        "titleBM": "Single Digital Pass For Sarawak, Sabah & Brunei Under Study - Unit Komunikasi Awam Sarawak (UKAS)",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5\" target=\"_blank\">Single Digital Pass For Sarawak, Sabah & Brunei Under Study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit Komunikasi Awam Sarawak (UKAS)</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5\" target=\"_blank\">Single Digital Pass For Sarawak, Sabah & Brunei Under Study</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit Komunikasi Awam Sarawak (UKAS)</font>",
+        "source": "Google News Sabah (ZH)",
+        "sources": [
+          "Google News Sabah (EN)",
+          "Google News Sabah (ZH)"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aVlpMMUs1RDRfaDJra09FMnRib0FMY1pYVHNkU2NVVnEtMVdsa0ZmQUltRlk3UTlwUFBxUHhYaDBabVltV19GeXZDS2xEZE5mblZ3ZUFwenJTWnRCOUJiY3d0SGhIZw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T01:46:52+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_08_b7293b56.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_08_b7293b56.jpg"
       },
       {
         "id": "art_sabah_09",
         "category": "sabah",
-        "title": "沙巴提议为2027年沙巴旅游年举办国际美食节",
-        "titleBM": "Sabah proposes international food festival for Visit Sabah Year 2027",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5T OGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDF KTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYULc1dS1veHRjSkw40g G-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUm",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5\" target=\"_blank\">Sabah proposes international food festival for Visit Sabah Year 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
-        "source": "NST Online",
+        "title": "【沙巴要闻】 Sabah's strength lies in the middle of path, not division",
+        "titleBM": "Sabah's strength lies in the middle of path, not division",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LW",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5\" target=\"_blank\">Sabah's strength lies in the middle of path, not division</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+        "source": "Jesselton Times",
         "sources": [
-          "NST Online"
+          "Jesselton Times"
         ],
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXZyZ18xdXpuMGhzRGF1bXppN19hSzdCYUU1Tm5TOGEzc0txSDNpdUpZQlFNaVhBTGxZdG96eVUxVnVYZWJFZ3FKVWRDUF9ubzNXYmhkTURQYmJaSUtvdmZsZng4aXNnRlNQRGgwWDFKTm12bk9CckdEYkNUQ3RNUHNEWXh0YWxVN3dkUFpOcHdNakpEY2F6eXdjSEQ3Sm85UDNzMnBIZFVqc0JYUlc1dS1veHRjSkw40gG-AUFVX3lxTE9fMkEzU0g3bkJqUGJ2dER5dzNfeHFYMW9ibmFScWwyMURvd196Z2VTUzZRZEhLSFRlTlJCZ0VMYjdycmZIMURTUmxjc05vbWRkX3VBdFY2bUpnTHpibVplb1BaUWNveVZNcHV4eXBpSjVXRFowWG9taFNOTG5jOTRkVE9jOEhSS2Zka2ZMM3RzNHZqNUNYanpoNGRLS29FUzlyNmxTNzR6blNseVNyQ2pOUWVGc3NzVUM2NGs0YWc?oc=5"
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUpHUlp4aVJtdUJGNlFSbDBha2JqM3RyZmQwMU1MdURvVDl0LVE2dFF0RUYwcmRZVUtaREk4RndINmwwb0g2NUlpYUFxd1FIekR1ZThFMzgwWGQ5YUZtcWFUaVQ4Wi1PZ3MwVHJ0UloxQ1NwS3lqVkNuUHkyT1ZBWUtpUF80NE5yWEFUNDJXdXRHX1dQVFRZeTVB0gGfAUFVX3lxTE9EX3BCRkNiZDJ0bFlvWXIwcUN1TVl5ZzF1b1hVczByT3BBWjVINVRhRFltRWRPUVpCRU1henlwb0xyZkNGYzZzUlZJbUhVM0NxVHFjU0xwLU96ZGZBd0pZV2hpelM4LWZvLVVVZlRUUldlNmJxMWI5bnpLTktyR0VCdEtNSXFVdFN6TGpEWk5lV09sNE0xbDY4cUxZWXUxZw?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-06T04:52:41+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "original_published_at": "2026-12-07T00:21:50+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_09_c814058b.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_09_c814058b.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_09_ba6b1f58.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_09_ba6b1f58.jpg"
       },
       {
-        "id": "art_sabah_10",
-        "category": "sabah",
-        "title": "Pejuang：不要让沙巴学生为SPM泄露付出代价",
-        "titleBM": "Don’t make Sabah students pay for SPM leak: Pejuang",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4b l9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZ ycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5\" target=\"_blank\">不要让沙巴学生为 SPM 泄露付出代价：Pejuang<",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5\" target=\"_blank\">Don’t make Sabah students pay for SPM leak: Pejuang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
+        "id": "art_national_10",
+        "category": "national",
+        "title": "【全国要闻】 Growing old, growing costs",
+        "titleBM": "Growing old, growing costs",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5\" target=\"_blank\">Growing old, growing costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5\" target=\"_blank\">Growing old, growing costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
         "sources": [
-          "Daily Express Malaysia"
+          "The Star"
         ],
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm93UlVLOGdFa3FsRkhlQy01Yl9IR2VFV19KWW5MQXF4RVZtWWRFaEhZVlFVZ1NPZVNSYUJadE9rem9XeDRiSXlJZEJXUEtfbG5FYVR4bl9odWhScVJVZ1dOVVJGanh3VzFDVFRkVHNqTlRvUGJmbnlKMVgwMVBIRHlTWi1SNmlfMlYzWFR6SW5TUzZycThPc3E1Z1d1RjlFR05mek5wd2xTdlFYaWU2SURXZTl4LVR4LTQzM2FfRFRST1lsWVRUbnFuMGM?oc=5"
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVJ1U1VyZUNUQVJvUXFab3VmOVpRbmowREhlaVFRc1NZX0NKRlBNV2xEMGpPN0xYdU0yQWFiOXM4aDFZNXdoMkhrX2M0QUxNaWNmcS1GdlZrbTFTckFhcU9jTWNDVmpuRHFuTVJ5TFdBcVVIbFcwU3VNU2VrM0tmSw?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-06T14:29:08+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "original_published_at": "2026-12-07T00:14:02+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_10_81b8bc8e.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_10_81b8bc8e.jpg"
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_10_7821db8e.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_10_7821db8e.jpg"
       },
       {
         "id": "art_sabah_11",
         "category": "sabah",
-        "title": "沙巴水警破获125万令吉涉嫌走私柴油案",
-        "titleBM": "Sabah marine police uncover suspected diesel smuggling operations in RM1.25m bust",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyN TBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUPUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZH VXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUTVbS1jQUE1VkxZcHRxeGF RcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5\" target=\"_blank\">沙巴水警发现疑似死亡",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5\" target=\"_blank\">Sabah marine police uncover suspected diesel smuggling operations in RM1.25m bust</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
-        "source": "Malay Mail",
-        "sources": [
-          "Malay Mail"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjJDVC0tVURwTThXV1lGV2pyNTBvTHIxZFdGMlpLX3g5cXhHUF9iTF9uS1dfMUpUR0htenlIQV9xdUtuOXlXSjF0emdlRl9QVm1scmxlcHhKZHVXU3NMWk1MY3BDY2VBVC1vZjRKbHY0eVlhMVJzUU5MSG5iTzF2TnI3SmxyRlFwOUtVbS1jQUE1VkxZcHRxeGFRcklYMVRadkJlM3hQdG9HQlFMVHU1c01YZy1KTTV5WDRKd05lRjFyMm5jNGxIcGNIZEJkSjctOE1FWg?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T03:09:48+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_11_1912ef7f.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_11_1912ef7f.jpg"
-      },
-      {
-        "id": "art_sabah_12",
-        "category": "sabah",
-        "title": "UMS 旨在促进公民科学，将沙巴社区转变为研究共同创造者",
+        "title": "【沙巴要闻】 UMS aims to boost citizen science to turn Sabah communities into research co-creators",
         "titleBM": "UMS aims to boost citizen science to turn Sabah communities into research co-creators",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU 1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN 6WJI5SmpIOEPFY0FLZmFxczhfbEZRULFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZU VzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS 旨在促进公民科学，使沙巴社区变得社区化",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN6WjI5SmpIOEpFY0FLZmFxczhfbEZRUlFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZUVzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS aims to boost citizen science to turn Sabah communi",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ2JrVWlSUzhGWTk3R1lMbU1fU2U2SEZLYjB0cC1pdzRvVVRXVW1sejZpZGs0YUd1anRZamZNM0pjaV9zQ25yU25lU1dRVnYtRVNiVjN6WjI5SmpIOEpFY0FLZmFxczhfbEZRUlFGUkFETFhXX0hKSE5vaENhX2JSWi12S3VfZDJNdUdoQkpzcWZUVzUtNHJtWkc1SHllZTl2WXJyb1A0eTFRX1BsZTdjMnBVZlJVdXBYVC1ieHBPd0VEZ3pOdzJKXzNR?oc=5\" target=\"_blank\">UMS aims to boost citizen science to turn Sabah communities into research co-creators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "source": "Daily Express Malaysia",
         "sources": [
@@ -3593,20 +3549,95 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T11:05:53+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_12_087d5f89.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_12_087d5f89.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_11_4718f05b.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_11_4718f05b.jpg"
       },
       {
-        "id": "art_sabah_13",
+        "id": "art_national_12",
+        "category": "national",
+        "title": "【全国要闻】 Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"",
+        "titleBM": "Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5\" target=\"_blank\">Duty Is Not Confrontation—And UMNO’s 24-Year Rule Exposes the Myth of \"Close Federal Ties\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+        "source": "Jesselton Times",
+        "sources": [
+          "Jesselton Times"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX0RZLWxWamMxb1ZXclNUWXo1endSa2JFMXpGY1JleWQxUm5XX1BJZk1DVEhILUNDTXNsaUJ4ZTltQmF6bDBnN0k1VUlxTUVzRnJvbVhXNVA0Z2RPVUdTSnVmci11ZUtZaGhTRWpOQzJUY1d0SmRGQVp3OW9mSFJJNDlWakNqZkIyU1ZMQ3BiMFo5NHRUeVdEOVVEV01OU0hFYWthY3dBRmFGb1lEcjF0cGwwS3J5VTk2VGpTRDNtVzNzZzU10gHKAUFVX3lxTE5hWkZmUi1JR3A5N25jdjRYUkkwREoxUDRnNWxabHJ1UXlVcElHZEVQZEw5dFBhbGZ6cVlkUm8zZm50M2J3OWVrUHFkd2dxcFN0cHZLOURXVm52N3dpaHNDQV94dDdBekFEdDBQOXdrWVZTVzgzUDdXZHdCX19hM3J3QU5SZEtKZ2E1RkR2MDVNSThnU2ZxRE5RMlExR2xqS2huOEdrQWxVbkstVlU2Y2ZTdHJUeGNUN0k5SE9tcnZrMEFSUWxxWnlGSlE?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T00:36:22+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_12_8a24a61c.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_12_8a24a61c.jpg"
+      },
+      {
+        "id": "art_national_13",
+        "category": "national",
+        "title": "【全国要闻】 Students need clear updates and practical help, says academic",
+        "titleBM": "Students need clear updates and practical help, says academic",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5\" target=\"_blank\">Students need clear updates and practical help, says academic</a>&nbsp;&nbsp;<font color=\"#",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5\" target=\"_blank\">Students need clear updates and practical help, says academic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
+        "sources": [
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWtacndBczBTcjJ5TVk4TTU0bkZoUmZURmpvLTVscXR0RVR4Z0Y2WUdPalgwUWdNTF84WXpYVF9pV0I1Vzl1QVdfOTZDaW5IakRSVjg1RmJadEZfY0tkdXQzZVRJbjU2TExmMkZoVVRlb0ZMbHFxXzgwS0pzcTFpTGl1UVNVYXc1YXJ2eTE2OU9TVE02ODRxSkFRd2w4Qkxsb2pOaldVSmkwY1I1R05F?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-06T23:29:32+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_13_e1268eb6.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_13_e1268eb6.jpg"
+      },
+      {
+        "id": "art_national_14",
+        "category": "national",
+        "title": "【全国要闻】 A kinder way to parent",
+        "titleBM": "A kinder way to parent",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5\" target=\"_blank\">A kinder way to parent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5\" target=\"_blank\">A kinder way to parent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
+        "sources": [
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WeFIwVjF0MjJ2VHZVMGdfbkFwX2Jfd2treGliZlc4LWZXdXljdThLUEtSS05BNHZ3NzV4ci1Mc3FfUTJOUnp3R01vVjA2YWk5QTlhY0kxRVpnOEhVblFCZm82RmdyU19DQXRORlVkOU9VNkVqUEFIMnVURXM?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-07T00:09:49+00:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
+        "is_updated": false,
+        "geo_scope": "national",
+        "cover": "./assets/covers/cover_20261207_national_art_national_14_eb226527.jpg",
+        "cover_image": "./assets/covers/cover_20261207_national_art_national_14_eb226527.jpg"
+      },
+      {
+        "id": "art_sabah_15",
         "category": "sabah",
-        "title": "沙巴总公司应该明确立场或退出：杰弗里",
+        "title": "【沙巴要闻】 Sabah AG should be clear on stand or quit: Jeffrey",
         "titleBM": "Sabah AG should be clear on stand or quit: Jeffrey",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ 2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">沙巴股份公司应该明确立场：杰弗里</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">Sabah AG should be clear on stand or quit: Jeffrey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdES1dFamFDcmtDRmdwRkhtMjljc2NWYXNyb29KZWxUM3liSTBLSTd0OTZmdF9uXzJCQmZ2bHRrWmFNTDFZZkdLN3JEVDhvbG13c3NuLWlpajVCdU5vV0ZCalpBaHFPcWg5UFBPb0UzN0tqcGlmaW9GalE3cmlNQzdpaGZSZDVPRHBPSEFCTUZFUmNERjV6V2hn?oc=5\" target=\"_blank\">Sabah AG should be clear on stand or quit: Jeffrey</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
         "source": "Daily Express Malaysia",
         "sources": [
@@ -3618,68 +3649,13 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-06T07:40:35+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
+        "collected_at": "2026-12-07T10:43:52.666441+08:00",
+        "site_published_at": "2026-12-07T10:44:56.021386+08:00",
+        "updated_at": "2026-12-07T10:44:56.021386+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_13_6f8b6366.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_13_6f8b6366.jpg"
-      },
-      {
-        "id": "art_national_14",
-        "category": "national",
-        "title": "2,000 人参加 Majaps 35 周年慈善跑",
-        "titleBM": "2,000 join Majaps 35th anniversary charity run",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVc nVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5\" target=\"_blank\">2,000 人参加 Majaps 35 周年慈善跑</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5\" target=\"_blank\">2,000 join Majaps 35th anniversary charity run</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
-        "sources": [
-          "Daily Express Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp2MGtxWGpBVlpxR2VvSWVqM0pMc0hxbnFoLUtZTlJqa25SeEZNV09NVk5oWUZxcnlVcnVTTk1yYnlhOHdoTXhvdDN6cmlTaU02a1dOcV9rZTZEOHBUZkpsLThqZmhGQUFTd2xDcEpYOTlEcnJhdU90VE5qRUlqSHFFWDZUSnpaRUFYSno5OWV5ZTRlbVE?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T16:08:27+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "national",
-        "cover": "./assets/covers/cover_20261207_national_art_national_14_a71cc0ee.jpg",
-        "cover_image": "./assets/covers/cover_20261207_national_art_national_14_a71cc0ee.jpg"
-      },
-      {
-        "id": "art_sabah_15",
-        "category": "sabah",
-        "title": "超越西必洛：山打根寻求将旅游资金带入城镇",
-        "titleBM": "Beyond Sepilok: Sandakan seeks to bring tourism dollars into town",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUN HbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1 pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5\" target=\"_blank\">超越西必洛：山打根寻求将旅游业收入引入城镇</a>  <font color=\"#6",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5\" target=\"_blank\">Beyond Sepilok: Sandakan seeks to bring tourism dollars into town</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
-        "sources": [
-          "Daily Express Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nYjlHa1RNbTdGNjFwR1RUeVh6aDg2MTFQZnZGVXBiSzZhNlpXSThuN0xhNVp4NEhpVU9abDBJRVdKRG8xWTNvb0FBckl0Y3Yya0hfVFZnaFZBdUxzMTJiQy1BYw?oc=5",
-          "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54aEdnQkY5c0pUd3draXpENFJlV3lDQWNfQ2VUWWluc214OVpoQ0hQSllhNzhUMkdCRm5zcnZpZmllYVZDbWNPNGhRMk5uWmNUckpvckxsZ1RUaXhmcU1hNG1B?oc=5",
-          "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUNMRWhZNnlzal9JX0RldnZEWnBOWkQ1NUhsTzBiemlvVC05N3B0cXFnT0s1MFVYUHkzeGtBRFFsdE5KbHhUeFQ1Z3RVaHhqUkhKZDE0TEdNRVFLaTZBV1J0dUV5dUF1d0tWQ3VNS3pwZDVhTjRtOUJDSVNVZWVob1dUS1pkMTVlbUJ5X2hpZEJNbnFwb1c0?oc=5",
-          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXRNcDMtbkwtTkxCekdjeHhTRk1xSTBXd2dXWGJTTWlvMDU0UWhKMnRaWWVuZVpBc3lOUkpPeVlnUDJqemU0NElzWk4wNXpuSU1aVUFEQ3RHTm5WS3BnR2NPU1FPU2txTkktdnE4QnJMbHA0M3hUaURsdzBiUFdNRmNVZHdaUkZjdUtuMWxCbjNkLUZjSHV0eTYxUGJHUlhYanlPM19yTUVIZw?oc=5",
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVJYV3kwMzlMZVNQMTNnR1Qza3N5LWg3ei1pdUlQZWF3NGhSTkppZTc4cTRNVVdfZFFDeVVaaUdkdEtNWUNHbFBrWjdYN3hKM29oRGVSUHA5RS0wMEFsVHpaQzVMUlhmLUZTQURQdHByVmlfYTYxUm55M1pfY1dxN0VYV3pvQnJoNGFzZzA3aGljbk5NMjNZbTI4NVRHUGVBYjU4UFU3Z003Mms?oc=5",
-          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFlPR0NrYmt2OVNIbmNWSk93SUdweVJDMVdXak82Q3dNQXkyQTBYcXRlREx1LWpZMlNkYWpWa082T21ya0Rob2JfUm44ZEVZeFNrZFdtbUVDOTd1QWluR0pMWmx4NTcyU0pxMDZhc2ZMbkZDTXJxOHlyWV9iOXM2c3F5dWwzd3FENUdrRVpQbFZieXNsdmZUdFRoLTltaEpBMU5sWmZXV09UdHQ4MjlxNkNkdERncV8wQ3dYdzFWS0tlSkFmcE1HUw?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-06T06:03:37+00:00",
-        "collected_at": "2026-12-07T05:50:55.341624+08:00",
-        "site_published_at": "2026-12-07T05:51:53.706118+08:00",
-        "updated_at": "2026-12-07T05:51:53.706118+08:00",
-        "is_updated": false,
-        "geo_scope": "sandakan",
-        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_15_5170adbe.jpg",
-        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_15_5170adbe.jpg"
+        "cover": "./assets/covers/cover_20261207_sabah_art_sabah_15_d4170c5b.jpg",
+        "cover_image": "./assets/covers/cover_20261207_sabah_art_sabah_15_d4170c5b.jpg"
       }
     ],
     "12/06": [
