@@ -1,0 +1,277 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-09_63e9575c",
+  "target_date": "2026-12-09",
+  "source_file_name": "西门看看网每日新闻_2026-12-09.md",
+  "source_file_id": "1UwXN9E2Oh5N6-d6YrhMpwvJscFa-gvWgjkAXcGsICBc",
+  "read_timestamp": "2026-12-09T05:50:16.877115+08:00",
+  "total_stories_found": 15,
+  "news_stories_count": 14,
+  "event_stories_count": 1,
+  "markdown_sha256": "63e9575c68f0cf57456f96ac164cf35955bd0a9d16aca5d0d33a670143a71dbf",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "补贴柴油弊案起获125万证物逮6男",
+      "body": "山打根海域两宗分别行动中，水警揭发涉嫌走私补贴柴油及船只之间非法转油，逮捕6名男子，扣押3艘船只及8250公升柴油，起获证物总值约125万令吉。警方指部分船只油箱经过非法改装，案件仍在调查中。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 补贴柴油弊案起获125万证物逮6男",
+      "title_bm": "补贴柴油弊案起获125万证物逮6男",
+      "body_bm": "山打根海域两宗分别行动中，水警揭发涉嫌走私补贴柴油及船只之间非法转油，逮捕6名男子，扣押3艘船只及8250公升柴油，起获证物总值约125万令吉。警方指部分船只油箱经过非法改装，案件仍在调查中。"
+    },
+    {
+      "index": 2,
+      "title": "丹绒巴拔议员促加快改善山打根基建",
+      "body": "丹绒巴拔州议员 Alex Thien Ching Qiang 促请沙巴州政府加快解决山打根长期面对的供水及供电中断、山体滑坡风险及公共基建老化问题。他说2027年州财政预算案增加的拨款，必须转化为居民实际感受到的改善，尤其在基本公用设施及公共安全方面。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 丹绒巴拔议员促加快改善山打根基建",
+      "title_bm": "丹绒巴拔议员促加快改善山打根基建",
+      "body_bm": "丹绒巴拔州议员 Alex Thien Ching Qiang 促请沙巴州政府加快解决山打根长期面对的供水及供电中断、山体滑坡风险及公共基建老化问题。他说2027年州财政预算案增加的拨款，必须转化为居民实际感受到的改善，尤其在基本公用设施及公共安全方面。"
+    },
+    {
+      "index": 3,
+      "title": "加拉敏丁垃圾道路港口房屋问题受关注",
+      "body": "有声音促请州政府立即关注加拉敏丁一带日益严重的垃圾问题、道路损坏、山打根港口设施及房屋需求。有关诉求指出，这些民生问题已影响居民日常生活及当地营商环境，需要州政府统筹处理。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 加拉敏丁垃圾道路港口房屋问题受关注",
+      "title_bm": "加拉敏丁垃圾道路港口房屋问题受关注",
+      "body_bm": "有声音促请州政府立即关注加拉敏丁一带日益严重的垃圾问题、道路损坏、山打根港口设施及房屋需求。有关诉求指出，这些民生问题已影响居民日常生活及当地营商环境，需要州政府统筹处理。"
+    },
+    {
+      "index": 4,
+      "title": "市区斗殴案11男被捕助查",
+      "body": "山打根市区 Pasar Bandar Ramai-Ramai 一带发生两批男子斗殴事件，据报有人持利器，警方逮捕11名男子助查。警方仍在调查斗殴原因及是否有人受伤，呼吁知情者提供线索。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Newswav"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 市区斗殴案11男被捕助查",
+      "title_bm": "市区斗殴案11男被捕助查",
+      "body_bm": "山打根市区 Pasar Bandar Ramai-Ramai 一带发生两批男子斗殴事件，据报有人持利器，警方逮捕11名男子助查。警方仍在调查斗殴原因及是否有人受伤，呼吁知情者提供线索。"
+    },
+    {
+      "index": 5,
+      "title": "山打根海军舰队跑吸引4620人参与",
+      "body": "第二届 Sandakan Navy Fleet Run 吸引4620名报名参与者，高于去年的约3000人。5公里欢乐跑于12月5日在山打根皇家海军基地举行，与 Karnival CIMIC 2026 同期进行，现场有军事展览、参观舰艇及演唱会等活动。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 山打根海军舰队跑吸引4620人参与",
+      "title_bm": "山打根海军舰队跑吸引4620人参与",
+      "body_bm": "第二届 Sandakan Navy Fleet Run 吸引4620名报名参与者，高于去年的约3000人。5公里欢乐跑于12月5日在山打根皇家海军基地举行，与 Karnival CIMIC 2026 同期进行，现场有军事展览、参观舰艇及演唱会等活动。"
+    },
+    {
+      "index": 6,
+      "title": "沙巴水灾疏散人数增至1131人",
+      "body": "沙巴水灾疏散人数在12月8日上午增至1131人，来自380个家庭，高于前一晚的583人。受影响居民来自两个县，其中 Beaufort 950人，Sook 181人，分散在临时疏散中心。截至当天上午8时，暂未接获死亡或受困在疏散中心以外的报告。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Free Malaysia Today"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 沙巴水灾疏散人数增至1131人",
+      "title_bm": "沙巴水灾疏散人数增至1131人",
+      "body_bm": "沙巴水灾疏散人数在12月8日上午增至1131人，来自380个家庭，高于前一晚的583人。受影响居民来自两个县，其中 Beaufort 950人，Sook 181人，分散在临时疏散中心。截至当天上午8时，暂未接获死亡或受困在疏散中心以外的报告。"
+    },
+    {
+      "index": 7,
+      "title": "沙巴提10项发展计划仅4项获联邦批准",
+      "body": "沙巴首席部长哈芝芝指出，沙巴政府在第13大马计划第二滚动计划下提呈10项总值24亿1000万令吉的优先发展计划，只有4项获得联邦政府批准，获批项目总值4亿零554万令吉。联邦政府在2027年仅拨出700万令吉，用于这4项获批计划的前期准备工作。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "星洲日报沙巴版"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 沙巴提10项发展计划仅4项获联邦批准",
+      "title_bm": "沙巴提10项发展计划仅4项获联邦批准",
+      "body_bm": "沙巴首席部长哈芝芝指出，沙巴政府在第13大马计划第二滚动计划下提呈10项总值24亿1000万令吉的优先发展计划，只有4项获得联邦政府批准，获批项目总值4亿零554万令吉。联邦政府在2027年仅拨出700万令吉，用于这4项获批计划的前期准备工作。"
+    },
+    {
+      "index": 8,
+      "title": "大马第二轮遣返约1450名缅甸籍扣留者",
+      "body": "马来西亚于12月8日开始第二轮遣返行动，约1450名缅甸籍扣留者被送往海军基地，再由3艘缅甸海军船只接载回国。有关行动引起人权组织关注，认为把人送回战乱国家可能带来风险，政府则称被遣返者为扣留者而非难民。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Dawn"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 大马第二轮遣返约1450名缅甸籍扣留者",
+      "title_bm": "大马第二轮遣返约1450名缅甸籍扣留者",
+      "body_bm": "马来西亚于12月8日开始第二轮遣返行动，约1450名缅甸籍扣留者被送往海军基地，再由3艘缅甸海军船只接载回国。有关行动引起人权组织关注，认为把人送回战乱国家可能带来风险，政府则称被遣返者为扣留者而非难民。"
+    },
+    {
+      "index": 9,
+      "title": "国会关注混合税务框架及多项课题",
+      "body": "国会下议院会议关注政府提出的混合税务框架，有议员询问结合消费税及销售与服务税元素的框架，是否允许供应链全程抵扣进项税。会议也涉及其他治理课题，本次会议为第15届国会第五会期第三次会议的收官会议。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Vibes"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 国会关注混合税务框架及多项课题",
+      "title_bm": "国会关注混合税务框架及多项课题",
+      "body_bm": "国会下议院会议关注政府提出的混合税务框架，有议员询问结合消费税及销售与服务税元素的框架，是否允许供应链全程抵扣进项税。会议也涉及其他治理课题，本次会议为第15届国会第五会期第三次会议的收官会议。"
+    },
+    {
+      "index": 10,
+      "title": "Pearly-Thinaah 以头号种子出战年终总决赛",
+      "body": "大马女双 Pearly Tan 与 Thinaah Muralitharan 以头号种子身份，出战12月9日至13日在杭州举行的 BWF 世界巡回赛总决赛，被分在 A 组。两人近期状态回升，在最近3个决赛中拿下2个冠军，有机会改善去年止步半决赛的成绩。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. Pearly-Thinaah 以头号种子出战年终总决赛",
+      "title_bm": "Pearly-Thinaah 以头号种子出战年终总决赛",
+      "body_bm": "大马女双 Pearly Tan 与 Thinaah Muralitharan 以头号种子身份，出战12月9日至13日在杭州举行的 BWF 世界巡回赛总决赛，被分在 A 组。两人近期状态回升，在最近3个决赛中拿下2个冠军，有机会改善去年止步半决赛的成绩。"
+    },
+    {
+      "index": 11,
+      "title": "Sabah FC 本周五主场迎战 Kuala Lumpur City",
+      "body": "Sabah FC 将于12月11日星期五下午5时，在超级联赛第10轮主场迎战 Kuala Lumpur City FC。Sabah FC 上一轮主场以3比0战胜 Melaka FC，Gonzalo Di Renzo 上演帽子戏法，本轮力争延续胜势。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sportradar"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. Sabah FC 本周五主场迎战 Kuala Lumpur City",
+      "title_bm": "Sabah FC 本周五主场迎战 Kuala Lumpur City",
+      "body_bm": "Sabah FC 将于12月11日星期五下午5时，在超级联赛第10轮主场迎战 Kuala Lumpur City FC。Sabah FC 上一轮主场以3比0战胜 Melaka FC，Gonzalo Di Renzo 上演帽子戏法，本轮力争延续胜势。"
+    },
+    {
+      "index": 12,
+      "title": "MH370 深海搜索于12月6日恢复",
+      "body": "马来西亚交通部宣布，MH370 客机残骸深海搜索行动已于12月6日恢复，由深海搜索船 Armada 86-05 在南印度洋指定目标海域进行，累计搜索期为60天，视天气及海况分阶段进行。有关海域经技术评估，被认为是找到客机机会最高的区域。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. MH370 深海搜索于12月6日恢复",
+      "title_bm": "MH370 深海搜索于12月6日恢复",
+      "body_bm": "马来西亚交通部宣布，MH370 客机残骸深海搜索行动已于12月6日恢复，由深海搜索船 Armada 86-05 在南印度洋指定目标海域进行，累计搜索期为60天，视天气及海况分阶段进行。有关海域经技术评估，被认为是找到客机机会最高的区域。"
+    },
+    {
+      "index": 13,
+      "title": "仙本那旅游部特工队11个月处理18宗事故",
+      "body": "沙巴政府截至今年11月已展开超过25次旅游安全联合执法行动，并处理18宗涉及游客安全的事故，以加强游客保障及维护旅游景区形象。仙本那旅游部特工队为其中重点执法力量，持续在热门旅游区巡查。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "星洲日报沙巴版"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 仙本那旅游部特工队11个月处理18宗事故",
+      "title_bm": "仙本那旅游部特工队11个月处理18宗事故",
+      "body_bm": "沙巴政府截至今年11月已展开超过25次旅游安全联合执法行动，并处理18宗涉及游客安全的事故，以加强游客保障及维护旅游景区形象。仙本那旅游部特工队为其中重点执法力量，持续在热门旅游区巡查。"
+    },
+    {
+      "index": 14,
+      "title": "房屋部新规2027年1月1日起实施",
+      "body": "房屋及地方政府部新规将于2027年1月1日起实施，数码买卖合约将成为强制要求，同时推出首付上限5%的优先购买计划。税务局也指出，扩大的首购族印花税令应在此前完成宪报颁布，买家受促留意新规细节。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Best Malaysia Properties"
+      ],
+      "source_urls": [],
+      "date": "2026-12-09",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 房屋部新规2027年1月1日起实施",
+      "title_bm": "房屋部新规2027年1月1日起实施",
+      "body_bm": "房屋及地方政府部新规将于2027年1月1日起实施，数码买卖合约将成为强制要求，同时推出首付上限5%的优先购买计划。税务局也指出，扩大的首购族印花税令应在此前完成宪报颁布，买家受促留意新规细节。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Midnight Sky Countdown at Bayu",
+      "body": "跨年倒数晚宴及倒数活动，在酒店13楼泳池畔举行，迎接2027年。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Sandakan 【活动目的与亮点】以高空泳池畔跨年倒数为卖点，集合晚宴、音乐及倒数氛围，让参与者在山打根市区迎接新年。现场安排倒数环节，适合家庭及朋友结伴参与。 【参与与咨询方式】每人 RM 100 nett，详情以 Ormond Sandakan 官方公布为准，咨询请留意 Ormond Sandakan 官方网站及官方 Facebook 专页"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM",
+        "location": "Ormond Sandakan，Bayu Level 13 Poolside",
+        "organizer": "Ormond Sandakan 【活动目的与亮点】以高空泳池畔跨年倒数为卖点，集合晚宴、音乐及倒数氛围，让参与者在山打根市区迎接新年。现场安排倒数环节，适合家庭及朋友结伴参与。 【参与与咨询方式】每人 RM 100 nett，详情以 Ormond Sandakan 官方公布为准，咨询请留意 Ormond Sandakan 官方网站及官方 Facebook 专页",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Midnight Sky Countdown at Bayu",
+      "title_bm": "Midnight Sky Countdown at Bayu",
+      "body_bm": "跨年倒数晚宴及倒数活动，在酒店13楼泳池畔举行，迎接2027年。"
+    }
+  ]
+}
