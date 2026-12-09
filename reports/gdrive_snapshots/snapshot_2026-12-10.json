@@ -1,0 +1,277 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-10_4259cfde",
+  "target_date": "2026-12-10",
+  "source_file_name": "西门看看网每日新闻_2026-12-10.md",
+  "source_file_id": "1AiK3OV-3clGbsxnzcHX4gFAyGiL5YQTUIa3jR6ZV-n4",
+  "read_timestamp": "2026-12-10T05:50:20.572346+08:00",
+  "total_stories_found": 15,
+  "news_stories_count": 14,
+  "event_stories_count": 1,
+  "markdown_sha256": "4259cfde9c516db43781cdf40e570d8920350420e39e2f932b98f62bfbc75805",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "山打根旅游协会促强化航空连通性",
+      "body": "山打根旅游协会欢迎沙巴州政府在州财政预算案中拨款推动 2027 沙巴旅游年，呼吁州旅游、文化及环境部把强化航空连通性列为重点策略，争取开通更多航线，带动旅游业、贸易及区域经济发展。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Newswav"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 山打根旅游协会促强化航空连通性",
+      "title_bm": "山打根旅游协会促强化航空连通性",
+      "body_bm": "山打根旅游协会欢迎沙巴州政府在州财政预算案中拨款推动 2027 沙巴旅游年，呼吁州旅游、文化及环境部把强化航空连通性列为重点策略，争取开通更多航线，带动旅游业、贸易及区域经济发展。"
+    },
+    {
+      "index": 2,
+      "title": "山打根人还在等水 州议员促交代水供拨款去向",
+      "body": "民兴党丹绒巴拔区州议员邓靖强发文告指出，首相去年表示有信心在 2026 年解决沙巴水供问题，但山打根多个住宅区及商业区仍接连断水。他促请联邦与州政府交代过去一年宣布的水供拨款有多少用在山打根，居民何时才能获得稳定供水。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "星洲日报沙巴"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 山打根人还在等水 州议员促交代水供拨款去向",
+      "title_bm": "山打根人还在等水 州议员促交代水供拨款去向",
+      "body_bm": "民兴党丹绒巴拔区州议员邓靖强发文告指出，首相去年表示有信心在 2026 年解决沙巴水供问题，但山打根多个住宅区及商业区仍接连断水。他促请联邦与州政府交代过去一年宣布的水供拨款有多少用在山打根，居民何时才能获得稳定供水。"
+    },
+    {
+      "index": 3,
+      "title": "山打根市区斗殴案 警方逮捕 11 名男子助查",
+      "body": "山打根警方逮捕 11 名男子，协助调查在 Pasar Bandar Ramai-Ramai 地区发生的两伙男子斗殴案，据信涉及利器。案件仍在调查中。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Newswav"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 山打根市区斗殴案 警方逮捕 11 名男子助查",
+      "title_bm": "山打根市区斗殴案 警方逮捕 11 名男子助查",
+      "body_bm": "山打根警方逮捕 11 名男子，协助调查在 Pasar Bandar Ramai-Ramai 地区发生的两伙男子斗殴案，据信涉及利器。案件仍在调查中。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴水警破补贴柴油走私案 起获总值 125 万令吉证物逮 6 男",
+      "body": "沙巴第四区水警在山打根海域展开两次行动，揭发船只非法改装油箱及转运补贴柴油，逮捕 6 名男子，起获 3 艘船及 8250 公升柴油，证物总值 125 万令吉。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴水警破补贴柴油走私案 起获总值 125 万令吉证物逮 6 男",
+      "title_bm": "沙巴水警破补贴柴油走私案 起获总值 125 万令吉证物逮 6 男",
+      "body_bm": "沙巴第四区水警在山打根海域展开两次行动，揭发船只非法改装油箱及转运补贴柴油，逮捕 6 名男子，起获 3 艘船及 8250 公升柴油，证物总值 125 万令吉。"
+    },
+    {
+      "index": 5,
+      "title": "名菲律宾人经山打根港口遣返",
+      "body": "沙巴移民局于 2026 年 12 月 3 日经山打根港口，以船只把 376 名菲律宾人遣返至菲律宾三宝颜市。今年以来沙巴已遣返超过万人，其中菲律宾人占多数。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "The Mindanao Sentinel"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 名菲律宾人经山打根港口遣返",
+      "title_bm": "名菲律宾人经山打根港口遣返",
+      "body_bm": "沙巴移民局于 2026 年 12 月 3 日经山打根港口，以船只把 376 名菲律宾人遣返至菲律宾三宝颜市。今年以来沙巴已遣返超过万人，其中菲律宾人占多数。"
+    },
+    {
+      "index": 6,
+      "title": "上议院通过 2027 年财政预算案",
+      "body": "国会上议院通过 2027 年供应法案。下议院本季会议历时 37 天，共通过包括 2027 年财政预算案在内的 12 项法案及多项动议，2026 年国会会期至此结束。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Media Selangor"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 上议院通过 2027 年财政预算案",
+      "title_bm": "上议院通过 2027 年财政预算案",
+      "body_bm": "国会上议院通过 2027 年供应法案。下议院本季会议历时 37 天，共通过包括 2027 年财政预算案在内的 12 项法案及多项动议，2026 年国会会期至此结束。"
+    },
+    {
+      "index": 7,
+      "title": "气候诉讼获准继续审理 政府森林覆盖承诺受挑战",
+      "body": "吉隆坡高庭允许 6 名青年继续挑战政府未能确保全国森林覆盖率维持在至少 50% 的做法。这起诉讼被视为具里程碑意义，接下来将进入实质审理阶段。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Channel News Asia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 气候诉讼获准继续审理 政府森林覆盖承诺受挑战",
+      "title_bm": "气候诉讼获准继续审理 政府森林覆盖承诺受挑战",
+      "body_bm": "吉隆坡高庭允许 6 名青年继续挑战政府未能确保全国森林覆盖率维持在至少 50% 的做法。这起诉讼被视为具里程碑意义，接下来将进入实质审理阶段。"
+    },
+    {
+      "index": 8,
+      "title": "马来西亚拟建两套主权人工智能系统",
+      "body": "据报道，马来西亚正筹备搭建两套相互独立的主权人工智能系统，一套采用中国技术，另一套采用美国技术。美方以出资支持第二套项目为条件介入，官员正研究两套系统如何协同运行及涉密数据如何分配保管。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "彭博社"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 马来西亚拟建两套主权人工智能系统",
+      "title_bm": "马来西亚拟建两套主权人工智能系统",
+      "body_bm": "据报道，马来西亚正筹备搭建两套相互独立的主权人工智能系统，一套采用中国技术，另一套采用美国技术。美方以出资支持第二套项目为条件介入，官员正研究两套系统如何协同运行及涉密数据如何分配保管。"
+    },
+    {
+      "index": 9,
+      "title": "陆兆福重回交通部上班 坦言任何决定都会被议论",
+      "body": "交通部长陆兆福于 2026 年 12 月 9 日重回交通部上班。他在记者会上坦言，无论任何决定都会有人讽刺、批评和嘲笑，但行动党议决尊重国家元首的劝告。同日也是第二财政部长阿米尔韩查最后一次出席内阁会议。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "百格新闻"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 陆兆福重回交通部上班 坦言任何决定都会被议论",
+      "title_bm": "陆兆福重回交通部上班 坦言任何决定都会被议论",
+      "body_bm": "交通部长陆兆福于 2026 年 12 月 9 日重回交通部上班。他在记者会上坦言，无论任何决定都会有人讽刺、批评和嘲笑，但行动党议决尊重国家元首的劝告。同日也是第二财政部长阿米尔韩查最后一次出席内阁会议。"
+    },
+    {
+      "index": 10,
+      "title": "羽毛球年终总决赛 Pearly-Thinaah 首战三局不敌韩国组合",
+      "body": "大马女双头号种子 Pearly Tan 与 Thinaah 在杭州举行的世界羽联年终总决赛小组赛首战，以 20 比 22、21 比 16、11 比 21 三局不敌韩国卫冕冠军 Baek Ha Na 与 Lee So Hee，接下来须力争胜仗保留出线希望。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Free Malaysia Today"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 羽毛球年终总决赛 Pearly-Thinaah 首战三局不敌韩国组合",
+      "title_bm": "羽毛球年终总决赛 Pearly-Thinaah 首战三局不敌韩国组合",
+      "body_bm": "大马女双头号种子 Pearly Tan 与 Thinaah 在杭州举行的世界羽联年终总决赛小组赛首战，以 20 比 22、21 比 16、11 比 21 三局不敌韩国卫冕冠军 Baek Ha Na 与 Lee So Hee，接下来须力争胜仗保留出线希望。"
+    },
+    {
+      "index": 11,
+      "title": "羽毛球年终总决赛 Sze Fei-Izzuddin 直落两局开门红",
+      "body": "大马男双 Goh Sze Fei 与 Nur Izzuddin Rumsani 在年终总决赛小组赛首战直落两局战胜丹麦组合 Daniel Lundgaard 与 Mads Vestergaard，取得开门红。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Free Malaysia Today"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 羽毛球年终总决赛 Sze Fei-Izzuddin 直落两局开门红",
+      "title_bm": "羽毛球年终总决赛 Sze Fei-Izzuddin 直落两局开门红",
+      "body_bm": "大马男双 Goh Sze Fei 与 Nur Izzuddin Rumsani 在年终总决赛小组赛首战直落两局战胜丹麦组合 Daniel Lundgaard 与 Mads Vestergaard，取得开门红。"
+    },
+    {
+      "index": 12,
+      "title": "足球超级联赛 Selangor 遭 DPMM 逼平 JDT 追至一分差距",
+      "body": "Selangor 在超级联赛以 3 比 3 战平 DPMM FC，赛季不败开局被终结。Johor Darul Ta'zim 随后以 3 比 0 战胜 Kuala Lumpur City，追至只差一分。Sabah FC 将于 2026 年 12 月 11 日主场迎战 Kuala Lumpur City。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Straits Score"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 足球超级联赛 Selangor 遭 DPMM 逼平 JDT 追至一分差距",
+      "title_bm": "足球超级联赛 Selangor 遭 DPMM 逼平 JDT 追至一分差距",
+      "body_bm": "Selangor 在超级联赛以 3 比 3 战平 DPMM FC，赛季不败开局被终结。Johor Darul Ta'zim 随后以 3 比 0 战胜 Kuala Lumpur City，追至只差一分。Sabah FC 将于 2026 年 12 月 11 日主场迎战 Kuala Lumpur City。"
+    },
+    {
+      "index": 13,
+      "title": "拿笃海域截获快艇 7 名男子涉携武器被查",
+      "body": "大马陆军在沙巴东海岸保安行动中，在拿笃附近丹绒峇都海域截获一艘可疑快艇，逮捕 7 名菲律宾男子，起获武器。当局正调查他们的身份、意图及是否与外国安全部队有关。马来西亚海事执法机构已加强东海岸海域巡逻及空中监视。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Business Today"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 拿笃海域截获快艇 7 名男子涉携武器被查",
+      "title_bm": "拿笃海域截获快艇 7 名男子涉携武器被查",
+      "body_bm": "大马陆军在沙巴东海岸保安行动中，在拿笃附近丹绒峇都海域截获一艘可疑快艇，逮捕 7 名菲律宾男子，起获武器。当局正调查他们的身份、意图及是否与外国安全部队有关。马来西亚海事执法机构已加强东海岸海域巡逻及空中监视。"
+    },
+    {
+      "index": 14,
+      "title": "沙巴 B40 群体明年获私人诊所治疗资助",
+      "body": "沙巴政府宣布，B40 群体明年起可获得私人诊所治疗资助。政府也已临时从西马调派 7 名医生到拿笃、山打根、根地咬及保佛医院服务。2027 年将在山打根、保佛及古达新设 3 间自闭症中心，提供早期干预服务。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "TV Sabah"
+      ],
+      "source_urls": [],
+      "date": "2026-12-10",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 沙巴 B40 群体明年获私人诊所治疗资助",
+      "title_bm": "沙巴 B40 群体明年获私人诊所治疗资助",
+      "body_bm": "沙巴政府宣布，B40 群体明年起可获得私人诊所治疗资助。政府也已临时从西马调派 7 名医生到拿笃、山打根、根地咬及保佛医院服务。2027 年将在山打根、保佛及古达新设 3 间自闭症中心，提供早期干预服务。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Midnight Sky Countdown at Bayu",
+      "body": "跨年倒数晚宴及倒数活动，现场有节日氛围及倒数环节。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Sandakan 【活动目的与亮点】以一晚三场庆祝、一场盛大倒数迎接新年，适合与家人朋友一同在泳池畔迎接跨年。 【参与与咨询方式】每人 RM 100 nett，详情请留意 Ormond Sandakan 官方网站及官方 Facebook 专页，暂未公布报名电话则写暂未公布。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM",
+        "location": "Ormond Sandakan，Bayu Level 13 Poolside",
+        "organizer": "Ormond Sandakan 【活动目的与亮点】以一晚三场庆祝、一场盛大倒数迎接新年，适合与家人朋友一同在泳池畔迎接跨年。 【参与与咨询方式】每人 RM 100 nett，详情请留意 Ormond Sandakan 官方网站及官方 Facebook 专页，暂未公布报名电话则写暂未公布。",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Midnight Sky Countdown at Bayu",
+      "title_bm": "Midnight Sky Countdown at Bayu",
+      "body_bm": "跨年倒数晚宴及倒数活动，现场有节日氛围及倒数环节。"
+    }
+  ]
+}
