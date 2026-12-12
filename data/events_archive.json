@@ -2,28 +2,6 @@
   {
     "id": 1,
     "month": "12",
-    "day": "06",
-    "full_date": "2026-12-06",
-    "end_date": "2026-12-12",
-    "name": "Sandakan Meow Run 2026",
-    "nameBM": "Sandakan Meow Run 2026",
-    "time": "暂未公布",
-    "timeBM": "暂未公布",
-    "location": "山打根，详细地点暂未公布",
-    "category": "市政公益",
-    "categoryBM": "市政公益",
-    "badgeColor": "bg-[#14532d] text-[#86efac]",
-    "desc": "暂未公布",
-    "descBM": "暂未公布",
-    "tel": "",
-    "source": "暂未公布 【活动目的与亮点】暂未公布 【参与与咨询方式】报名与咨询方式暂未公布，请留意主办方后续官方公布。",
-    "sourceBM": "暂未公布 【活动目的与亮点】暂未公布 【参与与咨询方式】报名与咨询方式暂未公布，请留意主办方后续官方公布。",
-    "countdown_days": 0,
-    "first_seen_date": "2026-11-21"
-  },
-  {
-    "id": 2,
-    "month": "12",
     "day": "31",
     "full_date": "2026-12-31",
     "end_date": "2026-12-31",
@@ -40,7 +18,7 @@
     "tel": "",
     "source": "Ormond Sandakan 【活动目的与亮点】以一晚三场庆祝、一场盛大倒数迎接新年，适合与家人朋友一同在泳池畔迎接跨年。 【参与与咨询方式】每人 RM 100 nett，详情请留意 Ormond Sandakan 官方网站及官方 Facebook 专页，暂未公布报名电话则写暂未公布。",
     "sourceBM": "Ormond Sandakan 【活动目的与亮点】以一晚三场庆祝、一场盛大倒数迎接新年，适合与家人朋友一同在泳池畔迎接跨年。 【参与与咨询方式】每人 RM 100 nett，详情请留意 Ormond Sandakan 官方网站及官方 Facebook 专页，暂未公布报名电话则写暂未公布。",
-    "countdown_days": 19,
+    "countdown_days": 18,
     "first_seen_date": "2026-12-06"
   }
 ]
