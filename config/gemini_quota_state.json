@@ -15,10 +15,10 @@
       "reservation_id": "res_2026-12-19_2_75459a4e",
       "timestamp": "2026-12-19T08:55:12.768301+08:00",
       "model": "gemini-3.5-flash-lite",
-      "status": "RESERVED"
+      "status": "FAILED_TRUNCATED"
     }
   ],
-  "last_updated": "2026-12-19T08:55:12.768301+08:00",
-  "status": "RESERVED",
+  "last_updated": "2026-12-19T08:55:52.687992+08:00",
+  "status": "FAILED_TRUNCATED",
   "initialization_mode": "AUTHORIZED_PHASE_N4"
 }
