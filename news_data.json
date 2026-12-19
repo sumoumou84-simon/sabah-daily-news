@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 05:50:07",
+  "updated_at": "2026-12-19 08:49:42",
   "date": "2026-12-19",
   "utilities": [
     {
@@ -8,11 +8,11 @@
       "titleBM": "Amaran Hujan Berterusan (Waspada) MetMalaysia Pantai Timur Sabah [Disahkan MetMalaysia]",
       "label": "大马气象局 (MetMalaysia) 季风警报",
       "labelBM": "Amaran Hujan Berterusan MetMalaysia",
-      "time": "05:50",
+      "time": "08:49",
       "status": "LIVE 预警中",
       "statusBM": "LANGSUNG Amaran Aktif",
       "official_source_url": "https://www.met.gov.my/",
-      "source_timestamp": "2026-12-19 05:50",
+      "source_timestamp": "2026-12-19 08:49",
       "issue": "大马气象局持续发布东北季候风强降雨警报（Waspada）：受低压槽活跃影响，山打根、特鲁必、比鲁兰、京那巴当岸及沙巴东海岸未来数日将出现持续强降雨。低洼地区居民需提防闪电水灾与河流水位上涨。",
       "issueBM": "Notis Amaran MetMalaysia: Hujan berterusan tahap waspada dijangka melanda pantai timur Sabah (Sandakan, Telupid, Kinabatangan, Beluran). Penduduk kawasan rendah dinasihatkan sentiasa berwaspada.",
       "pressure": "预警区域：山打根、特鲁必、比鲁兰、京那巴当岸及沿海低洼带",
@@ -34,11 +34,11 @@
       "titleBM": "Pemantauan Bekalan Air JANS Tawau Kuhara [Menunggu Pengesahan]",
       "label": "沙巴水务局 (JANS) 斗湖供水",
       "labelBM": "Bekalan Air JANS Tawau Kuhara",
-      "time": "05:50",
+      "time": "08:49",
       "status": "待核实",
       "statusBM": "Dalam Pengesahan",
       "official_source_url": "https://water.sabah.gov.my/",
-      "source_timestamp": "2026-12-19 05:50",
+      "source_timestamp": "2026-12-19 08:49",
       "issue": "今日官方信源暂无突发紧急抢修通告。斗湖古哈拉抽水主站维持常态平稳供水，水务局正进行全区例行巡检与水压监测，待官方通告发布后实时更新。",
       "issueBM": "Tiada notis gangguan bekalan air kecemasan hari ini. Stesen Kuhara Tawau beroperasi secara berkala dan pemantauan tekanan air sedang dijalankan.",
       "pressure": "供水状态：斗湖市区及沿海片区维持例行供水监测",
@@ -59,6 +59,31 @@
     {
       "id": "art_sabah_01",
       "category": "sabah",
+      "title": "【沙巴要闻】 Club Med Borneo soft-launched in Sabah",
+      "titleBM": "Club Med Borneo soft-launched in Sabah",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+      "source": "Daily Express Malaysia",
+      "sources": [
+        "Daily Express Malaysia"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-18T23:14:48+00:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_01_d53052c3.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_01_d53052c3.jpg"
+    },
+    {
+      "id": "art_sabah_02",
+      "category": "sabah",
       "title": "【沙巴要闻】 Sabah, Sarawak need 28 additional parliamentary seats to achieve one-third representation",
       "titleBM": "Sabah, Sarawak need 28 additional parliamentary seats to achieve one-third representation",
       "detail": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjBzd3NlLXBCYTVUNzJGMDd1N1VPSXlraE5Ed1lSOEhfVkZQN21WQWFJTVZLQkQ4SVpfZmNMUjI3Z1FKRGtXcHc3ek5ZNkF4cF8xRE8xcTI1ZWh2VEpXV01XajJzRzg2eXFEN3FTU3NMdDlYTnRCa0NKajQ4M1dsOVZ4NmpVZ0xraEVqOE5WMDJnNjRPS2FWZjg3SUh5Vko1andpb3M3eGFTZ0ozckRlMkRLOWIzeUZfMEdfSldB0gHDAUFVX3lxTE5iWDdsNXNHRVJSV3llMmFWejhsQ0ZFTmpaa202S24wREVKbURHMXJ3bUp5Y1lsSkZ5QzcwU0xhT25tU1",
@@ -73,16 +98,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T09:39:31+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_01_a562858e.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_01_a562858e.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_02_a562858e.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_02_a562858e.jpg"
     },
     {
-      "id": "art_sabah_02",
+      "id": "art_sabah_03",
       "category": "sabah",
       "title": "【沙巴要闻】 116 Sabah inmates released on licence ahead of Christmas",
       "titleBM": "116 Sabah inmates released on licence ahead of Christmas",
@@ -98,38 +123,13 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T08:40:00+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_02_97495722.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_02_97495722.jpg"
-    },
-    {
-      "id": "art_sabah_03",
-      "category": "sabah",
-      "title": "【沙巴要闻】 Club Med Borneo soft-launched in Sabah",
-      "titleBM": "Club Med Borneo soft-launched in Sabah",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "source": "Daily Express Malaysia",
-      "sources": [
-        "Daily Express Malaysia"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-18T17:14:48+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_03_d53052c3.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_03_d53052c3.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_03_97495722.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_03_97495722.jpg"
     },
     {
       "id": "art_sabah_04",
@@ -148,9 +148,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T13:33:34+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261219_sabah_art_sabah_04_361fb183.jpg",
@@ -158,31 +158,6 @@
     },
     {
       "id": "art_sabah_05",
-      "category": "sabah",
-      "title": "【沙巴要闻】 Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
-      "titleBM": "Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, f",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
-      "source": "Free Malaysia Today",
-      "sources": [
-        "Free Malaysia Today"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-18T06:21:00+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_05_94145b74.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_05_94145b74.jpg"
-    },
-    {
-      "id": "art_sabah_06",
       "category": "sabah",
       "title": "【沙巴要闻】 SABAH AND SARAWAK PRIORITISE STABILITY, DEMOCRACY AND NATIONAL UNITY",
       "titleBM": "SABAH AND SARAWAK PRIORITISE STABILITY, DEMOCRACY AND NATIONAL UNITY",
@@ -198,41 +173,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T12:36:46+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_06_449f3f3d.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_06_449f3f3d.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_05_449f3f3d.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_05_449f3f3d.jpg"
     },
     {
-      "id": "art_sabah_07",
-      "category": "sabah",
-      "title": "【沙巴要闻】 Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
-      "titleBM": "Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
-      "source": "Borneo Post",
-      "sources": [
-        "Borneo Post"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-18T02:20:26+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_07_1b836931.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_07_1b836931.jpg"
-    },
-    {
-      "id": "art_sabah_08",
+      "id": "art_sabah_06",
       "category": "sabah",
       "title": "【沙巴要闻】 Sabah FC - Barcelona 1-4",
       "titleBM": "Sabah FC - Barcelona 1-4",
@@ -250,66 +200,66 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-17T17:09:06+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_08_871fe852.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_08_871fe852.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_06_871fe852.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_06_871fe852.jpg"
     },
     {
-      "id": "art_national_09",
-      "category": "national",
-      "title": "【全国要闻】 Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation",
-      "titleBM": "Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWU",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5\" target=\"_blank\">Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation | Daily Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Sabah</font>",
-      "source": "Daily Sabah",
-      "sources": [
-        "Daily Sabah"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-18T09:03:00+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
-      "is_updated": false,
-      "geo_scope": "national",
-      "cover": "./assets/covers/cover_20261219_national_art_national_09_6e42a631.jpg",
-      "cover_image": "./assets/covers/cover_20261219_national_art_national_09_6e42a631.jpg"
-    },
-    {
-      "id": "art_sabah_10",
+      "id": "art_sabah_07",
       "category": "sabah",
-      "title": "【沙巴要闻】 More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
-      "titleBM": "More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5\" target=\"_blank\">More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
-      "source": "Malay Mail",
+      "title": "【沙巴要闻】 Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
+      "titleBM": "Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, f",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
+      "source": "Free Malaysia Today",
       "sources": [
-        "Malay Mail"
+        "Free Malaysia Today"
       ],
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5"
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-18T01:27:16+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "original_published_at": "2026-12-18T06:21:00+00:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_10_4a5577e2.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_10_4a5577e2.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_07_94145b74.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_07_94145b74.jpg"
     },
     {
-      "id": "art_sabah_11",
+      "id": "art_sabah_08",
+      "category": "sabah",
+      "title": "【沙巴要闻】 Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
+      "titleBM": "Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "source": "Borneo Post",
+      "sources": [
+        "Borneo Post"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-18T02:20:26+00:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_08_1b836931.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_08_1b836931.jpg"
+    },
+    {
+      "id": "art_sabah_09",
       "category": "sabah",
       "title": "【沙巴要闻】 JDT sink Sabah 4-0 after heavy rain",
       "titleBM": "JDT sink Sabah 4-0 after heavy rain",
@@ -325,16 +275,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T15:38:34+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_11_f1f5fc5d.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_11_f1f5fc5d.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_09_f1f5fc5d.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_09_f1f5fc5d.jpg"
     },
     {
-      "id": "art_sabah_12",
+      "id": "art_sabah_10",
       "category": "sabah",
       "title": "【沙巴要闻】 Army and Navy step up readiness exercises in Sabah's east coast",
       "titleBM": "Army and Navy step up readiness exercises in Sabah's east coast",
@@ -350,16 +300,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T09:46:00+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_12_adb23877.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_12_adb23877.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_10_adb23877.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_10_adb23877.jpg"
     },
     {
-      "id": "art_sabah_13",
+      "id": "art_sabah_11",
       "category": "sabah",
       "title": "【沙巴要闻】 Sabah Rela targets 1,000 new members in 2027",
       "titleBM": "Sabah Rela targets 1,000 new members in 2027",
@@ -375,41 +325,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T13:39:01+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_13_78350ead.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_13_78350ead.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_11_78350ead.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_11_78350ead.jpg"
     },
     {
-      "id": "art_sabah_14",
-      "category": "sabah",
-      "title": "【沙巴要闻】 Sabah’s waters near Balabac shaping up as a critical chokepoint",
-      "titleBM": "Sabah’s waters near Balabac shaping up as a critical chokepoint",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5\" target=\"_blank\">Sabah’s waters near Balabac shaping up as a critical chokepoint<",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5\" target=\"_blank\">Sabah’s waters near Balabac shaping up as a critical chokepoint</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
-      "source": "Free Malaysia Today",
-      "sources": [
-        "Free Malaysia Today"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-18T00:00:00+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_14_40b226a4.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_14_40b226a4.jpg"
-    },
-    {
-      "id": "art_sabah_15",
+      "id": "art_sabah_12",
       "category": "sabah",
       "title": "【沙巴要闻】 Tawi-Tawi lawmaker appeals for leniency for seven Filipinos jailed over Sabah intrusion",
       "titleBM": "Tawi-Tawi lawmaker appeals for leniency for seven Filipinos jailed over Sabah intrusion",
@@ -425,13 +350,88 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-18T06:38:00+00:00",
-      "collected_at": "2026-12-19T05:56:19.662622+08:00",
-      "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-      "updated_at": "2026-12-19T05:57:11.027181+08:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_15_af7e5e18.jpg",
-      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_15_af7e5e18.jpg"
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_12_af7e5e18.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_12_af7e5e18.jpg"
+    },
+    {
+      "id": "art_sabah_13",
+      "category": "sabah",
+      "title": "【沙巴要闻】 23 Sabah entrepreneurs receive RM230,000 SME-UP Grants",
+      "titleBM": "23 Sabah entrepreneurs receive RM230,000 SME-UP Grants",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5\" target=\"_blank\">23 Sabah entrepreneurs receive RM230,000 SME-UP Grants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5\" target=\"_blank\">23 Sabah entrepreneurs receive RM230,000 SME-UP Grants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+      "source": "Daily Express Malaysia",
+      "sources": [
+        "Daily Express Malaysia"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-18T18:11:00+00:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_13_4866e115.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_13_4866e115.jpg"
+    },
+    {
+      "id": "art_sabah_14",
+      "category": "sabah",
+      "title": "【沙巴要闻】 Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering",
+      "titleBM": "Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
+      "source": "NST Online",
+      "sources": [
+        "NST Online"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-18T06:05:35+00:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_14_eac1e200.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_14_eac1e200.jpg"
+    },
+    {
+      "id": "art_sabah_15",
+      "category": "sabah",
+      "title": "【沙巴要闻】 Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163",
+      "titleBM": "Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5\" target=\"_blank\">Sabah DOE monitors Kayu Madang landfill fire as KK ai",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5\" target=\"_blank\">Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+      "source": "The Star",
+      "sources": [
+        "The Star"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-18T05:24:00+00:00",
+      "collected_at": "2026-12-19T08:55:04.837061+08:00",
+      "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+      "updated_at": "2026-12-19T08:55:53.867979+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261219_sabah_art_sabah_15_628a4eba.jpg",
+      "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_15_628a4eba.jpg"
     }
   ],
   "events": [
@@ -463,6 +463,31 @@
       {
         "id": "art_sabah_01",
         "category": "sabah",
+        "title": "【沙巴要闻】 Club Med Borneo soft-launched in Sabah",
+        "titleBM": "Club Med Borneo soft-launched in Sabah",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "source": "Daily Express Malaysia",
+        "sources": [
+          "Daily Express Malaysia"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T23:14:48+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_01_d53052c3.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_01_d53052c3.jpg"
+      },
+      {
+        "id": "art_sabah_02",
+        "category": "sabah",
         "title": "【沙巴要闻】 Sabah, Sarawak need 28 additional parliamentary seats to achieve one-third representation",
         "titleBM": "Sabah, Sarawak need 28 additional parliamentary seats to achieve one-third representation",
         "detail": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjBzd3NlLXBCYTVUNzJGMDd1N1VPSXlraE5Ed1lSOEhfVkZQN21WQWFJTVZLQkQ4SVpfZmNMUjI3Z1FKRGtXcHc3ek5ZNkF4cF8xRE8xcTI1ZWh2VEpXV01XajJzRzg2eXFEN3FTU3NMdDlYTnRCa0NKajQ4M1dsOVZ4NmpVZ0xraEVqOE5WMDJnNjRPS2FWZjg3SUh5Vko1andpb3M3eGFTZ0ozckRlMkRLOWIzeUZfMEdfSldB0gHDAUFVX3lxTE5iWDdsNXNHRVJSV3llMmFWejhsQ0ZFTmpaa202S24wREVKbURHMXJ3bUp5Y1lsSkZ5QzcwU0xhT25tU1",
@@ -477,16 +502,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T09:39:31+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_01_a562858e.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_01_a562858e.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_02_a562858e.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_02_a562858e.jpg"
       },
       {
-        "id": "art_sabah_02",
+        "id": "art_sabah_03",
         "category": "sabah",
         "title": "【沙巴要闻】 116 Sabah inmates released on licence ahead of Christmas",
         "titleBM": "116 Sabah inmates released on licence ahead of Christmas",
@@ -502,38 +527,13 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T08:40:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_02_97495722.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_02_97495722.jpg"
-      },
-      {
-        "id": "art_sabah_03",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Club Med Borneo soft-launched in Sabah",
-        "titleBM": "Club Med Borneo soft-launched in Sabah",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
-        "sources": [
-          "Daily Express Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T17:14:48+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_03_d53052c3.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_03_d53052c3.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_03_97495722.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_03_97495722.jpg"
       },
       {
         "id": "art_sabah_04",
@@ -552,9 +552,9 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T13:33:34+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261219_sabah_art_sabah_04_361fb183.jpg",
@@ -562,31 +562,6 @@
       },
       {
         "id": "art_sabah_05",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
-        "titleBM": "Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, f",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
-        "source": "Free Malaysia Today",
-        "sources": [
-          "Free Malaysia Today"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T06:21:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_05_94145b74.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_05_94145b74.jpg"
-      },
-      {
-        "id": "art_sabah_06",
         "category": "sabah",
         "title": "【沙巴要闻】 SABAH AND SARAWAK PRIORITISE STABILITY, DEMOCRACY AND NATIONAL UNITY",
         "titleBM": "SABAH AND SARAWAK PRIORITISE STABILITY, DEMOCRACY AND NATIONAL UNITY",
@@ -602,41 +577,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T12:36:46+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_06_449f3f3d.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_06_449f3f3d.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_05_449f3f3d.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_05_449f3f3d.jpg"
       },
       {
-        "id": "art_sabah_07",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
-        "titleBM": "Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
-        "source": "Borneo Post",
-        "sources": [
-          "Borneo Post"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T02:20:26+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_07_1b836931.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_07_1b836931.jpg"
-      },
-      {
-        "id": "art_sabah_08",
+        "id": "art_sabah_06",
         "category": "sabah",
         "title": "【沙巴要闻】 Sabah FC - Barcelona 1-4",
         "titleBM": "Sabah FC - Barcelona 1-4",
@@ -654,66 +604,66 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-17T17:09:06+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_08_871fe852.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_08_871fe852.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_06_871fe852.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_06_871fe852.jpg"
       },
       {
-        "id": "art_national_09",
-        "category": "national",
-        "title": "【全国要闻】 Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation",
-        "titleBM": "Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWU",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5\" target=\"_blank\">Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation | Daily Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Sabah</font>",
-        "source": "Daily Sabah",
-        "sources": [
-          "Daily Sabah"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T09:03:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "national",
-        "cover": "./assets/covers/cover_20261219_national_art_national_09_6e42a631.jpg",
-        "cover_image": "./assets/covers/cover_20261219_national_art_national_09_6e42a631.jpg"
-      },
-      {
-        "id": "art_sabah_10",
+        "id": "art_sabah_07",
         "category": "sabah",
-        "title": "【沙巴要闻】 More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
-        "titleBM": "More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5\" target=\"_blank\">More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
-        "source": "Malay Mail",
+        "title": "【沙巴要闻】 Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
+        "titleBM": "Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, f",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
+        "source": "Free Malaysia Today",
         "sources": [
-          "Malay Mail"
+          "Free Malaysia Today"
         ],
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5"
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-18T01:27:16+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "original_published_at": "2026-12-18T06:21:00+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_10_4a5577e2.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_10_4a5577e2.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_07_94145b74.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_07_94145b74.jpg"
       },
       {
-        "id": "art_sabah_11",
+        "id": "art_sabah_08",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
+        "titleBM": "Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "source": "Borneo Post",
+        "sources": [
+          "Borneo Post"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T02:20:26+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_08_1b836931.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_08_1b836931.jpg"
+      },
+      {
+        "id": "art_sabah_09",
         "category": "sabah",
         "title": "【沙巴要闻】 JDT sink Sabah 4-0 after heavy rain",
         "titleBM": "JDT sink Sabah 4-0 after heavy rain",
@@ -729,16 +679,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T15:38:34+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_11_f1f5fc5d.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_11_f1f5fc5d.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_09_f1f5fc5d.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_09_f1f5fc5d.jpg"
       },
       {
-        "id": "art_sabah_12",
+        "id": "art_sabah_10",
         "category": "sabah",
         "title": "【沙巴要闻】 Army and Navy step up readiness exercises in Sabah's east coast",
         "titleBM": "Army and Navy step up readiness exercises in Sabah's east coast",
@@ -754,16 +704,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T09:46:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_12_adb23877.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_12_adb23877.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_10_adb23877.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_10_adb23877.jpg"
       },
       {
-        "id": "art_sabah_13",
+        "id": "art_sabah_11",
         "category": "sabah",
         "title": "【沙巴要闻】 Sabah Rela targets 1,000 new members in 2027",
         "titleBM": "Sabah Rela targets 1,000 new members in 2027",
@@ -779,41 +729,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T13:39:01+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_13_78350ead.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_13_78350ead.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_11_78350ead.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_11_78350ead.jpg"
       },
       {
-        "id": "art_sabah_14",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Sabah’s waters near Balabac shaping up as a critical chokepoint",
-        "titleBM": "Sabah’s waters near Balabac shaping up as a critical chokepoint",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5\" target=\"_blank\">Sabah’s waters near Balabac shaping up as a critical chokepoint<",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5\" target=\"_blank\">Sabah’s waters near Balabac shaping up as a critical chokepoint</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
-        "source": "Free Malaysia Today",
-        "sources": [
-          "Free Malaysia Today"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T00:00:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_14_40b226a4.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_14_40b226a4.jpg"
-      },
-      {
-        "id": "art_sabah_15",
+        "id": "art_sabah_12",
         "category": "sabah",
         "title": "【沙巴要闻】 Tawi-Tawi lawmaker appeals for leniency for seven Filipinos jailed over Sabah intrusion",
         "titleBM": "Tawi-Tawi lawmaker appeals for leniency for seven Filipinos jailed over Sabah intrusion",
@@ -829,13 +754,88 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T06:38:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_15_af7e5e18.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_15_af7e5e18.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_12_af7e5e18.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_12_af7e5e18.jpg"
+      },
+      {
+        "id": "art_sabah_13",
+        "category": "sabah",
+        "title": "【沙巴要闻】 23 Sabah entrepreneurs receive RM230,000 SME-UP Grants",
+        "titleBM": "23 Sabah entrepreneurs receive RM230,000 SME-UP Grants",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5\" target=\"_blank\">23 Sabah entrepreneurs receive RM230,000 SME-UP Grants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5\" target=\"_blank\">23 Sabah entrepreneurs receive RM230,000 SME-UP Grants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "source": "Daily Express Malaysia",
+        "sources": [
+          "Daily Express Malaysia"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T18:11:00+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_13_4866e115.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_13_4866e115.jpg"
+      },
+      {
+        "id": "art_sabah_14",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering",
+        "titleBM": "Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
+        "source": "NST Online",
+        "sources": [
+          "NST Online"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T06:05:35+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_14_eac1e200.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_14_eac1e200.jpg"
+      },
+      {
+        "id": "art_sabah_15",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163",
+        "titleBM": "Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5\" target=\"_blank\">Sabah DOE monitors Kayu Madang landfill fire as KK ai",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5\" target=\"_blank\">Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
+        "sources": [
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T05:24:00+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_15_628a4eba.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_15_628a4eba.jpg"
       }
     ],
     "2026-12-18": [
@@ -3156,6 +3156,31 @@
       {
         "id": "art_sabah_01",
         "category": "sabah",
+        "title": "【沙巴要闻】 Club Med Borneo soft-launched in Sabah",
+        "titleBM": "Club Med Borneo soft-launched in Sabah",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "source": "Daily Express Malaysia",
+        "sources": [
+          "Daily Express Malaysia"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T23:14:48+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_01_d53052c3.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_01_d53052c3.jpg"
+      },
+      {
+        "id": "art_sabah_02",
+        "category": "sabah",
         "title": "【沙巴要闻】 Sabah, Sarawak need 28 additional parliamentary seats to achieve one-third representation",
         "titleBM": "Sabah, Sarawak need 28 additional parliamentary seats to achieve one-third representation",
         "detail": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjBzd3NlLXBCYTVUNzJGMDd1N1VPSXlraE5Ed1lSOEhfVkZQN21WQWFJTVZLQkQ4SVpfZmNMUjI3Z1FKRGtXcHc3ek5ZNkF4cF8xRE8xcTI1ZWh2VEpXV01XajJzRzg2eXFEN3FTU3NMdDlYTnRCa0NKajQ4M1dsOVZ4NmpVZ0xraEVqOE5WMDJnNjRPS2FWZjg3SUh5Vko1andpb3M3eGFTZ0ozckRlMkRLOWIzeUZfMEdfSldB0gHDAUFVX3lxTE5iWDdsNXNHRVJSV3llMmFWejhsQ0ZFTmpaa202S24wREVKbURHMXJ3bUp5Y1lsSkZ5QzcwU0xhT25tU1",
@@ -3170,16 +3195,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T09:39:31+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_01_a562858e.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_01_a562858e.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_02_a562858e.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_02_a562858e.jpg"
       },
       {
-        "id": "art_sabah_02",
+        "id": "art_sabah_03",
         "category": "sabah",
         "title": "【沙巴要闻】 116 Sabah inmates released on licence ahead of Christmas",
         "titleBM": "116 Sabah inmates released on licence ahead of Christmas",
@@ -3195,38 +3220,13 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T08:40:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_02_97495722.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_02_97495722.jpg"
-      },
-      {
-        "id": "art_sabah_03",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Club Med Borneo soft-launched in Sabah",
-        "titleBM": "Club Med Borneo soft-launched in Sabah",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-        "source": "Daily Express Malaysia",
-        "sources": [
-          "Daily Express Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T17:14:48+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_03_d53052c3.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_03_d53052c3.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_03_97495722.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_03_97495722.jpg"
       },
       {
         "id": "art_sabah_04",
@@ -3245,9 +3245,9 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T13:33:34+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261219_sabah_art_sabah_04_361fb183.jpg",
@@ -3255,31 +3255,6 @@
       },
       {
         "id": "art_sabah_05",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
-        "titleBM": "Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, f",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
-        "source": "Free Malaysia Today",
-        "sources": [
-          "Free Malaysia Today"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T06:21:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_05_94145b74.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_05_94145b74.jpg"
-      },
-      {
-        "id": "art_sabah_06",
         "category": "sabah",
         "title": "【沙巴要闻】 SABAH AND SARAWAK PRIORITISE STABILITY, DEMOCRACY AND NATIONAL UNITY",
         "titleBM": "SABAH AND SARAWAK PRIORITISE STABILITY, DEMOCRACY AND NATIONAL UNITY",
@@ -3295,41 +3270,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T12:36:46+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_06_449f3f3d.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_06_449f3f3d.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_05_449f3f3d.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_05_449f3f3d.jpg"
       },
       {
-        "id": "art_sabah_07",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
-        "titleBM": "Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
-        "source": "Borneo Post",
-        "sources": [
-          "Borneo Post"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T02:20:26+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_07_1b836931.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_07_1b836931.jpg"
-      },
-      {
-        "id": "art_sabah_08",
+        "id": "art_sabah_06",
         "category": "sabah",
         "title": "【沙巴要闻】 Sabah FC - Barcelona 1-4",
         "titleBM": "Sabah FC - Barcelona 1-4",
@@ -3347,66 +3297,66 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-17T17:09:06+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_08_871fe852.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_08_871fe852.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_06_871fe852.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_06_871fe852.jpg"
       },
       {
-        "id": "art_national_09",
-        "category": "national",
-        "title": "【全国要闻】 Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation",
-        "titleBM": "Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWU",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5\" target=\"_blank\">Japan's borrowing costs hit 31-year high as BOJ acts to counter inflation | Daily Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Sabah</font>",
-        "source": "Daily Sabah",
-        "sources": [
-          "Daily Sabah"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUFnZ2xrN0pCVnNXbmtnLTFBT21uUG5DV1hRczJ5TVY1ZnI0VkxjNmM2TldEekltaHJiZ1hsNnJkYlM0UmdNZVN0d3JYQjN2N3hVb09zTERMWWkxV2pKSjV3VHluQk93bGZ5U0Y2c1VVNUlKazl5aWU2WlNGeU03dWRjdXl0c3dQSDBMYk5URVdHVHNfUjVSVXFkN1dwaHZ0eTd3bUtQd19KUGdUUXhONFBSbkhlWW_SAbwBQVVfeXFMUE9zdnNIb0hrS3JObGd4NWlGMGZMT2owNlRLb0ZrNUNRS1N2aWZXZUlscHY3MERrTXN2VlZwV011ckdfNzJvMGJyWUs3U0dwQk50dWtKenpPWXI2cS1TQ0xKTlRUYnhQQ2dTZ3psVWpCU0s5MUZralV4eGx0MmlKM3dTb1hVOVR2UnI3TmdoUVI3YkFjZ1ZLTkhCc0pIOWhLSUd0bkVtMUFwZlhQaGZrMzEwQ3AyN0RrZm9iaUI?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T09:03:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "national",
-        "cover": "./assets/covers/cover_20261219_national_art_national_09_6e42a631.jpg",
-        "cover_image": "./assets/covers/cover_20261219_national_art_national_09_6e42a631.jpg"
-      },
-      {
-        "id": "art_sabah_10",
+        "id": "art_sabah_07",
         "category": "sabah",
-        "title": "【沙巴要闻】 More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
-        "titleBM": "More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5\" target=\"_blank\">More seats, bigger voice for Sabah and Sarawak as Anwar pledges Parliament shake-up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Malay Mail</font>",
-        "source": "Malay Mail",
+        "title": "【沙巴要闻】 Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
+        "titleBM": "Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, f",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, 2 wives jailed, fined RM20mil for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
+        "source": "Free Malaysia Today",
         "sources": [
-          "Malay Mail"
+          "Free Malaysia Today"
         ],
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUdKbUs1UGNpQU8xekVHRjBXZXVlUnpybWY0OW9yVWEzVzc0cFZGZXV5LS1CM01jREI5d09YZVpfUDV0S1Y2SkRkRnVWdk9maDE5cHNtQWlZNU9KT1B1TnVIVWRVdWUzOTE0RlZPTzZvdnkxX3g2enJIQ2NtVUpiMHBZUkRMY21VVFdBMHRfb1hoSS12TWZNUzYyMUlwbXQyZ2tMLXQ1MzdrUHNONm9ZazB6WTFMTTVKN2N0d3JGTHdJcmNNN0ZnaE9VZGl0RTRwS3NqTXhOUdIB3AFBVV95cUxNM3BlRXJab05rQ0hQUEF3SEFJTTZNcmZydFAxdEx0MDZwby1GTG4xcGtzQkk0R2k3alJTaWxqeG5obmtCTFl2YWZvNE00VWREa2IyeGRyQWRET1J0NlhYUy1GaEhzWEpZeG50WGdLZWNna1BwNGVlTE1fVHpFdjVDZlhQMVJ2ZXgyT29zblM1dmcxNkQyVDgxVXlSR1l3QVFIVmRTb3RTcEh2SjdJTkxnREJVdDNRT0pQR0otTnZqa2dRRXl2OGhaZjZsQ0M2M0Y2UjhGSzZFdkJIbFNY?oc=5"
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeDFybmdiMm5XTDZMQUl2X29UdkhLQy1DeFlDZHBLc2ptc21abkdxV1YwNEhTOF8wZVliX0NoR29VcF9WOC1RRmg3Q1o1WHJOalFOeWhTdnlBNXpSRlRMS0xRQ281bTIwRHZFMnB1Z2E3a29KTXdGZHZ3dXhQbHdzcjBDc25QaHMxUi01SFpULTV4WER5QTVwZ0dvQnpXU2thZVZ0aGs1MWktVnRsWjZkd2plZ0l6RkZWRHRNQzRkcXhaSUlFVGpKQzN1ZHc2U2Y3WUE?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-18T01:27:16+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "original_published_at": "2026-12-18T06:21:00+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_10_4a5577e2.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_10_4a5577e2.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_07_94145b74.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_07_94145b74.jpg"
       },
       {
-        "id": "art_sabah_11",
+        "id": "art_sabah_08",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
+        "titleBM": "Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5\" target=\"_blank\">Universal Christmas Bazaar in Sabah promotes tourism, local businesses and community spirit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "source": "Borneo Post",
+        "sources": [
+          "Borneo Post"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDFaNU53cy0ybk8zcUdDRUNZSC1tYml4R2lyWDRRQ19XOVhUQ0NTMmtMMkN6ckVxZjNTX0R5b0hfSkYta19JRzF5Z2dSZll2ekpMbHQ5N2ZXd0xEWVJnd0hnOF8xTEMxTGlOU0tiM2dPbGh3VFc4NXU5eFdocXJIOGdQNXRKMlkyOFIyN1QwX2h6c1NWX0hRUjJhMjloMlNWdi1EWVFHVkhzZnROQmdOYkhVeUJCbTJKYk5La0JLanh3SWlrQmVtRGprUFk?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T02:20:26+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_08_1b836931.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_08_1b836931.jpg"
+      },
+      {
+        "id": "art_sabah_09",
         "category": "sabah",
         "title": "【沙巴要闻】 JDT sink Sabah 4-0 after heavy rain",
         "titleBM": "JDT sink Sabah 4-0 after heavy rain",
@@ -3422,16 +3372,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T15:38:34+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_11_f1f5fc5d.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_11_f1f5fc5d.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_09_f1f5fc5d.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_09_f1f5fc5d.jpg"
       },
       {
-        "id": "art_sabah_12",
+        "id": "art_sabah_10",
         "category": "sabah",
         "title": "【沙巴要闻】 Army and Navy step up readiness exercises in Sabah's east coast",
         "titleBM": "Army and Navy step up readiness exercises in Sabah's east coast",
@@ -3447,16 +3397,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T09:46:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_12_adb23877.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_12_adb23877.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_10_adb23877.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_10_adb23877.jpg"
       },
       {
-        "id": "art_sabah_13",
+        "id": "art_sabah_11",
         "category": "sabah",
         "title": "【沙巴要闻】 Sabah Rela targets 1,000 new members in 2027",
         "titleBM": "Sabah Rela targets 1,000 new members in 2027",
@@ -3472,41 +3422,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T13:39:01+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_13_78350ead.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_13_78350ead.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_11_78350ead.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_11_78350ead.jpg"
       },
       {
-        "id": "art_sabah_14",
-        "category": "sabah",
-        "title": "【沙巴要闻】 Sabah’s waters near Balabac shaping up as a critical chokepoint",
-        "titleBM": "Sabah’s waters near Balabac shaping up as a critical chokepoint",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5\" target=\"_blank\">Sabah’s waters near Balabac shaping up as a critical chokepoint<",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5\" target=\"_blank\">Sabah’s waters near Balabac shaping up as a critical chokepoint</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
-        "source": "Free Malaysia Today",
-        "sources": [
-          "Free Malaysia Today"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcU5lQkFpeHJ1LTZEVzNpM1pRM29lc1NSZlRwUWFoSE83UzQ5Sl9UTUlUbVE0M2JldEkxZkJiMjFwaWlkbjVxQkgzRTVSRU1GWUp3V0lhaEpkVUlUSkVOcWZNck54RjBrRUJBV2dsNTVIV2ZyUmJTUWQ1eWtvczhuTllWaGZGMFB4OU1RR3FCZ0dvbEstc28wRmxBN3VzNTBlUWdyTjRYNGpYUmxQaWNwdFoyUkpwV0tEUUFrTWhpSDJZa0E?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-18T00:00:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_14_40b226a4.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_14_40b226a4.jpg"
-      },
-      {
-        "id": "art_sabah_15",
+        "id": "art_sabah_12",
         "category": "sabah",
         "title": "【沙巴要闻】 Tawi-Tawi lawmaker appeals for leniency for seven Filipinos jailed over Sabah intrusion",
         "titleBM": "Tawi-Tawi lawmaker appeals for leniency for seven Filipinos jailed over Sabah intrusion",
@@ -3522,13 +3447,88 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-18T06:38:00+00:00",
-        "collected_at": "2026-12-19T05:56:19.662622+08:00",
-        "site_published_at": "2026-12-19T05:57:11.027181+08:00",
-        "updated_at": "2026-12-19T05:57:11.027181+08:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_15_af7e5e18.jpg",
-        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_15_af7e5e18.jpg"
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_12_af7e5e18.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_12_af7e5e18.jpg"
+      },
+      {
+        "id": "art_sabah_13",
+        "category": "sabah",
+        "title": "【沙巴要闻】 23 Sabah entrepreneurs receive RM230,000 SME-UP Grants",
+        "titleBM": "23 Sabah entrepreneurs receive RM230,000 SME-UP Grants",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5\" target=\"_blank\">23 Sabah entrepreneurs receive RM230,000 SME-UP Grants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5\" target=\"_blank\">23 Sabah entrepreneurs receive RM230,000 SME-UP Grants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+        "source": "Daily Express Malaysia",
+        "sources": [
+          "Daily Express Malaysia"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSHA4VHdlOVlzMEdsNkFsUm5NTTBBSWwzWTFEOXdjUy12SWFEUXcxNEpXU1E2Y2lzQk5YQVdKV04zNDdWdFhUXzVUZjhJbFRCME95Zl90QXZqdw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T18:11:00+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_13_4866e115.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_13_4866e115.jpg"
+      },
+      {
+        "id": "art_sabah_14",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering",
+        "titleBM": "Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5\" target=\"_blank\">Ex-Sabah railway engineer, two wives jailed, fined RM5mil each for money laundering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
+        "source": "NST Online",
+        "sources": [
+          "NST Online"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0ZGSlRXRXZlbkRqdmVCOHdNMzloSXZ2RHRic0JYdzFjV2NDdmpmZFhTRl90RTdNS193Ni1UcHdCdG53ZnIwb21ZOTk2UnhaWllWZlE0dzFxOS1HLUtLSkZyS2FlVDZLWEtWTUFZdlV3aDN4eFAtcW02YklDa3B1ck44SkQyV043aWpSaWJab1R3TWR5ZkJDQ2NtWFozdmpWMHJyT2VQNG54eExEclM3dHRGdUhuWlU0Y29B0gHAAUFVX3lxTE5FQVFKa1ZINlRYeDM4WGptZzZIYVpTbENLRkVCSUxnakdLcDhWYkVMRjVJaE1EU3JscnRkd0g5ZEc3ZE1tSG5JS0Q1bXlfM0pMOENSRkNsMWpiXzV1OGVMTl9HWVJLdndadWJ0UmJ5UlhmY05tZE0wVXQ0eHIwVmxZaWwwNWF4RFBkZ2ZiQzFiUGxHMm4tcTVhWTJfd0kxa1pUQUpDWk5GZ0NYdExkT0dQT08xZmpzZVAtLUVpUjlUUw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T06:05:35+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_14_eac1e200.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_14_eac1e200.jpg"
+      },
+      {
+        "id": "art_sabah_15",
+        "category": "sabah",
+        "title": "【沙巴要闻】 Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163",
+        "titleBM": "Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5\" target=\"_blank\">Sabah DOE monitors Kayu Madang landfill fire as KK ai",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5\" target=\"_blank\">Sabah DOE monitors Kayu Madang landfill fire as KK air quality hits unhealthy 163</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star</font>",
+        "source": "The Star",
+        "sources": [
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjZNRFhjSTJMU2NnUkw0eTg1UFdyWU5lWGZHU215Nko5SlFtSHBZcWlMd2ltX0RrU3NSLXM1WDNpcWZEUEoxWEZFYlFROUZBQndfLXlqdi1lMU5TYmFrY3hnS1NtSHk0a1dnYW9CM25VM2RGa0w1VnlweXNEQ01DYXg2NkpDeXBfU1h0anQtOUJtQVRoTy1kZGdJdzNNZGZhZ2tCWnpOaExJcDEwUFloRnhYWlEyZER5dlZNYjdJVmlZVVlic2w1VXoySQ?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-18T05:24:00+00:00",
+        "collected_at": "2026-12-19T08:55:04.837061+08:00",
+        "site_published_at": "2026-12-19T08:55:53.867979+08:00",
+        "updated_at": "2026-12-19T08:55:53.867979+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261219_sabah_art_sabah_15_628a4eba.jpg",
+        "cover_image": "./assets/covers/cover_20261219_sabah_art_sabah_15_628a4eba.jpg"
       }
     ],
     "12/18": [
