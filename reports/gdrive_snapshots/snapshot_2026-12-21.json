@@ -1,0 +1,301 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-21_13fd675e",
+  "target_date": "2026-12-21",
+  "source_file_name": "西门看看网每日新闻_2026-12-21.md",
+  "source_file_id": "1bpyxlTOg46Hnk1WH4vuzhMmCD2N6UQmdB8EL2F32tcg",
+  "read_timestamp": "2026-12-21T05:50:16.035434+08:00",
+  "total_stories_found": 16,
+  "news_stories_count": 14,
+  "event_stories_count": 2,
+  "markdown_sha256": "13fd675eafc6c0a17b242a359f81082cc160041d485f4c9f393e4f8bb9ff0351",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "三宝颜至山打根渡轮 12 月 21 日开航",
+      "body": "Aleson Shipping Lines 安排 M/V Antonia 于 12 月 21 日下午 1 时由 Zamboanga City 开往山打根，并于 12 月 23 日由山打根返回 Zamboanga City。山打根乘客可到 Bandar Ramai-Ramai 一带办理相关手续，出行前请向营运方确认最新班次与登船安排。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Pamasahe"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 三宝颜至山打根渡轮 12 月 21 日开航",
+      "title_bm": "三宝颜至山打根渡轮 12 月 21 日开航",
+      "body_bm": "Aleson Shipping Lines 安排 M/V Antonia 于 12 月 21 日下午 1 时由 Zamboanga City 开往山打根，并于 12 月 23 日由山打根返回 Zamboanga City。山打根乘客可到 Bandar Ramai-Ramai 一带办理相关手续，出行前请向营运方确认最新班次与登船安排。"
+    },
+    {
+      "index": 2,
+      "title": "山打根旅游业者争取 Visit Sabah 2027 拨款公平分配",
+      "body": "山打根旅游业者希望在 RM15 million 的 Visit Sabah 2027 拨款中获得公平份额，并改善航空衔接，以巩固山打根作为国际旅游目的地的地位。业者认为，山打根拥有海岛、野生动物与文化资源，值得获得更多推广与交通支持。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Holiday Sabah"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 山打根旅游业者争取 Visit Sabah 2027 拨款公平分配",
+      "title_bm": "山打根旅游业者争取 Visit Sabah 2027 拨款公平分配",
+      "body_bm": "山打根旅游业者希望在 RM15 million 的 Visit Sabah 2027 拨款中获得公平份额，并改善航空衔接，以巩固山打根作为国际旅游目的地的地位。业者认为，山打根拥有海岛、野生动物与文化资源，值得获得更多推广与交通支持。"
+    },
+    {
+      "index": 3,
+      "title": "山打根霸级市场建筑完成出售，交易额 RM85 million",
+      "body": "BEDI Berhad 已完成出售位于山打根的一栋双层霸级市场建筑，买方为 Mydin Wholesale Cash and Carry Sdn. Bhd.。交易于 2026 年 12 月 15 日完成，总现金代价为 RM85 million。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "KLSE i3investor"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 山打根霸级市场建筑完成出售，交易额 RM85 million",
+      "title_bm": "山打根霸级市场建筑完成出售，交易额 RM85 million",
+      "body_bm": "BEDI Berhad 已完成出售位于山打根的一栋双层霸级市场建筑，买方为 Mydin Wholesale Cash and Carry Sdn. Bhd.。交易于 2026 年 12 月 15 日完成，总现金代价为 RM85 million。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴东部未发现入侵企图，警方吁民众勿恐慌",
+      "body": "沙巴警察总监 Datuk Victor Sanjos 表示，在七名菲律宾籍男子涉嫌持有无牌枪械被捕后，沙巴东部至今未发现任何入侵企图。警方已加强海上与陆上巡逻，并提醒民众不要散播未经证实的消息。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴东部未发现入侵企图，警方吁民众勿恐慌",
+      "title_bm": "沙巴东部未发现入侵企图，警方吁民众勿恐慌",
+      "body_bm": "沙巴警察总监 Datuk Victor Sanjos 表示，在七名菲律宾籍男子涉嫌持有无牌枪械被捕后，沙巴东部至今未发现任何入侵企图。警方已加强海上与陆上巡逻，并提醒民众不要散播未经证实的消息。"
+    },
+    {
+      "index": 5,
+      "title": "京那巴鲁山三项工程暂缓，原住民团体要求永久取消",
+      "body": "京那巴鲁山三项工程在接获反对意见后已暂缓施工，首席部长 Datuk Seri Hajiji Noor 已指示州旅游、文化及环境部跟进。原住民团体 Koisaan Moningolig Sinundu Kinabalu 于 12 月 15 日提呈备忘录，要求州政府永久取消高海拔训练中心、Gurkha Hut 及 Sayat-Sayat 豪华露营三项工程，并拆除现有建筑，以保护京那巴鲁山的自然、文化与精神遗产。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 京那巴鲁山三项工程暂缓，原住民团体要求永久取消",
+      "title_bm": "京那巴鲁山三项工程暂缓，原住民团体要求永久取消",
+      "body_bm": "京那巴鲁山三项工程在接获反对意见后已暂缓施工，首席部长 Datuk Seri Hajiji Noor 已指示州旅游、文化及环境部跟进。原住民团体 Koisaan Moningolig Sinundu Kinabalu 于 12 月 15 日提呈备忘录，要求州政府永久取消高海拔训练中心、Gurkha Hut 及 Sayat-Sayat 豪华露营三项工程，并拆除现有建筑，以保护京那巴鲁山的自然、文化与精神遗产。"
+    },
+    {
+      "index": 6,
+      "title": "泰南和平谈判 12 月 21 日起在马来西亚复谈",
+      "body": "泰国政府与 Barisan Revolusi Nasional 的和平谈判将于 12 月 21 日至 12 月 23 日在马来西亚恢复举行。泰国代表团将赴马参与会谈，讨论南部边境省份的长期冲突解决方案。泰国方面已表明，不会接受分裂主张。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Paral News"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 泰南和平谈判 12 月 21 日起在马来西亚复谈",
+      "title_bm": "泰南和平谈判 12 月 21 日起在马来西亚复谈",
+      "body_bm": "泰国政府与 Barisan Revolusi Nasional 的和平谈判将于 12 月 21 日至 12 月 23 日在马来西亚恢复举行。泰国代表团将赴马参与会谈，讨论南部边境省份的长期冲突解决方案。泰国方面已表明，不会接受分裂主张。"
+    },
+    {
+      "index": 7,
+      "title": "国家网络威胁级别 12 月 24 日起升至警戒，12 月 21 日召开汇报会",
+      "body": "国家安全理事会决定，自 2026 年 12 月 24 日起，把国家网络威胁级别由中等提升至警戒。有关决定于 12 月 18 日在首相 Datuk Seri Anwar Ibrahim 主持的特别会议上作出。当局将于 12 月 21 日向关键基础设施领域负责人举行汇报会，并提醒银行、电子钱包及关键服务业者加强防范。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Traders Union"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 国家网络威胁级别 12 月 24 日起升至警戒，12 月 21 日召开汇报会",
+      "title_bm": "国家网络威胁级别 12 月 24 日起升至警戒，12 月 21 日召开汇报会",
+      "body_bm": "国家安全理事会决定，自 2026 年 12 月 24 日起，把国家网络威胁级别由中等提升至警戒。有关决定于 12 月 18 日在首相 Datuk Seri Anwar Ibrahim 主持的特别会议上作出。当局将于 12 月 21 日向关键基础设施领域负责人举行汇报会，并提醒银行、电子钱包及关键服务业者加强防范。"
+    },
+    {
+      "index": 8,
+      "title": "全民斋戒月中旬可获 RM100 SARA 援助，可在 FAMA 农贸市场使用",
+      "body": "通讯部长 Datuk Seri Fahmi Fadzil 表示，所有马来西亚人将在斋戒月中旬获得每人 RM100 的 Sumbangan Asas Rahmah 援助。这项援助由首相 Datuk Seri Anwar Ibrahim 早前宣布，本次可使用范围扩大至更多参与零售商店，包括 FAMA 农贸市场。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 全民斋戒月中旬可获 RM100 SARA 援助，可在 FAMA 农贸市场使用",
+      "title_bm": "全民斋戒月中旬可获 RM100 SARA 援助，可在 FAMA 农贸市场使用",
+      "body_bm": "通讯部长 Datuk Seri Fahmi Fadzil 表示，所有马来西亚人将在斋戒月中旬获得每人 RM100 的 Sumbangan Asas Rahmah 援助。这项援助由首相 Datuk Seri Anwar Ibrahim 早前宣布，本次可使用范围扩大至更多参与零售商店，包括 FAMA 农贸市场。"
+    },
+    {
+      "index": 9,
+      "title": "哈迪阿旺呼吁提前举行第 16 届大选",
+      "body": "伊斯兰党主席 Datuk Seri Abdul Hadi Awang 于 12 月 20 日在党报专栏中呼吁提前举行第 16 届大选，并批评希望联盟政府的施政表现。有关言论属于政党领袖的政治表态，各方反应仍在观察中。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malaysia Picks"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 哈迪阿旺呼吁提前举行第 16 届大选",
+      "title_bm": "哈迪阿旺呼吁提前举行第 16 届大选",
+      "body_bm": "伊斯兰党主席 Datuk Seri Abdul Hadi Awang 于 12 月 20 日在党报专栏中呼吁提前举行第 16 届大选，并批评希望联盟政府的施政表现。有关言论属于政党领袖的政治表态，各方反应仍在观察中。"
+    },
+    {
+      "index": 10,
+      "title": "羽毛球世界巡回赛 2027 年起改名 Etihad BWF World Tour",
+      "body": "世界羽联宣布，与 Etihad Airways 签署为期四年的冠名赞助协议，自 2027 年起生效。世界巡回赛将改名为 Etihad BWF World Tour，取代原有的 HSBC 冠名。有关安排被视为羽毛球顶级巡回赛进入新阶段的重要合作。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sportstar"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 羽毛球世界巡回赛 2027 年起改名 Etihad BWF World Tour",
+      "title_bm": "羽毛球世界巡回赛 2027 年起改名 Etihad BWF World Tour",
+      "body_bm": "世界羽联宣布，与 Etihad Airways 签署为期四年的冠名赞助协议，自 2027 年起生效。世界巡回赛将改名为 Etihad BWF World Tour，取代原有的 HSBC 冠名。有关安排被视为羽毛球顶级巡回赛进入新阶段的重要合作。"
+    },
+    {
+      "index": 11,
+      "title": "超级联赛：登嘉楼 2 比 1 胜吉隆坡市，森美兰 3 比 0 胜槟城",
+      "body": "超级联赛于 12 月 20 日进行多场比赛，Terengganu FC 以 2 比 1 击败 KL City FC，取得三连胜。另一场比赛，Negri Sembilan 以 3 比 0 击败十人应战的 Penang，结束七场不胜的颓势。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "ASEAN Coverage Sports"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 超级联赛：登嘉楼 2 比 1 胜吉隆坡市，森美兰 3 比 0 胜槟城",
+      "title_bm": "超级联赛：登嘉楼 2 比 1 胜吉隆坡市，森美兰 3 比 0 胜槟城",
+      "body_bm": "超级联赛于 12 月 20 日进行多场比赛，Terengganu FC 以 2 比 1 击败 KL City FC，取得三连胜。另一场比赛，Negri Sembilan 以 3 比 0 击败十人应战的 Penang，结束七场不胜的颓势。"
+    },
+    {
+      "index": 12,
+      "title": "超级联赛：雪兰莪 2 比 0 胜古晋市，继续领跑积分榜",
+      "body": "Selangor FC 以 2 比 0 击败 Kuching City FC，继续排在超级联赛榜首。雪兰莪在第 67 分钟由 Hugo Boumous 打破僵局，Kay Tejan 在补时阶段再入一球锁定胜局。古晋市输球后继续排在第四位。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "SportXG"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 超级联赛：雪兰莪 2 比 0 胜古晋市，继续领跑积分榜",
+      "title_bm": "超级联赛：雪兰莪 2 比 0 胜古晋市，继续领跑积分榜",
+      "body_bm": "Selangor FC 以 2 比 0 击败 Kuching City FC，继续排在超级联赛榜首。雪兰莪在第 67 分钟由 Hugo Boumous 打破僵局，Kay Tejan 在补时阶段再入一球锁定胜局。古晋市输球后继续排在第四位。"
+    },
+    {
+      "index": 13,
+      "title": "教宗欢迎俄乌圣诞及新年停火安排",
+      "body": "教宗 Leo XIV 欢迎俄罗斯与乌克兰宣布在圣诞节、新年及东正教圣诞节期间停火，并希望双方枪声能够真正停下来。有关停火安排被视为缓解冲突、让平民度过节日的重要一步，后续落实情况仍有待观察。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 教宗欢迎俄乌圣诞及新年停火安排",
+      "title_bm": "教宗欢迎俄乌圣诞及新年停火安排",
+      "body_bm": "教宗 Leo XIV 欢迎俄罗斯与乌克兰宣布在圣诞节、新年及东正教圣诞节期间停火，并希望双方枪声能够真正停下来。有关停火安排被视为缓解冲突、让平民度过节日的重要一步，后续落实情况仍有待观察。"
+    },
+    {
+      "index": 14,
+      "title": "马来西亚政府人工智能准备指数跃升 12 位至第 26 名",
+      "body": "马来西亚在 2026 年政府人工智能准备指数中上升 12 位，排在第 26 名。有关排名反映马来西亚在人工智能政策、基础设施与公共服务应用方面的进展，政府仍需持续加强人才、数据与跨部门协作。",
+      "category": "sports",
+      "geo_scope": "sabah",
+      "sources": [
+        "The Malaysian Reserve"
+      ],
+      "source_urls": [],
+      "date": "2026-12-21",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 马来西亚政府人工智能准备指数跃升 12 位至第 26 名",
+      "title_bm": "马来西亚政府人工智能准备指数跃升 12 位至第 26 名",
+      "body_bm": "马来西亚在 2026 年政府人工智能准备指数中上升 12 位，排在第 26 名。有关排名反映马来西亚在人工智能政策、基础设施与公共服务应用方面的进展，政府仍需持续加强人才、数据与跨部门协作。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Midnight Sky Countdown at Bayu",
+      "body": "在 Bayu 泳池边迎接 2027 年，现场有音乐、节日饮料、派对包及面向海岸的烟花表演。另有 New Year Eve Grand Buffet Dinner 于同日 6:30 PM 至 10:00 PM 在 RASA 举行，自助晚餐客人可获赠跨年倒数派对入场券。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Sandakan 【活动目的与亮点】为市民与游客提供山打根跨年聚会地点，现场可欣赏海岸烟花与 DJ 表演，适合与家人朋友一起迎接新年。 【参与与咨询方式】每人 RM 100 nett，包括派对包及一杯饮料，详情请留意 Ormond Sandakan 官方网站或官方社交专页。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM，DJ 表演 10:00 PM 至 12:00 AM",
+        "location": "Ormond Sandakan，Bayu Level 13 Poolside",
+        "organizer": "Ormond Sandakan 【活动目的与亮点】为市民与游客提供山打根跨年聚会地点，现场可欣赏海岸烟花与 DJ 表演，适合与家人朋友一起迎接新年。 【参与与咨询方式】每人 RM 100 nett，包括派对包及一杯饮料，详情请留意 Ormond Sandakan 官方网站或官方社交专页。",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Midnight Sky Countdown at Bayu",
+      "title_bm": "Midnight Sky Countdown at Bayu",
+      "body_bm": "在 Bayu 泳池边迎接 2027 年，现场有音乐、节日饮料、派对包及面向海岸的烟花表演。另有 New Year Eve Grand Buffet Dinner 于同日 6:30 PM 至 10:00 PM 在 RASA 举行，自助晚餐客人可获赠跨年倒数派对入场券。"
+    },
+    {
+      "index": 16,
+      "title": "KOPI WALK 2027 - SANDAKAN",
+      "body": "5 公里社区健走活动，参加者可一边走路一边享受沙巴咖啡氛围。报名费 RM40，包括活动 T 恤、沙巴咖啡、水晶奖牌及电子证书。物资领取时间为 2027 年 1 月 9 日上午 11 时至下午 5 时，地点为 Taman Tun Abdul Razak。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Pulse Events Enterprise 【活动目的与亮点】以咖啡为主题推广健康生活与社区交流，适合各年龄层参加，完赛可获得水晶奖牌与电子证书。 【参与与咨询方式】报名截止 2026 年 12 月 31 日晚上 11:59，报名请留意 Howei 线上报名平台，详情请留意主办单位官方公布。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-10",
+      "is_event": true,
+      "event_metadata": {
+        "time": "6:00 AM 开始",
+        "location": "Taman Tun Abdul Razak，Pusat Bandar Sandakan",
+        "organizer": "Pulse Events Enterprise 【活动目的与亮点】以咖啡为主题推广健康生活与社区交流，适合各年龄层参加，完赛可获得水晶奖牌与电子证书。 【参与与咨询方式】报名截止 2026 年 12 月 31 日晚上 11:59，报名请留意 Howei 线上报名平台，详情请留意主办单位官方公布。",
+        "tel": "",
+        "end_date": "2027-01-10",
+        "raw_date_str": "2027-01-10"
+      },
+      "raw_header": "### KOPI WALK 2027 - SANDAKAN",
+      "title_bm": "KOPI WALK 2027 - SANDAKAN",
+      "body_bm": "5 公里社区健走活动，参加者可一边走路一边享受沙巴咖啡氛围。报名费 RM40，包括活动 T 恤、沙巴咖啡、水晶奖牌及电子证书。物资领取时间为 2027 年 1 月 9 日上午 11 时至下午 5 时，地点为 Taman Tun Abdul Razak。"
+    }
+  ]
+}
