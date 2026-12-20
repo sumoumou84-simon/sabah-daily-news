@@ -3,6 +3,31 @@
     {
       "id": "art_sabah_01",
       "category": "sabah",
+      "title": "没有水，就没有工业化：沙巴在寻求投资之前必须解决供应问题",
+      "titleBM": "No water, no industrialisation: Sabah must fix its supply before chasing investments",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDFzdGJBWEZLa2ZFajQ4dlpZYzl2Uzl4UlE2eWVaMnMydVNVQmhTc2RFdHJnVUkxbmZxcXlaMzBwZFJvak1ZdXl6c0VSXzhDdW 5JTUVZbFM3WnhRbnUtYktia1NBbkFrNUI2cmFDekRZeEdoeGdpMlYxdkEzWDltRkEtblQwUGxGTk45S ExBV3paNnBxVzlMN1U0cmx0NXcwNTRTSUktMzJWMU1pMm9OaUhWRGVHaXdTMkFIRlFxcjlSUQ?oc=5\" target=\"_blank\">没有水，就没有工业化：沙巴必须先解决供应问题",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDFzdGJBWEZLa2ZFajQ4dlpZYzl2Uzl4UlE2eWVaMnMydVNVQmhTc2RFdHJnVUkxbmZxcXlaMzBwZFJvak1ZdXl6c0VSXzhDdW5JTUVZbFM3WnhRbnUtYktia1NBbkFrNUI2cmFDekRZeEdoeGdpMlYxdkEzWDltRkEtblQwUGxGTk45SExBV3paNnBxVzlMN1U0cmx0NXcwNTRTSUktMzJWMU1pMm9OaUhWRGVHaXdTMkFIRlFxcjlSUQ?oc=5\" target=\"_blank\">No water, no industrialisation: Sabah must fix its supply before chasing investments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "source": "Borneo Post",
+      "sources": [
+        "Borneo Post"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDFzdGJBWEZLa2ZFajQ4dlpZYzl2Uzl4UlE2eWVaMnMydVNVQmhTc2RFdHJnVUkxbmZxcXlaMzBwZFJvak1ZdXl6c0VSXzhDdW5JTUVZbFM3WnhRbnUtYktia1NBbkFrNUI2cmFDekRZeEdoeGdpMlYxdkEzWDltRkEtblQwUGxGTk45SExBV3paNnBxVzlMN1U0cmx0NXcwNTRTSUktMzJWMU1pMm9OaUhWRGVHaXdTMkFIRlFxcjlSUQ?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDFzdGJBWEZLa2ZFajQ4dlpZYzl2Uzl4UlE2eWVaMnMydVNVQmhTc2RFdHJnVUkxbmZxcXlaMzBwZFJvak1ZdXl6c0VSXzhDdW5JTUVZbFM3WnhRbnUtYktia1NBbkFrNUI2cmFDekRZeEdoeGdpMlYxdkEzWDltRkEtblQwUGxGTk45SExBV3paNnBxVzlMN1U0cmx0NXcwNTRTSUktMzJWMU1pMm9OaUhWRGVHaXdTMkFIRlFxcjlSUQ?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-19T22:00:21+00:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_01_0b340707.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_01_0b340707.jpg"
+    },
+    {
+      "id": "art_sabah_02",
+      "category": "sabah",
       "title": "沙巴的目标是石油和天然气服务合同的本地份额达到70%",
       "titleBM": "Sabah aims for 70% local share of oil and gas services contracts",
       "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWliSjV3WXVJdkZrQXBMbHdKNmwyUGtUa2hQOWVsWjFmc0ZReERfVmpRVDgwZWNyN2VibG1TLVBGT2VBNS11SmdGUHdzTTJTUD dnLVBhUmZ5c3dhSVN4ZGtwYUZHbUg5anZmU0U3VWdwZGljRk5SOWpiN3RkZ05JWDJWRHI2YndvNFJyb lZlNl9IWVVIc2ZRMU5Ha3MtSUp4VHFaSjFiZFFqMmlNX1NuTV9IY21LSzZTOGhITTd3cFRudw?oc=5\" target=\"_blank\">沙巴的目标是获得石油和天然气服务合同的 70% 本地份额<",
@@ -17,41 +42,41 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T12:17:00+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_01_31c11f88.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_01_31c11f88.jpg"
-    },
-    {
-      "id": "art_sabah_02",
-      "category": "sabah",
-      "title": "安瓦尔总理感谢沙巴和砂拉越对团结政府的持续支持",
-      "titleBM": "PM Anwar thanks Sabah, Sarawak for continued support for Unity Govt",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjV OMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5\" target=\"_blank\">安华总理感谢沙巴和砂拉越对统一政府的持续支持</a>  <font color=",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjVOMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5\" target=\"_blank\">PM Anwar thanks Sabah, Sarawak for continued support for Unity Govt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
-      "source": "Borneo Post",
-      "sources": [
-        "Borneo Post"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjVOMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjVOMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-19T13:39:49+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_02_eb40c425.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_02_eb40c425.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_02_31c11f88.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_02_31c11f88.jpg"
     },
     {
       "id": "art_sabah_03",
+      "category": "sabah",
+      "title": "Club Med Borneo 在沙巴试运营",
+      "titleBM": "Club Med Borneo soft-launched in Sabah",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjV jTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo 在沙巴试营业</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
+      "source": "Daily Express Malaysia",
+      "sources": [
+        "Daily Express Malaysia"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-19T23:14:48+00:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_03_1428326b.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_03_1428326b.jpg"
+    },
+    {
+      "id": "art_sabah_04",
       "category": "sabah",
       "title": "塔维塔维寻求机会解释七名菲律宾人进入沙巴",
       "titleBM": "Tawi-Tawi seeks chance to explain 7 Filipinos' entry into Sabah",
@@ -67,38 +92,13 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T10:02:57+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_03_581cef93.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_03_581cef93.jpg"
-    },
-    {
-      "id": "art_sabah_04",
-      "category": "sabah",
-      "title": "Club Med Borneo 在沙巴试运营",
-      "titleBM": "Club Med Borneo soft-launched in Sabah",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjV jTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo 在沙巴试营业</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5\" target=\"_blank\">Club Med Borneo soft-launched in Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "source": "Daily Express Malaysia",
-      "sources": [
-        "Daily Express Malaysia"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekNwbURFZTdMM2pyZ2F2UjI2Tk1yN3d4cTFweThKcTRMeHJIOVFGamc3aFRKS2NicjVjTzhKcGRIQzRJVlpONmY4NFMyUWpuU19PUUo0WHR5R04yY0sxVF9PUkZmQVAyQzNkYUdwSVk1LUhVTExDOFlyQnJ0aWo1UDhsZVp0cFZDbWljWlI3a1NvSkk?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-19T17:14:48+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_04_1428326b.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_04_1428326b.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_04_581cef93.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_04_581cef93.jpg"
     },
     {
       "id": "art_sabah_05",
@@ -117,9 +117,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T05:46:00+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261220_sabah_art_sabah_05_c44212e1.jpg",
@@ -142,9 +142,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T02:57:56+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261220_sabah_art_sabah_06_7c320709.jpg",
@@ -153,80 +153,55 @@
     {
       "id": "art_sabah_07",
       "category": "sabah",
-      "title": "沙巴足球俱乐部 - 巴塞罗那 1-4",
-      "titleBM": "Sabah FC - Barcelona 1-4",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHkzeURlTk50djU1V05lS203cGdjSEJOLVVIV0xPNF9hMHhadGFUbjBWTj FuVmpMUGwwdEVNY1c4ZENEZXVHWERBVjJUandvWW54cDRVTEJxZnk2WDVjNzI4bTBBODJvaTY0RXNQOG5CQm1DeXpISUtuSDJENi1xUzcwY2F3dw?oc=5\" target=\"_blank\">沙巴足球俱乐部 - 巴塞罗那 1-4</a>  <font color=\"#6f6f6f\">Flashscore.com</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHkzeURlTk50djU1V05lS203cGdjSEJOLVVIV0xPNF9hMHhadGFUbjBWTjFuVmpMUGwwdEVNY1c4ZENEZXVHWERBVjJUandvWW54cDRVTEJxZnk2WDVjNzI4bTBBODJvaTY0RXNQOG5CQm1DeXpISUtuSDJENi1xUzcwY2F3dw?oc=5\" target=\"_blank\">Sabah FC - Barcelona 1-4</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Flashscore.com</font>",
-      "source": "Flashscore.com",
+      "title": "首长：通过STTOS加强沙巴的影响力",
+      "titleBM": "CM: Strengthen Sabah’s presence through STTOS",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQdVlSa2lad290OVRZdlY2QkxFRWEwdkd2U1JBZGEw NENxT2FTVlR1Wks0SHZFS0ZHZUw3VktRdXlsVExuMWRZVmJ1M1ZicS1kd09ja0UxdU9PWVVfUVhkYi1keU1VbXRMc3F6bFZZTjg xenpSVU5zMm1XZ3cwQkkzLTlSMVVLal9OT0HSAY8BQVVfeXFMTTFfb2hNQm9LcWQtSDhOdzNDd2E3OTlTQVJaT0JQVFNJb2VpSi 13cmRkcDhkaE1XaloxWkx1bFhsUGhWckZzbjVCLWNtRnlyaHlOZzI2RTk0dmFiSXZ3METTRXRHNGRYaHV4VHdQam9Rc29Ienl2Wl",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQdVlSa2lad290OVRZdlY2QkxFRWEwdkd2U1JBZGEwNENxT2FTVlR1Wks0SHZFS0ZHZUw3VktRdXlsVExuMWRZVmJ1M1ZicS1kd09ja0UxdU9PWVVfUVhkYi1keU1VbXRMc3F6bFZZTjgxenpSVU5zMm1XZ3cwQkkzLTlSMVVLal9OT0HSAY8BQVVfeXFMTTFfb2hNQm9LcWQtSDhOdzNDd2E3OTlTQVJaT0JQVFNJb2VpSi13cmRkcDhkaE1XaloxWkx1bFhsUGhWckZzbjVCLWNtRnlyaHlOZzI2RTk0dmFiSXZ3MEtTRXRHNGRYaHV4VHdQam9Rc29Ienl2WllnV2pvOFZ5QUNyU2pkRUdpeDhKZzVQcWc?oc=5\" target=\"_blank\">CM: Strengthen Sabah’s presence through STTOS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesselton Times</font>",
+      "source": "Jesselton Times",
       "sources": [
-        "Flashscore.com"
+        "Jesselton Times"
       ],
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHkzeURlTk50djU1V05lS203cGdjSEJOLVVIV0xPNF9hMHhadGFUbjBWTjFuVmpMUGwwdEVNY1c4ZENEZXVHWERBVjJUandvWW54cDRVTEJxZnk2WDVjNzI4bTBBODJvaTY0RXNQOG5CQm1DeXpISUtuSDJENi1xUzcwY2F3dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdVlSa2lad290OVRZdlY2QkxFRWEwdkd2U1JBZGEwNENxT2FTVlR1Wks0SHZFS0ZHZUw3VktRdXlsVExuMWRZVmJ1M1ZicS1kd09ja0UxdU9PWVVfUVhkYi1keU1VbXRMc3F6bFZZTjgxenpSVU5zMm1XZ3cwQkkzLTlSMVVLal9OT0HSAY8BQVVfeXFMTTFfb2hNQm9LcWQtSDhOdzNDd2E3OTlTQVJaT0JQVFNJb2VpSi13cmRkcDhkaE1XaloxWkx1bFhsUGhWckZzbjVCLWNtRnlyaHlOZzI2RTk0dmFiSXZ3MEtTRXRHNGRYaHV4VHdQam9Rc29Ienl2WllnV2pvOFZ5QUNyU2pkRUdpeDhKZzVQcWc?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHkzeURlTk50djU1V05lS203cGdjSEJOLVVIV0xPNF9hMHhadGFUbjBWTjFuVmpMUGwwdEVNY1c4ZENEZXVHWERBVjJUandvWW54cDRVTEJxZnk2WDVjNzI4bTBBODJvaTY0RXNQOG5CQm1DeXpISUtuSDJENi1xUzcwY2F3dw?oc=5"
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdVlSa2lad290OVRZdlY2QkxFRWEwdkd2U1JBZGEwNENxT2FTVlR1Wks0SHZFS0ZHZUw3VktRdXlsVExuMWRZVmJ1M1ZicS1kd09ja0UxdU9PWVVfUVhkYi1keU1VbXRMc3F6bFZZTjgxenpSVU5zMm1XZ3cwQkkzLTlSMVVLal9OT0HSAY8BQVVfeXFMTTFfb2hNQm9LcWQtSDhOdzNDd2E3OTlTQVJaT0JQVFNJb2VpSi13cmRkcDhkaE1XaloxWkx1bFhsUGhWckZzbjVCLWNtRnlyaHlOZzI2RTk0dmFiSXZ3MEtTRXRHNGRYaHV4VHdQam9Rc29Ienl2WllnV2pvOFZ5QUNyU2pkRUdpeDhKZzVQcWc?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-18T14:41:06+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "original_published_at": "2026-12-19T08:53:52+00:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_07_d62638c3.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_07_d62638c3.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_07_e33caff6.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_07_e33caff6.jpg"
     },
     {
       "id": "art_sabah_08",
       "category": "sabah",
-      "title": "沙巴明天将收到未偿还的9亿令吉特别补助金",
-      "titleBM": "Sabah to receive outstanding RM900m special grant payment tomorrow",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNeG1WZXBUVER4M0V2SXZESDhGVU5kcm5jRGxvcG02QmptWFYzUkRENDIyZG4tdElKQThTMW5qN 3dBTzViX1ExX0M5c2k5SmFpd21DTWpOX0JuY2lrd2MwUkdBNmZwUnQ4TkNQWm41Y25rYnZnTUk4anJwcDJ6dFJtUXZHRENsUWJjTlZaZ0l5MEUzbzdKemh1QjF0V0c?oc=5\" target=\"_blank\">沙巴明天将收到未偿还的 9 亿令吉特别补助金 - 安华</a>  <font color=\"#6f6f6f\">The",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNeG1WZXBUVER4M0V2SXZESDhGVU5kcm5jRGxvcG02QmptWFYzUkRENDIyZG4tdElKQThTMW5qN3dBTzViX1ExX0M5c2k5SmFpd21DTWpOX0JuY2lrd2MwUkdBNmZwUnQ4TkNQWm41Y25rYnZnTUk4anJwcDJ6dFJtUXZHRENsUWJjTlZaZ0l5MEUzbzdKemh1QjF0V0c?oc=5\" target=\"_blank\">Sabah to receive outstanding RM900m special grant payment tomorrow – Anwar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Sun Malaysia</font>",
-      "source": "The Sun Malaysia",
+      "title": "超越废物处理：通过可持续废物管理建设更清洁的沙巴",
+      "titleBM": "Beyond waste disposal: Building cleaner Sabah through sustainable waste management",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGVhRXRYZ25KREpfUGU5Nk1vQ1g3TWVESVp3Q1hMSFA4RnNfM3NHUGFkanh6TWNPTkFJdTFEaU5wOUZVZVNTcGRndHJZOE1fR 0RIZllZZUhNM3UxSkhVU3diYVRtN1BpLVU2TUZrYmRuYjIzVjZJR3hwWER3dlJfbjBLYlFZX3NfMVB VaDhKYTZJZmF4N254T0FVYVVIUXVDUEpTY2lNR2ozV3Y2andtTFM0Y21uaWFjdTVzWlQxMWE?oc=5\" target=\"_blank\">超越废物处理：通过可持续水建设建设更清洁的沙巴",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGVhRXRYZ25KREpfUGU5Nk1vQ1g3TWVESVp3Q1hMSFA4RnNfM3NHUGFkanh6TWNPTkFJdTFEaU5wOUZVZVNTcGRndHJZOE1fR0RIZllZZUhNM3UxSkhVU3diYVRtN1BpLVU2TUZrYmRuYjIzVjZJR3hwWER3dlJfbjBLYlFZX3NfMVBVaDhKYTZJZmF4N254T0FVYVVIUXVDUEpTY2lNR2ozV3Y2andtTFM0Y21uaWFjdTVzWlQxMWE?oc=5\" target=\"_blank\">Beyond waste disposal: Building cleaner Sabah through sustainable waste management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "source": "Borneo Post",
       "sources": [
-        "The Sun Malaysia"
+        "Borneo Post"
       ],
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeG1WZXBUVER4M0V2SXZESDhGVU5kcm5jRGxvcG02QmptWFYzUkRENDIyZG4tdElKQThTMW5qN3dBTzViX1ExX0M5c2k5SmFpd21DTWpOX0JuY2lrd2MwUkdBNmZwUnQ4TkNQWm41Y25rYnZnTUk4anJwcDJ6dFJtUXZHRENsUWJjTlZaZ0l5MEUzbzdKemh1QjF0V0c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGVhRXRYZ25KREpfUGU5Nk1vQ1g3TWVESVp3Q1hMSFA4RnNfM3NHUGFkanh6TWNPTkFJdTFEaU5wOUZVZVNTcGRndHJZOE1fR0RIZllZZUhNM3UxSkhVU3diYVRtN1BpLVU2TUZrYmRuYjIzVjZJR3hwWER3dlJfbjBLYlFZX3NfMVBVaDhKYTZJZmF4N254T0FVYVVIUXVDUEpTY2lNR2ozV3Y2andtTFM0Y21uaWFjdTVzWlQxMWE?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeG1WZXBUVER4M0V2SXZESDhGVU5kcm5jRGxvcG02QmptWFYzUkRENDIyZG4tdElKQThTMW5qN3dBTzViX1ExX0M5c2k5SmFpd21DTWpOX0JuY2lrd2MwUkdBNmZwUnQ4TkNQWm41Y25rYnZnTUk4anJwcDJ6dFJtUXZHRENsUWJjTlZaZ0l5MEUzbzdKemh1QjF0V0c?oc=5"
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGVhRXRYZ25KREpfUGU5Nk1vQ1g3TWVESVp3Q1hMSFA4RnNfM3NHUGFkanh6TWNPTkFJdTFEaU5wOUZVZVNTcGRndHJZOE1fR0RIZllZZUhNM3UxSkhVU3diYVRtN1BpLVU2TUZrYmRuYjIzVjZJR3hwWER3dlJfbjBLYlFZX3NfMVBVaDhKYTZJZmF4N254T0FVYVVIUXVDUEpTY2lNR2ozV3Y2andtTFM0Y21uaWFjdTVzWlQxMWE?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-18T23:27:58+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "original_published_at": "2026-12-19T22:01:12+00:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_08_fe6bad02.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_08_fe6bad02.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_08_baa9bf43.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_08_baa9bf43.jpg"
     },
     {
       "id": "art_sabah_09",
-      "category": "sabah",
-      "title": "沙巴首长因当地人反对而下令审查，基纳巴卢山的 Sayat-Sayat 工程暂停",
-      "titleBM": "Sayat-Sayat works on Mount Kinabalu halted as Sabah CM orders review following objections from locals",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1k3Y0E2ZFBwYVZ1UKVwNTJsa1phNzVVMFRfQWJ5ak5rOGpXWjRwazJJd3 hod1F5ZGh1bktjY0RseElSUC1kcERDZnBZa1pkSGxjLVRDMVFRWnZNb0Z4T1drN2pGbHVKTnIzMENqNFI2aXpaRkZMNmRWZmgxZm9NVHhMZVRXdw?oc=5\" target=\"_blank\">Sayat-Sayat 在京那巴鲁山的工作因沙巴州首长在当地人反对后下令进行审查而停止</a>  <font color=\"#6f6f6f\">雅虎<",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1k3Y0E2ZFBwYVZ1UkVwNTJsa1phNzVVMFRfQWJ5ak5rOGpXWjRwazJJd3hod1F5ZGh1bktjY0RseElSUC1kcERDZnBZa1pkSGxjLVRDMVFRWnZNb0Z4T1drN2pGbHVKTnIzMENqNFI2aXpaRkZMNmRWZmgxZm9NVHhMZVRXdw?oc=5\" target=\"_blank\">Sayat-Sayat works on Mount Kinabalu halted as Sabah CM orders review following objections from locals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
-      "source": "Yahoo",
-      "sources": [
-        "Yahoo"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1k3Y0E2ZFBwYVZ1UkVwNTJsa1phNzVVMFRfQWJ5ak5rOGpXWjRwazJJd3hod1F5ZGh1bktjY0RseElSUC1kcERDZnBZa1pkSGxjLVRDMVFRWnZNb0Z4T1drN2pGbHVKTnIzMENqNFI2aXpaRkZMNmRWZmgxZm9NVHhMZVRXdw?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb1k3Y0E2ZFBwYVZ1UkVwNTJsa1phNzVVMFRfQWJ5ak5rOGpXWjRwazJJd3hod1F5ZGh1bktjY0RseElSUC1kcERDZnBZa1pkSGxjLVRDMVFRWnZNb0Z4T1drN2pGbHVKTnIzMENqNFI2aXpaRkZMNmRWZmgxZm9NVHhMZVRXdw?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-19T08:28:00+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_09_8fdc1ebe.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_09_8fdc1ebe.jpg"
-    },
-    {
-      "id": "art_sabah_10",
       "category": "sabah",
       "title": "KDM 敦促沙巴州在苏克致命事故后审查伐木安全",
       "titleBM": "KDM urges Sabah to review logging safety after fatal Sook crash",
@@ -242,16 +217,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T04:54:00+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_10_288cf156.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_10_288cf156.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_09_288cf156.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_09_288cf156.jpg"
     },
     {
-      "id": "art_sabah_11",
+      "id": "art_sabah_10",
       "category": "sabah",
       "title": "沙巴的目标是在石油和天然气合同中获得 70% 的本地份额",
       "titleBM": "Sabah targets 70pc local share of Oil ang Gas contracts",
@@ -259,26 +234,24 @@
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxONG5NWkVnMHBmVFViTTNqZjhpc2NyU2RWVmJCOEx0TXZlNHVnZlh5aGd1ZF8yemMzMk80TlVLN3VWbmNDOUVfenpJV21hOHEwRERjcHRGbFBPdmp5ZENYYTBqUHlJdnhPR1FpQS04RTJ3WWtpTkV6WEtqMnNFZGlYeTN0WlZKeV9vRmlMckhUY0RHc3ZvcGpXQnB6VndobTR3Qmc?oc=5\" target=\"_blank\">Sabah targets 70pc local share of Oil ang Gas contracts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
       "source": "Daily Express Malaysia",
       "sources": [
-        "Daily Express Malaysia",
-        "Newswav"
+        "Daily Express Malaysia"
       ],
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONG5NWkVnMHBmVFViTTNqZjhpc2NyU2RWVmJCOEx0TXZlNHVnZlh5aGd1ZF8yemMzMk80TlVLN3VWbmNDOUVfenpJV21hOHEwRERjcHRGbFBPdmp5ZENYYTBqUHlJdnhPR1FpQS04RTJ3WWtpTkV6WEtqMnNFZGlYeTN0WlZKeV9vRmlMckhUY0RHc3ZvcGpXQnB6VndobTR3Qmc?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3ExV2s5dXVqb2x3WjljVDJjSnBSRnJkNlk1cnE0aXE5Y3dvcl9hd0xqRTdvNi10WElORm5qaE0zZk1pcFFqN3VDMF85cm1TLVpHeldmdUxRek95RUhFNHVhZnRSSm85dW5IV0dZcUJFZEM5a1Jnc1FUYmUteHpESm9GRFJ2RVlFMjlHQkFHSWpkUQ?oc=5",
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxONG5NWkVnMHBmVFViTTNqZjhpc2NyU2RWVmJCOEx0TXZlNHVnZlh5aGd1ZF8yemMzMk80TlVLN3VWbmNDOUVfenpJV21hOHEwRERjcHRGbFBPdmp5ZENYYTBqUHlJdnhPR1FpQS04RTJ3WWtpTkV6WEtqMnNFZGlYeTN0WlZKeV9vRmlMckhUY0RHc3ZvcGpXQnB6VndobTR3Qmc?oc=5"
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T07:25:15+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_11_260dfd9e.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_11_260dfd9e.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_10_260dfd9e.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_10_260dfd9e.jpg"
     },
     {
-      "id": "art_sabah_12",
+      "id": "art_sabah_11",
       "category": "sabah",
       "title": "安华感谢沙巴和砂拉越国会议员捍卫团结政府",
       "titleBM": "Anwar thanks Sabah, Sarawak MPs for defending unity government",
@@ -294,13 +267,38 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T06:59:37+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sandakan",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_12_a2c9ac00.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_12_a2c9ac00.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_11_a2c9ac00.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_11_a2c9ac00.jpg"
+    },
+    {
+      "id": "art_sabah_12",
+      "category": "sabah",
+      "title": "当伯利恒来到沙巴",
+      "titleBM": "When Bethlehem comes to Sabah",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9FSW5DMkJzbldKS01MbWFiVjZuRnFRczAtUW5IeU5ySGFMOU1Bbl k1SHhRb1JXSjA3S1NJbERkV1BncFFQa2pMTHZRNTY5MndJTXJGNXVKSi1rRmJJVGZvRWtad3lYLVcxaHhDVUlXWk9vSE1mVFZyLUdEdw?oc=5\" target=\"_blank\">当伯利恒来到沙巴</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9FSW5DMkJzbldKS01MbWFiVjZuRnFRczAtUW5IeU5ySGFMOU1Bblk1SHhRb1JXSjA3S1NJbERkV1BncFFQa2pMTHZRNTY5MndJTXJGNXVKSi1rRmJJVGZvRWtad3lYLVcxaHhDVUlXWk9vSE1mVFZyLUdEdw?oc=5\" target=\"_blank\">When Bethlehem comes to Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "source": "Borneo Post",
+      "sources": [
+        "Borneo Post"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FSW5DMkJzbldKS01MbWFiVjZuRnFRczAtUW5IeU5ySGFMOU1Bblk1SHhRb1JXSjA3S1NJbERkV1BncFFQa2pMTHZRNTY5MndJTXJGNXVKSi1rRmJJVGZvRWtad3lYLVcxaHhDVUlXWk9vSE1mVFZyLUdEdw?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FSW5DMkJzbldKS01MbWFiVjZuRnFRczAtUW5IeU5ySGFMOU1Bblk1SHhRb1JXSjA3S1NJbERkV1BncFFQa2pMTHZRNTY5MndJTXJGNXVKSi1rRmJJVGZvRWtad3lYLVcxaHhDVUlXWk9vSE1mVFZyLUdEdw?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-19T22:00:35+00:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_12_4bce4d32.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_12_4bce4d32.jpg"
     },
     {
       "id": "art_sabah_13",
@@ -319,9 +317,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T04:44:49+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261220_sabah_art_sabah_13_d4ca9a40.jpg",
@@ -346,9 +344,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-19T07:40:15+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261220_sabah_art_sabah_14_a7635f43.jpg",
@@ -357,27 +355,27 @@
     {
       "id": "art_sabah_15",
       "category": "sabah",
-      "title": "谭说，沙巴要求权利，而不是慈善",
-      "titleBM": "Sabah demands rights, not charity, says Tham",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnlPcXp0QjNtY3RTWW4yV01VSUc5N1FHal9ZMExUZG9qaGZNak40NENYcE9aTWExa Hl3b3pBV195dEJwUkNPM3hvSnNDMXdBMFhaeUhLM3R2QU96SDM5UUF6SHgyNDVmZ2dzcWhTN2tvZGdQX05WWklsQ1AtTWJBdE9wYnd2S2tDQ1h1RjlOblA?oc=5\" target=\"_blank\">谭说，沙巴要求的是权利，而不是慈善</a>  <font color=\"#6f6f6f\">马来西亚每日快报</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnlPcXp0QjNtY3RTWW4yV01VSUc5N1FHal9ZMExUZG9qaGZNak40NENYcE9aTWExaHl3b3pBV195dEJwUkNPM3hvSnNDMXdBMFhaeUhLM3R2QU96SDM5UUF6SHgyNDVmZ2dzcWhTN2tvZGdQX05WWklsQ1AtTWJBdE9wYnd2S2tDQ1h1RjlOblA?oc=5\" target=\"_blank\">Sabah demands rights, not charity, says Tham</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Express Malaysia</font>",
-      "source": "Daily Express Malaysia",
+      "title": "安瓦尔总理感谢沙巴和砂拉越对团结政府的持续支持",
+      "titleBM": "PM Anwar thanks Sabah, Sarawak for continued support for Unity Govt",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjV OMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5\" target=\"_blank\">安华总理感谢沙巴和砂拉越对统一政府的持续支持</a>  <font color=",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjVOMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5\" target=\"_blank\">PM Anwar thanks Sabah, Sarawak for continued support for Unity Govt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "source": "Borneo Post",
       "sources": [
-        "Daily Express Malaysia"
+        "Borneo Post"
       ],
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnlPcXp0QjNtY3RTWW4yV01VSUc5N1FHal9ZMExUZG9qaGZNak40NENYcE9aTWExaHl3b3pBV195dEJwUkNPM3hvSnNDMXdBMFhaeUhLM3R2QU96SDM5UUF6SHgyNDVmZ2dzcWhTN2tvZGdQX05WWklsQ1AtTWJBdE9wYnd2S2tDQ1h1RjlOblA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjVOMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnlPcXp0QjNtY3RTWW4yV01VSUc5N1FHal9ZMExUZG9qaGZNak40NENYcE9aTWExaHl3b3pBV195dEJwUkNPM3hvSnNDMXdBMFhaeUhLM3R2QU96SDM5UUF6SHgyNDVmZ2dzcWhTN2tvZGdQX05WWklsQ1AtTWJBdE9wYnd2S2tDQ1h1RjlOblA?oc=5"
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGlvODkzZXJpcnoxZ013YmpKM3o2TlJWRkJxckFtTk82SnBxeGd5Tjl6YXpfYUg1d2pSX2E0MlE2aHZmSjVOMVl5OWdpbGFUVUlGWldNRldsWkZ4MDZuODFIbVUyYkNyR2Z2U3p1NTdMMFVvMVljN2ExanVtcWhRM2RDYmFSbW01ZEdiemtJcnBoT1puUTRxRDB1TFBvQ1YtLS1xTEJhWFFuZWxZ?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-19T05:30:13+00:00",
-      "collected_at": "2026-12-20T05:56:22.651745+08:00",
-      "site_published_at": "2026-12-20T05:57:06.238418+08:00",
-      "updated_at": "2026-12-20T05:57:06.238418+08:00",
+      "original_published_at": "2026-12-19T13:39:49+00:00",
+      "collected_at": "2026-12-20T08:01:57.305052+08:00",
+      "site_published_at": "2026-12-20T08:02:49.692647+08:00",
+      "updated_at": "2026-12-20T08:02:49.692647+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_15_e4747c11.jpg",
-      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_15_e4747c11.jpg"
+      "cover": "./assets/covers/cover_20261220_sabah_art_sabah_15_eb40c425.jpg",
+      "cover_image": "./assets/covers/cover_20261220_sabah_art_sabah_15_eb40c425.jpg"
     }
   ],
   "2026-12-19": [
