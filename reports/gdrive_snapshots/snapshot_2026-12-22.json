@@ -1,0 +1,301 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-22_d751fa95",
+  "target_date": "2026-12-22",
+  "source_file_name": "西门看看网每日新闻_2026-12-22.md",
+  "source_file_id": "17L2k40zblBG58A59glGyGbrjW6oq6azn2BL42TRIdYc",
+  "read_timestamp": "2026-12-22T05:50:52.000004+08:00",
+  "total_stories_found": 16,
+  "news_stories_count": 14,
+  "event_stories_count": 2,
+  "markdown_sha256": "d751fa95e71a42e2e847459c2c37953073ec299fbb90ad04396d8185644ee947",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "沙巴启动 10 天佳节交通行动，首 11 个月 327 人死于车祸",
+      "body": "沙巴警方从 12 月 22 日至 12 月 31 日展开为期 10 天的佳节特别交通行动，配合圣诞节及 2027 年元旦假期，确保交通顺畅及道路安全。今年 1 月 1 日至 11 月 30 日，沙巴共录得 20110 宗车祸，比去年同期增加 641 宗，死亡车祸由 288 宗升至 301 宗，死亡人数由 318 人增至 327 人，平均每天近 1 人死亡。山打根车祸总数增加 83 宗，警方提醒佳节期间勿超速、勿酒驾。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 沙巴启动 10 天佳节交通行动，首 11 个月 327 人死于车祸",
+      "title_bm": "沙巴启动 10 天佳节交通行动，首 11 个月 327 人死于车祸",
+      "body_bm": "沙巴警方从 12 月 22 日至 12 月 31 日展开为期 10 天的佳节特别交通行动，配合圣诞节及 2027 年元旦假期，确保交通顺畅及道路安全。今年 1 月 1 日至 11 月 30 日，沙巴共录得 20110 宗车祸，比去年同期增加 641 宗，死亡车祸由 288 宗升至 301 宗，死亡人数由 318 人增至 327 人，平均每天近 1 人死亡。山打根车祸总数增加 83 宗，警方提醒佳节期间勿超速、勿酒驾。"
+    },
+    {
+      "index": 2,
+      "title": "名菲律宾人沙巴被判监 15 年，菲参议员剃头抗议",
+      "body": "7 名菲律宾人包括 2 名警员，12 月 8 日在拿笃 Tanjung Batu 外海被截查后，因非法入境及非法持有枪械罪名，在拿笃地庭认罪，各被判监 15 年。菲律宾参议员 Robin Padilla 于 12 月 21 日在马来西亚驻马尼拉大使馆外剃头，声援 7 人并要求把他们送回菲律宾。菲律宾国家警察表示，7 人应按马来西亚法律面对控状，当局已与马方协调提供协助。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "GMA Network"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 名菲律宾人沙巴被判监 15 年，菲参议员剃头抗议",
+      "title_bm": "名菲律宾人沙巴被判监 15 年，菲参议员剃头抗议",
+      "body_bm": "7 名菲律宾人包括 2 名警员，12 月 8 日在拿笃 Tanjung Batu 外海被截查后，因非法入境及非法持有枪械罪名，在拿笃地庭认罪，各被判监 15 年。菲律宾参议员 Robin Padilla 于 12 月 21 日在马来西亚驻马尼拉大使馆外剃头，声援 7 人并要求把他们送回菲律宾。菲律宾国家警察表示，7 人应按马来西亚法律面对控状，当局已与马方协调提供协助。"
+    },
+    {
+      "index": 3,
+      "title": "沙巴及砂拉越料继续支持团结政府至届满",
+      "body": "尽管国阵宣布退出团结政府，分析认为沙巴及砂拉越仍倾向维持政治稳定，让现届政府完成任期。沙巴执政联盟 GRS 已确认继续支持联邦团结政府，直至本届国会届满，理由是需要稳定及聚焦经济与贸易课题。评论指出，距离下届大选时间不多，两州更希望避免政治动荡。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "The Borneo Post"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 沙巴及砂拉越料继续支持团结政府至届满",
+      "title_bm": "沙巴及砂拉越料继续支持团结政府至届满",
+      "body_bm": "尽管国阵宣布退出团结政府，分析认为沙巴及砂拉越仍倾向维持政治稳定，让现届政府完成任期。沙巴执政联盟 GRS 已确认继续支持联邦团结政府，直至本届国会届满，理由是需要稳定及聚焦经济与贸易课题。评论指出，距离下届大选时间不多，两州更希望避免政治动荡。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴海警 12 月 7 日至 14 日起获 RM860 万疑走私香烟",
+      "body": "沙巴水警在 12 月 7 日至 14 日的特别行动中，在沙巴及纳闽起获 4482000 支疑似未完税香烟，估计价值 RM8609086，并逮捕 3 名嫌犯。行动援引 1967 年关税法令进行，山打根是其中一个执法重点区。当局表示将继续打击走私香烟活动。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴海警 12 月 7 日至 14 日起获 RM860 万疑走私香烟",
+      "title_bm": "沙巴海警 12 月 7 日至 14 日起获 RM860 万疑走私香烟",
+      "body_bm": "沙巴水警在 12 月 7 日至 14 日的特别行动中，在沙巴及纳闽起获 4482000 支疑似未完税香烟，估计价值 RM8609086，并逮捕 3 名嫌犯。行动援引 1967 年关税法令进行，山打根是其中一个执法重点区。当局表示将继续打击走私香烟活动。"
+    },
+    {
+      "index": 5,
+      "title": "山打根多区自来水浑黄，议员促 JANS 查滤水站",
+      "body": "丹绒巴拔州议员 Alex Thien Ching Qiang 促请沙巴水务局调查山打根多区自来水浑黄及混浊的投诉。他要求当局检讨滤水站运作及处理程序，并检查输水及配水管道是否有沉积物。居民反映水压偏低、水质欠佳，当局受促尽快采取措施恢复稳定及干净供水。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "The Borneo Post"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 山打根多区自来水浑黄，议员促 JANS 查滤水站",
+      "title_bm": "山打根多区自来水浑黄，议员促 JANS 查滤水站",
+      "body_bm": "丹绒巴拔州议员 Alex Thien Ching Qiang 促请沙巴水务局调查山打根多区自来水浑黄及混浊的投诉。他要求当局检讨滤水站运作及处理程序，并检查输水及配水管道是否有沉积物。居民反映水压偏低、水质欠佳，当局受促尽快采取措施恢复稳定及干净供水。"
+    },
+    {
+      "index": 6,
+      "title": "国阵退出团结政府，扎希辞副首相",
+      "body": "国阵主席 Ahmad Zahid Hamidi 于 12 月 21 日宣布，国阵退出团结政府，并指已对首相 Anwar Ibrahim 失去信心。他同时宣布，包括他在内的国阵部长将辞职。首相办公室随后接受扎希辞职，并宣布由国防部长 Mohamed Khaled Nordin 接任副首相。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Channel News Asia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 国阵退出团结政府，扎希辞副首相",
+      "title_bm": "国阵退出团结政府，扎希辞副首相",
+      "body_bm": "国阵主席 Ahmad Zahid Hamidi 于 12 月 21 日宣布，国阵退出团结政府，并指已对首相 Anwar Ibrahim 失去信心。他同时宣布，包括他在内的国阵部长将辞职。首相办公室随后接受扎希辞职，并宣布由国防部长 Mohamed Khaled Nordin 接任副首相。"
+    },
+    {
+      "index": 7,
+      "title": "内阁改组，今日宣誓，新财长先宣誓为上议员",
+      "body": "首相 Anwar Ibrahim 宣布内阁改组，自己接掌内政部，原内政部长 Saifuddin Nasution Ismail 转任乡村及区域发展部。财政部秘书长 Johan Mahmood Merican 出任财政部长，他于 12 月 22 日上午 8:30 在国会上议院宣誓为上议员。新副首相及部长预计同日在国家王宫宣誓就职。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 内阁改组，今日宣誓，新财长先宣誓为上议员",
+      "title_bm": "内阁改组，今日宣誓，新财长先宣誓为上议员",
+      "body_bm": "首相 Anwar Ibrahim 宣布内阁改组，自己接掌内政部，原内政部长 Saifuddin Nasution Ismail 转任乡村及区域发展部。财政部秘书长 Johan Mahmood Merican 出任财政部长，他于 12 月 22 日上午 8:30 在国会上议院宣誓为上议员。新副首相及部长预计同日在国家王宫宣誓就职。"
+    },
+    {
+      "index": 8,
+      "title": "政局动荡拖累股市及令吉，马股跌至 18 个月低点",
+      "body": "国阵宣布退出团结政府后，马来西亚股市跌至 18 个月低点，令吉跌至 2025 年 11 月以来最低水平。首相 Anwar Ibrahim 表示，政府仍拥有舒适多数议席，有足够基础完成完整任期，本届国会任期至 2028 年 2 月。市场关注内阁改组后的政策连续性。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Channel News Asia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 政局动荡拖累股市及令吉，马股跌至 18 个月低点",
+      "title_bm": "政局动荡拖累股市及令吉，马股跌至 18 个月低点",
+      "body_bm": "国阵宣布退出团结政府后，马来西亚股市跌至 18 个月低点，令吉跌至 2025 年 11 月以来最低水平。首相 Anwar Ibrahim 表示，政府仍拥有舒适多数议席，有足够基础完成完整任期，本届国会任期至 2028 年 2 月。市场关注内阁改组后的政策连续性。"
+    },
+    {
+      "index": 9,
+      "title": "SARA RM100 须在 12 月 31 日前用完，130 万人尚未使用",
+      "body": "截至 12 月 15 日，94% 受惠者已使用 SARA Untuk Semua 援助金，仍有约 130 万人尚未使用。财政部副部长 Liew Chin Tong 提醒，每月 SARA 及 SARA Untuk Semua 余额不能带到 2027 年，必须在 12 月 31 日前用完。今年 2 月 9 日，政府已把一次性 RM100 存入每名 18 岁及以上大马公民的 MyKad。另有约 RM200 million 援助金尚未使用。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. SARA RM100 须在 12 月 31 日前用完，130 万人尚未使用",
+      "title_bm": "SARA RM100 须在 12 月 31 日前用完，130 万人尚未使用",
+      "body_bm": "截至 12 月 15 日，94% 受惠者已使用 SARA Untuk Semua 援助金，仍有约 130 万人尚未使用。财政部副部长 Liew Chin Tong 提醒，每月 SARA 及 SARA Untuk Semua 余额不能带到 2027 年，必须在 12 月 31 日前用完。今年 2 月 9 日，政府已把一次性 RM100 存入每名 18 岁及以上大马公民的 MyKad。另有约 RM200 million 援助金尚未使用。"
+    },
+    {
+      "index": 10,
+      "title": "李宗伟否认 Irwansyah 将执教大马男单，主教练人选将公布",
+      "body": "大马羽总表现委员会主席 Lee Chong Wei 证实，大马不会聘请印尼教练 Irwansyah 执教男单队伍，新的男单主教练将从入围名单中选出。男单主教练空缺源于羽总 12 月 12 日宣布的教练团重组，新安排从 2027 年 1 月起生效。羽总表示将尽快公布人选。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Playdash"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 李宗伟否认 Irwansyah 将执教大马男单，主教练人选将公布",
+      "title_bm": "李宗伟否认 Irwansyah 将执教大马男单，主教练人选将公布",
+      "body_bm": "大马羽总表现委员会主席 Lee Chong Wei 证实，大马不会聘请印尼教练 Irwansyah 执教男单队伍，新的男单主教练将从入围名单中选出。男单主教练空缺源于羽总 12 月 12 日宣布的教练团重组，新安排从 2027 年 1 月起生效。羽总表示将尽快公布人选。"
+    },
+    {
+      "index": 11,
+      "title": "退役一周后，苏伟译注册结婚",
+      "body": "前世界冠军 Soh Wooi Yik 在宣布退役一周后注册结婚，与 Ngiam Lok Yee 在吉隆坡及雪兰莪中华大会堂注册。他早前因伤病及健康问题宣布退役，在大马羽总的最后一天为 1 月 8 日。球迷纷纷送上祝福。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "The Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 退役一周后，苏伟译注册结婚",
+      "title_bm": "退役一周后，苏伟译注册结婚",
+      "body_bm": "前世界冠军 Soh Wooi Yik 在宣布退役一周后注册结婚，与 Ngiam Lok Yee 在吉隆坡及雪兰莪中华大会堂注册。他早前因伤病及健康问题宣布退役，在大马羽总的最后一天为 1 月 8 日。球迷纷纷送上祝福。"
+    },
+    {
+      "index": 12,
+      "title": "超级联赛：雪兰莪 2 比 0 胜古晋市重登榜首，周三硬碰 JDT",
+      "body": "雪兰莪在 12 月 20 日客场 2 比 0 战胜古晋市，重登马来西亚超级联赛榜首，10 战 28 分，领先多赛一场的柔佛达鲁塔克欣 1 分。两支不败球队将于 12 月 23 日晚上 8:15 在 Sultan Ibrahim 体育场交锋，胜负将决定榜首归属。同日还有登嘉楼对古晋市的比赛。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Playdash"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 超级联赛：雪兰莪 2 比 0 胜古晋市重登榜首，周三硬碰 JDT",
+      "title_bm": "超级联赛：雪兰莪 2 比 0 胜古晋市重登榜首，周三硬碰 JDT",
+      "body_bm": "雪兰莪在 12 月 20 日客场 2 比 0 战胜古晋市，重登马来西亚超级联赛榜首，10 战 28 分，领先多赛一场的柔佛达鲁塔克欣 1 分。两支不败球队将于 12 月 23 日晚上 8:15 在 Sultan Ibrahim 体育场交锋，胜负将决定榜首归属。同日还有登嘉楼对古晋市的比赛。"
+    },
+    {
+      "index": 13,
+      "title": "柬埔寨促泰国对话，约 2 万平民仍无法返家",
+      "body": "柬埔寨于 12 月 21 日促请泰国通过对话及和平谈判解决边境争端，让流离失所平民安全返家。柬埔寨内政部表示，约 2 万人至今仍无法返家。早前冲突期间约 649000 名柬埔寨人流离失所，造成 32 名平民死亡、94 人受伤。柬埔寨副首相兼外长 Prak Sokhonn 重申按国际法及双边协议和平解决争端。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Kampuchea Thmey"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 柬埔寨促泰国对话，约 2 万平民仍无法返家",
+      "title_bm": "柬埔寨促泰国对话，约 2 万平民仍无法返家",
+      "body_bm": "柬埔寨于 12 月 21 日促请泰国通过对话及和平谈判解决边境争端，让流离失所平民安全返家。柬埔寨内政部表示，约 2 万人至今仍无法返家。早前冲突期间约 649000 名柬埔寨人流离失所，造成 32 名平民死亡、94 人受伤。柬埔寨副首相兼外长 Prak Sokhonn 重申按国际法及双边协议和平解决争端。"
+    },
+    {
+      "index": 14,
+      "title": "埃及发现与拉美西斯二世家族有关墓葬",
+      "body": "考古学家在埃及 Saqqara 发现一座与拉美西斯二世王室家族有关的墓葬，为研究古埃及新王国时期王室历史提供新线索。当局表示将继续进行发掘及文物保护工作，相关研究结果将陆续公布。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-22",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 埃及发现与拉美西斯二世家族有关墓葬",
+      "title_bm": "埃及发现与拉美西斯二世家族有关墓葬",
+      "body_bm": "考古学家在埃及 Saqqara 发现一座与拉美西斯二世王室家族有关的墓葬，为研究古埃及新王国时期王室历史提供新线索。当局表示将继续进行发掘及文物保护工作，相关研究结果将陆续公布。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Ormond Sandakan Midnight Sky Countdown",
+      "body": "跨年倒数晚会，包括节日晚宴及倒数庆祝",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Hotel Sandakan 【活动目的与亮点】在酒店顶楼泳池畔迎接 2027 年，适合寻找跨年聚会地点的市民，有节日晚宴及倒数氛围。 【参与与咨询方式】每人 RM 100 nett，详情请留意 Ormond Hotel Sandakan 官方公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM",
+        "location": "Ormond Hotel Sandakan，Bayu Level 13 Poolside",
+        "organizer": "Ormond Hotel Sandakan 【活动目的与亮点】在酒店顶楼泳池畔迎接 2027 年，适合寻找跨年聚会地点的市民，有节日晚宴及倒数氛围。 【参与与咨询方式】每人 RM 100 nett，详情请留意 Ormond Hotel Sandakan 官方公布",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Ormond Sandakan Midnight Sky Countdown",
+      "title_bm": "Ormond Sandakan Midnight Sky Countdown",
+      "body_bm": "跨年倒数晚会，包括节日晚宴及倒数庆祝"
+    },
+    {
+      "index": 16,
+      "title": "KOPI WALK 2027 - SANDAKAN",
+      "body": "5km Fun Walk 咖啡主题健走活动",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Pulse Events Enterprise 【活动目的与亮点】以咖啡为主题的社区健走活动，适合一家大小参与，在山打根市区以轻松步伐迎接新一年。 【参与与咨询方式】须提前报名，报名截止 2026-12-31，详情请留意主办单位官方公布"
+      ],
+      "source_urls": [],
+      "date": "2027-01-10",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 6:00",
+        "location": "暂未公布",
+        "organizer": "Pulse Events Enterprise 【活动目的与亮点】以咖啡为主题的社区健走活动，适合一家大小参与，在山打根市区以轻松步伐迎接新一年。 【参与与咨询方式】须提前报名，报名截止 2026-12-31，详情请留意主办单位官方公布",
+        "tel": "",
+        "end_date": "2027-01-10",
+        "raw_date_str": "2027-01-10"
+      },
+      "raw_header": "### KOPI WALK 2027 - SANDAKAN",
+      "title_bm": "KOPI WALK 2027 - SANDAKAN",
+      "body_bm": "5km Fun Walk 咖啡主题健走活动"
+    }
+  ]
+}
