@@ -1,0 +1,325 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-24_958664f4",
+  "target_date": "2026-12-24",
+  "source_file_name": "西门看看网每日新闻_2026-12-24.md",
+  "source_file_id": "1KIsnO6w5ZGejtWKfWIqkKQXCYzgHZzx4S061bi6ILbg",
+  "read_timestamp": "2026-12-24T05:50:17.570975+08:00",
+  "total_stories_found": 17,
+  "news_stories_count": 14,
+  "event_stories_count": 3,
+  "markdown_sha256": "958664f40f2095b6aff618cf5aa86a0a03c9f89bd3af0e32ff86d9decdf9961b",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "Ormond Sandakan 首次圣诞与跨年庆典登场",
+      "body": "Ormond Sandakan 以 The Season to Savour 为主题，举办酒店开业以来首次圣诞及跨年庆典。整个 12 月，底层餐厅 Pietro 每日下午 6:00 至晚上 10:30 供应五道菜意大利节日套餐，每人 RM130，菜式包括山打根老虎虾、南瓜汤，以及牛柳、鸡肉或山打根石斑鱼主菜三选一。Rasa 餐厅于 12 月 24 日举办平安夜自助晚餐，另有圣诞住宿配套，涵盖 12 月 24 日平安夜自助晚餐或 12 月 25 日圣诞早午餐二选一。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "The Rakyat Post"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. Ormond Sandakan 首次圣诞与跨年庆典登场",
+      "title_bm": "Ormond Sandakan 首次圣诞与跨年庆典登场",
+      "body_bm": "Ormond Sandakan 以 The Season to Savour 为主题，举办酒店开业以来首次圣诞及跨年庆典。整个 12 月，底层餐厅 Pietro 每日下午 6:00 至晚上 10:30 供应五道菜意大利节日套餐，每人 RM130，菜式包括山打根老虎虾、南瓜汤，以及牛柳、鸡肉或山打根石斑鱼主菜三选一。Rasa 餐厅于 12 月 24 日举办平安夜自助晚餐，另有圣诞住宿配套，涵盖 12 月 24 日平安夜自助晚餐或 12 月 25 日圣诞早午餐二选一。"
+    },
+    {
+      "index": 2,
+      "title": "Mydin 以 RM85 million 完成收购山打根霸级市场",
+      "body": "Mydin Wholesale Cash and Carry 已于 2026-12-15 完成以 RM85 million 现金向 Bedi 收购山打根霸级市场的交易。有关物业位于山打根主要商业区，交易完成意味着 Mydin 正式全面持有该霸级市场物业，料有助其在山打根的零售布局。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "EdgeProp"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. Mydin 以 RM85 million 完成收购山打根霸级市场",
+      "title_bm": "Mydin 以 RM85 million 完成收购山打根霸级市场",
+      "body_bm": "Mydin Wholesale Cash and Carry 已于 2026-12-15 完成以 RM85 million 现金向 Bedi 收购山打根霸级市场的交易。有关物业位于山打根主要商业区，交易完成意味着 Mydin 正式全面持有该霸级市场物业，料有助其在山打根的零售布局。"
+    },
+    {
+      "index": 3,
+      "title": "首长圣诞献词吁沙巴人守护和平与和谐",
+      "body": "沙巴首长 Hajiji Noor 在圣诞节 2026 献词中指出，沙巴人必须继续守护州内和平、种族与宗教和谐及政治稳定。首长说，人民对州政府的信任与支持，必须通过确保发展与进步转化为更好的生活水平及更广泛的机会来回报。随着 2026 年接近尾声，首长也感谢人民让家人能在安全中生活、让社区在和谐中凝聚。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "The Borneo Post"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 首长圣诞献词吁沙巴人守护和平与和谐",
+      "title_bm": "首长圣诞献词吁沙巴人守护和平与和谐",
+      "body_bm": "沙巴首长 Hajiji Noor 在圣诞节 2026 献词中指出，沙巴人必须继续守护州内和平、种族与宗教和谐及政治稳定。首长说，人民对州政府的信任与支持，必须通过确保发展与进步转化为更好的生活水平及更广泛的机会来回报。随着 2026 年接近尾声，首长也感谢人民让家人能在安全中生活、让社区在和谐中凝聚。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴水灾好转四间疏散中心关闭",
+      "body": "沙巴州灾难管理委员会秘书处指出，侵袭 Penampang、Putatan、Tuaran 及 Tamparuli 的水灾情况好转，自星期日开始运作的四间临时疏散中心已于 12 月 22 日下午全数关闭。其中 Penampang Cultural Hall 疏散中心于下午 5:00 关闭，Sri Putatan Hall 疏散中心于下午 3:00 关闭。委员会提醒民众继续留意天气变化及官方通告。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Sabah State Disaster Management Committee"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴水灾好转四间疏散中心关闭",
+      "title_bm": "沙巴水灾好转四间疏散中心关闭",
+      "body_bm": "沙巴州灾难管理委员会秘书处指出，侵袭 Penampang、Putatan、Tuaran 及 Tamparuli 的水灾情况好转，自星期日开始运作的四间临时疏散中心已于 12 月 22 日下午全数关闭。其中 Penampang Cultural Hall 疏散中心于下午 5:00 关闭，Sri Putatan Hall 疏散中心于下午 3:00 关闭。委员会提醒民众继续留意天气变化及官方通告。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴圣诞统制价格 12 月 23 日至 27 日生效",
+      "body": "配合 2026 年圣诞节佳节统制价格计划，沙巴商家于 2026-12-23 至 2026-12-27 期间，不得以高于政府订定顶价的价格出售一批节日必需品。沙巴受统制物品包括大红葱、大黄葱、红辣椒、番茄、进口带骨羊肉、青灯笼椒、中国胡萝卜及马铃薯、鸡翅，以及猪肉、猪油与五花肉。国内贸易及生活成本部同时在沙巴举办多场 MADANI Rahmah 促销活动。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Sabah Now"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴圣诞统制价格 12 月 23 日至 27 日生效",
+      "title_bm": "沙巴圣诞统制价格 12 月 23 日至 27 日生效",
+      "body_bm": "配合 2026 年圣诞节佳节统制价格计划，沙巴商家于 2026-12-23 至 2026-12-27 期间，不得以高于政府订定顶价的价格出售一批节日必需品。沙巴受统制物品包括大红葱、大黄葱、红辣椒、番茄、进口带骨羊肉、青灯笼椒、中国胡萝卜及马铃薯、鸡翅，以及猪肉、猪油与五花肉。国内贸易及生活成本部同时在沙巴举办多场 MADANI Rahmah 促销活动。"
+    },
+    {
+      "index": 6,
+      "title": "Khaled Nordin 12 月 24 日起辞任国防部长",
+      "body": "国防部长 Khaled Nordin 证实，他将于 2026-12-24 正式辞去内阁职务，以遵守巫统要求该党代表退出联邦政府的指示。Khaled 说，12 月 23 日是他担任国防部长的最后一天。早前首相曾三度致电挽留并献议副首相职，但 Khaled 表明遵从党决定。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "AsiaOne"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. Khaled Nordin 12 月 24 日起辞任国防部长",
+      "title_bm": "Khaled Nordin 12 月 24 日起辞任国防部长",
+      "body_bm": "国防部长 Khaled Nordin 证实，他将于 2026-12-24 正式辞去内阁职务，以遵守巫统要求该党代表退出联邦政府的指示。Khaled 说，12 月 23 日是他担任国防部长的最后一天。早前首相曾三度致电挽留并献议副首相职，但 Khaled 表明遵从党决定。"
+    },
+    {
+      "index": 7,
+      "title": "全国网络威胁级别 12 月 24 日起升至警戒",
+      "body": "国家网络安全机构与通讯及多媒体委员会联合宣布，全国网络威胁级别将于 2026-12-24 起由中等升至警戒级别。有关决定是在首相主持的国家安全理事会特别会议上作出，属于预防性措施，以加强关键服务在佳节期间的网络安全准备。官方呼吁个人、企业及公共机构提高网络安全意识，提防网络钓鱼及可疑链接。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "TechTRP"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 全国网络威胁级别 12 月 24 日起升至警戒",
+      "title_bm": "全国网络威胁级别 12 月 24 日起升至警戒",
+      "body_bm": "国家网络安全机构与通讯及多媒体委员会联合宣布，全国网络威胁级别将于 2026-12-24 起由中等升至警戒级别。有关决定是在首相主持的国家安全理事会特别会议上作出，属于预防性措施，以加强关键服务在佳节期间的网络安全准备。官方呼吁个人、企业及公共机构提高网络安全意识，提防网络钓鱼及可疑链接。"
+    },
+    {
+      "index": 8,
+      "title": "燃油零售价 12 月 24 日至 30 日维持不变",
+      "body": "财政部宣布，2026-12-24 至 2026-12-30 期间，无补贴燃油零售价维持不变。RON97 每公升 RM3.70，RON95 每公升 RM3.37，柴油每公升 RM4.22。车主可在佳节出行前留意油站供应情况，提早规划行程。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Edge Malaysia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 燃油零售价 12 月 24 日至 30 日维持不变",
+      "title_bm": "燃油零售价 12 月 24 日至 30 日维持不变",
+      "body_bm": "财政部宣布，2026-12-24 至 2026-12-30 期间，无补贴燃油零售价维持不变。RON97 每公升 RM3.70，RON95 每公升 RM3.37，柴油每公升 RM4.22。车主可在佳节出行前留意油站供应情况，提早规划行程。"
+    },
+    {
+      "index": 9,
+      "title": "圣诞佳节大道车流量料高达每日 340 万辆",
+      "body": "马来西亚大道局预计，圣诞节佳节期间全国主要大道每日车流量最高可达 340 万辆。拥堵情况预计从 2026-12-24 持续至 2027-01-04，原因是圣诞节、2027 年元旦及学校开学出行高峰重叠。圣诞节 50 巴仙过路费折扣于 12 月 23 日至 24 日生效，大道局提醒驾驶者提早出发、保持安全车距及留意官方交通通告。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "NewsWav"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 圣诞佳节大道车流量料高达每日 340 万辆",
+      "title_bm": "圣诞佳节大道车流量料高达每日 340 万辆",
+      "body_bm": "马来西亚大道局预计，圣诞节佳节期间全国主要大道每日车流量最高可达 340 万辆。拥堵情况预计从 2026-12-24 持续至 2027-01-04，原因是圣诞节、2027 年元旦及学校开学出行高峰重叠。圣诞节 50 巴仙过路费折扣于 12 月 23 日至 24 日生效，大道局提醒驾驶者提早出发、保持安全车距及留意官方交通通告。"
+    },
+    {
+      "index": 10,
+      "title": "超级联赛榜首大战 JDT 4 比 0 大胜雪兰莪",
+      "body": "马来西亚超级联赛 12 月 23 日上演榜首大战，Johor Darul Ta'zim 主场以 4 比 0 大胜雪兰莪，重新展现争冠强势。同日另一场比赛，登嘉楼主场以 3 比 2 险胜古晋市。雪兰莪在输球后让出榜首位置，联赛争冠形势再起变化。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "The Stats API"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 超级联赛榜首大战 JDT 4 比 0 大胜雪兰莪",
+      "title_bm": "超级联赛榜首大战 JDT 4 比 0 大胜雪兰莪",
+      "body_bm": "马来西亚超级联赛 12 月 23 日上演榜首大战，Johor Darul Ta'zim 主场以 4 比 0 大胜雪兰莪，重新展现争冠强势。同日另一场比赛，登嘉楼主场以 3 比 2 险胜古晋市。雪兰莪在输球后让出榜首位置，联赛争冠形势再起变化。"
+    },
+    {
+      "index": 11,
+      "title": "马来西亚羽球队 Odisha 大师赛历史性夺四冠",
+      "body": "马来西亚羽球队在印度 Odisha 大师赛创下历史，首次在单一世界巡回赛夺得四项冠军。男单 Eogene Ewe 在决赛以 16 比 21、21 比 8、21 比 19 逆转印度选手 Pranay Shettigar，夺得个人首个世界巡回赛冠军。独立男双 Lau Yi Sheng 与 Lee Yi Bo 在决赛以 21 比 19、21 比 13 击败泰国组合，拿下第四冠。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 马来西亚羽球队 Odisha 大师赛历史性夺四冠",
+      "title_bm": "马来西亚羽球队 Odisha 大师赛历史性夺四冠",
+      "body_bm": "马来西亚羽球队在印度 Odisha 大师赛创下历史，首次在单一世界巡回赛夺得四项冠军。男单 Eogene Ewe 在决赛以 16 比 21、21 比 8、21 比 19 逆转印度选手 Pranay Shettigar，夺得个人首个世界巡回赛冠军。独立男双 Lau Yi Sheng 与 Lee Yi Bo 在决赛以 21 比 19、21 比 13 击败泰国组合，拿下第四冠。"
+    },
+    {
+      "index": 12,
+      "title": "羽总 2027 年阵容大调整 23 名球员离队",
+      "body": "马来西亚羽总在 12 月 12 日理事会会议后宣布，2027 年赛季将有 23 名国家队 senior 及 junior 球员离队，包括退役、被除名及选择离队者，同时将招募 30 名新球员。羽总同时宣布教练组重组，并由 Tengku Datuk Seri Zafrul 担任会长主持会议。男单 Leong Jun Hao、Justin Hoh 及 Eogene Ewe 获得保留。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 羽总 2027 年阵容大调整 23 名球员离队",
+      "title_bm": "羽总 2027 年阵容大调整 23 名球员离队",
+      "body_bm": "马来西亚羽总在 12 月 12 日理事会会议后宣布，2027 年赛季将有 23 名国家队 senior 及 junior 球员离队，包括退役、被除名及选择离队者，同时将招募 30 名新球员。羽总同时宣布教练组重组，并由 Tengku Datuk Seri Zafrul 担任会长主持会议。男单 Leong Jun Hao、Justin Hoh 及 Eogene Ewe 获得保留。"
+    },
+    {
+      "index": 13,
+      "title": "可口可乐水灾援助物资提前部署 10 间民防局分局",
+      "body": "Coca-Cola Bottlers Malaysia 于 2026-12-22 宣布，与人道伙伴 Yayasan Ikhlas 合作，提前把 Dasani 饮用水存放在全国 10 间靠近水灾高风险区的民防部队分局。有关水灾援助预计惠及超过 70,000 人，重点社区包括吉兰丹、登嘉楼、彭亨、沙巴及砂拉越。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Rise Malaysia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 可口可乐水灾援助物资提前部署 10 间民防局分局",
+      "title_bm": "可口可乐水灾援助物资提前部署 10 间民防局分局",
+      "body_bm": "Coca-Cola Bottlers Malaysia 于 2026-12-22 宣布，与人道伙伴 Yayasan Ikhlas 合作，提前把 Dasani 饮用水存放在全国 10 间靠近水灾高风险区的民防部队分局。有关水灾援助预计惠及超过 70,000 人，重点社区包括吉兰丹、登嘉楼、彭亨、沙巴及砂拉越。"
+    },
+    {
+      "index": 14,
+      "title": "三分之一大马机构面对人工智能网络安全人才短缺",
+      "body": "一项覆盖 19 个国家的调查显示，三分之一大马机构表示面对人工智能及机器学习网络安全专业人才严重短缺。有关调查由 Kaspersky 进行，结果显示大马机构在人工智能安全技能方面属于受访国家中最严峻的群体之一。国家网络安全机构与通讯及多媒体委员会正联手建立本地人工智能网络安全实验室，以提升本地人才与应对能力。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "TechTRP"
+      ],
+      "source_urls": [],
+      "date": "2026-12-24",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 三分之一大马机构面对人工智能网络安全人才短缺",
+      "title_bm": "三分之一大马机构面对人工智能网络安全人才短缺",
+      "body_bm": "一项覆盖 19 个国家的调查显示，三分之一大马机构表示面对人工智能及机器学习网络安全专业人才严重短缺。有关调查由 Kaspersky 进行，结果显示大马机构在人工智能安全技能方面属于受访国家中最严峻的群体之一。国家网络安全机构与通讯及多媒体委员会正联手建立本地人工智能网络安全实验室，以提升本地人才与应对能力。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Midnight Sky Countdown at Bayu",
+      "body": "跨年倒数派对，现场有音乐、美食及倒数庆祝，迎接 2027 年。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Sandakan 【活动目的与亮点】酒店首次圣诞与跨年系列庆典的压轴活动，以高空泳池畔倒数及海港夜景为卖点，适合寻找跨年聚会地点的市民。 【参与与咨询方式】每人 RM100 nett，详情请留意 Ormond Sandakan 官方网站及官方社交专页。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "9:00 PM 至 12:30 AM",
+        "location": "Ormond Sandakan，Bayu Level 13 Poolside",
+        "organizer": "Ormond Sandakan 【活动目的与亮点】酒店首次圣诞与跨年系列庆典的压轴活动，以高空泳池畔倒数及海港夜景为卖点，适合寻找跨年聚会地点的市民。 【参与与咨询方式】每人 RM100 nett，详情请留意 Ormond Sandakan 官方网站及官方社交专页。",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Midnight Sky Countdown at Bayu",
+      "title_bm": "Midnight Sky Countdown at Bayu",
+      "body_bm": "跨年倒数派对，现场有音乐、美食及倒数庆祝，迎接 2027 年。"
+    },
+    {
+      "index": 16,
+      "title": "KOPI WALK 2027 - SANDAKAN",
+      "body": "5km Fun Walk 健走活动，适合一家大小及咖啡爱好者参与。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Pulse Events Enterprise 【活动目的与亮点】以咖啡文化结合健康健走为主题，推广健康生活及社区互动，现场氛围轻松，适合亲子及朋友组队参与。 【参与与咨询方式】报名截止 2026-12-31，报名及详情以官方公布为准。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-10",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 6:00",
+        "location": "暂未公布，以官方公布为准",
+        "organizer": "Pulse Events Enterprise 【活动目的与亮点】以咖啡文化结合健康健走为主题，推广健康生活及社区互动，现场氛围轻松，适合亲子及朋友组队参与。 【参与与咨询方式】报名截止 2026-12-31，报名及详情以官方公布为准。",
+        "tel": "",
+        "end_date": "2027-01-10",
+        "raw_date_str": "2027-01-10"
+      },
+      "raw_header": "### KOPI WALK 2027 - SANDAKAN",
+      "title_bm": "KOPI WALK 2027 - SANDAKAN",
+      "body_bm": "5km Fun Walk 健走活动，适合一家大小及咖啡爱好者参与。"
+    },
+    {
+      "index": 17,
+      "title": "年山打根区中华杯挥春比赛",
+      "body": "农历新年前本地华社文化活动，欢迎各校师生及书法爱好者免费报名参加挥春比赛。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】传承中华书法文化，为农历新年增添节日气氛，是山打根华社重要的年度文化活动之一。 【参与与咨询方式】免费报名，报名及详情暂未公布，以官方公布为准。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-23",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 8:20 报到，9:00 开赛",
+        "location": "山打根中华中学学生活动中心",
+        "organizer": "暂未公布 【活动目的与亮点】传承中华书法文化，为农历新年增添节日气氛，是山打根华社重要的年度文化活动之一。 【参与与咨询方式】免费报名，报名及详情暂未公布，以官方公布为准。",
+        "tel": "",
+        "end_date": "2027-01-23",
+        "raw_date_str": "2027-01-23"
+      },
+      "raw_header": "### 年山打根区中华杯挥春比赛",
+      "title_bm": "年山打根区中华杯挥春比赛",
+      "body_bm": "农历新年前本地华社文化活动，欢迎各校师生及书法爱好者免费报名参加挥春比赛。"
+    }
+  ]
+}
