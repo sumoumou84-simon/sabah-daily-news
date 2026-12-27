@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:50:34",
+  "updated_at": "2026-12-27 08:57:25",
   "date": "2026-12-27",
   "utilities": [
     {
@@ -8,11 +8,11 @@
       "titleBM": "Amaran Hujan Berterusan (Waspada) MetMalaysia Pantai Timur Sabah [Disahkan MetMalaysia]",
       "label": "大马气象局 (MetMalaysia) 季风警报",
       "labelBM": "Amaran Hujan Berterusan MetMalaysia",
-      "time": "05:50",
+      "time": "08:57",
       "status": "LIVE 预警中",
       "statusBM": "LANGSUNG Amaran Aktif",
       "official_source_url": "https://www.met.gov.my/",
-      "source_timestamp": "2026-12-27 05:50",
+      "source_timestamp": "2026-12-27 08:57",
       "issue": "大马气象局持续发布东北季候风强降雨警报（Waspada）：受低压槽活跃影响，山打根、特鲁必、比鲁兰、京那巴当岸及沙巴东海岸未来数日将出现持续强降雨。低洼地区居民需提防闪电水灾与河流水位上涨。",
       "issueBM": "Notis Amaran MetMalaysia: Hujan berterusan tahap waspada dijangka melanda pantai timur Sabah (Sandakan, Telupid, Kinabatangan, Beluran). Penduduk kawasan rendah dinasihatkan sentiasa berwaspada.",
       "pressure": "预警区域：山打根、特鲁必、比鲁兰、京那巴当岸及沿海低洼带",
@@ -34,11 +34,11 @@
       "titleBM": "Pemantauan Bekalan Air JANS Tawau Kuhara [Menunggu Pengesahan]",
       "label": "沙巴水务局 (JANS) 斗湖供水",
       "labelBM": "Bekalan Air JANS Tawau Kuhara",
-      "time": "05:50",
+      "time": "08:57",
       "status": "待核实",
       "statusBM": "Dalam Pengesahan",
       "official_source_url": "https://water.sabah.gov.my/",
-      "source_timestamp": "2026-12-27 05:50",
+      "source_timestamp": "2026-12-27 08:57",
       "issue": "今日官方信源暂无突发紧急抢修通告。斗湖古哈拉抽水主站维持常态平稳供水，水务局正进行全区例行巡检与水压监测，待官方通告发布后实时更新。",
       "issueBM": "Tiada notis gangguan bekalan air kecemasan hari ini. Stesen Kuhara Tawau beroperasi secara berkala dan pemantauan tekanan air sedang dijalankan.",
       "pressure": "供水状态：斗湖市区及沿海片区维持例行供水监测",
@@ -59,27 +59,27 @@
     {
       "id": "art_sabah_01",
       "category": "sabah",
-      "title": "2026 年沙巴日落时",
-      "titleBM": "As the sun sets on Sabah 2026",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVD RCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">2026 年沙巴日落</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">As the sun sets on Sabah 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "title": "巴淡岛57%，沙巴7.2%：我们能从哈比比身上学到什么？",
+      "titleBM": "Batam at 57 pct, Sabah at 7.2 pct: What can we learn from Habibie?",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnS DRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5\" target=\"_blank\">巴淡岛占 57%，沙巴占 7.2%：我们可以从哈比比身上学到什么？</a>  <font color=\"#6f6f",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5\" target=\"_blank\">Batam at 57 pct, Sabah at 7.2 pct: What can we learn from Habibie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
       "source": "Borneo Post",
       "sources": [
         "Borneo Post"
       ],
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5"
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-26T21:01:54+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "original_published_at": "2026-12-26T21:00:44+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_01_3e71bfd4.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_01_3e71bfd4.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_01_6a72c996.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_01_6a72c996.jpg"
     },
     {
       "id": "art_sabah_02",
@@ -98,9 +98,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T07:48:00+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261227_sabah_art_sabah_02_ccc4fdb5.jpg",
@@ -109,33 +109,56 @@
     {
       "id": "art_sabah_03",
       "category": "sabah",
+      "title": "分析人士：马来西亚必须立场坚定，避免与菲律宾就沙巴主权主张进行接触",
+      "titleBM": "Analysts: Malaysia must stand firm, avoid engaging Philippines over Sabah claim",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJ Mk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVR Mdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1 dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5\" target=\"_blank\">Analysts: Malaysia must stand firm, avoid engaging Philippines over Sabah claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
+      "source": "NST Online",
+      "sources": [
+        "NST Online"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-26T23:00:44+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_03_dfc6ad9e.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_03_dfc6ad9e.jpg"
+    },
+    {
+      "id": "art_sabah_04",
+      "category": "sabah",
       "title": "哈吉吉告诉马尼拉，沙巴重复的主张没有任何意义",
       "titleBM": "Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila",
       "detail": "<一href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1V JS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5 Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5\" target=\"_blank\">哈吉，重复沙巴的主张没有任何意义",
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5\" target=\"_blank\">Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
       "source": "Free Malaysia Today",
       "sources": [
-        "Bing News Sabah (EN)",
         "Free Malaysia Today"
       ],
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5",
       "source_urls": [
-        "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.msn.com%2Fen-my%2Fnews%2Fother%2Frepeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila%2Far-AA2kms4w&amp%3Bc=3228265138258587754&amp%3Bmkt=en-us",
         "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWXB2Y3lSWXpOZDRCUzdLY2tnRmRoQ3dxeGllUng3TjRBb3pVbGhkb19SaG5VQldiaXdMT1pVSXBZNlQwRWFrQ21qTTJTalNNUG1lcVlIOWNsVDM2WGF2YUZB?oc=5",
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5"
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T08:45:00+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_03_7f1581f5.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_03_7f1581f5.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_04_7f1581f5.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_04_7f1581f5.jpg"
     },
     {
-      "id": "art_sabah_04",
+      "id": "art_sabah_05",
       "category": "sabah",
       "title": "沙巴国阵主席阿瑟·古鲁（Arthur Kurup）写信给安华，表示准备继续担任部长",
       "titleBM": "Sabah BN chief Arthur Kurup writes to Anwar, says ready to stay on as minister",
@@ -143,53 +166,55 @@
       "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5\" target=\"_blank\">Sabah BN chief Arthur Kurup writes to Anwar, says ready to stay on as minister</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edge Malaysia</font>",
       "source": "The Edge Malaysia",
       "sources": [
-        "KLSE Screener",
         "The Edge Malaysia"
       ],
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWmUzVTlKQ1dFb19fbkc1UGtwNkxPb3ZPMXlHOGRxdDZPM3g1anplTWhKYkU4bGpZRDdHUW5HOWRQdHVzdThYYlM3ZW5oR3YxMW1ZeFdFYmRrQmhJeXc?oc=5"
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5"
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T12:45:51+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_04_c97fb26d.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_04_c97fb26d.jpg"
-    },
-    {
-      "id": "art_sabah_05",
-      "category": "sabah",
-      "title": "慕斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判",
-      "titleBM": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFh OUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHDaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkl JUGZYDHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUTQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3 LXTE9New9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUL2NnFnSl",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5\" target=\"_blank\">Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
-      "source": "NST Online",
-      "sources": [
-        "Bernama",
-        "NST Online"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uaWFKRk9oc2VYOU4wd3JKc0QwSHlkVmg0Q0RCRm42U18zMkxLemJsUE9WWVlHcTVQUmV3bFNTYmFmTGxUNkZnU3dzWEc5WE1WZXlVaQ?oc=5",
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-25T14:53:48+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_05_beb2ccd6.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_05_beb2ccd6.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_05_c97fb26d.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_05_c97fb26d.jpg"
     },
     {
       "id": "art_sabah_06",
+      "category": "sabah",
+      "title": "慕斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判",
+      "titleBM": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X 3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYc UFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5\" target=\"_blank\">穆斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判</a>&nb",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5\" target=\"_blank\">Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KLSE Screener</font>",
+      "source": "KLSE Screener",
+      "sources": [
+        "Bernama",
+        "KLSE Screener",
+        "NST Online",
+        "The Star"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uaWFKRk9oc2VYOU4wd3JKc0QwSHlkVmg0Q0RCRm42U18zMkxLemJsUE9WWVlHcTVQUmV3bFNTYmFmTGxUNkZnU3dzWEc5WE1WZXlVaQ?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQklMa18xVnBQUlVoUWR0Vk5HY2p3SE1kSkl4Z3FHN0ZGV0ZBUHNTV2ZfSkJnTXpDU0hNUDFHNXVRelVzZElNSGcwMFM0YU91Rmd2NFJBQmpKdFZ6OHhDaHZGczFlaGFNYjN3VzBJSGlTRVhoNUlLLUl3d29OWmtla25BTGNTeVlwTkl0RmhNYVY3UGk1Uzg4YUZzVldObUVseWtZUGZTbF9rdFRuc1hiUEFHUFV4X0l6ZjlMVw?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-25T15:37:10+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_06_beb2ccd6.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_06_beb2ccd6.jpg"
+    },
+    {
+      "id": "art_sabah_07",
       "category": "sabah",
       "title": "菲律宾再次提出领土主张，马来西亚加强沙巴附近的海上安全",
       "titleBM": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
@@ -202,43 +227,18 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tSMU5ybjFxczEtTVBTSmlGd2tpRjUyY21HQWJCMTk0XzB2cV9YWEZBNnFJZlFCMWJ4bU82Uzd5V2hpQ28tYnVOal9CTVZmbUhzUW9QWEpDMFFoVHJMX3g1QnFfek1Hc0F0UlV3dkZYZkV2ZHpPUnlzVlBySEZJMl8zM28zbWZxWEgwNExUWExyUEpQclM2QndBNDRGc0U?oc=5",
       "source_urls": [
-        "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.channelnewsasia.com%2Fasia%2Fmalaysia-sabah-security-philippines-territorial-claim-6737421&amp%3Bc=8072669163906781021&amp%3Bmkt=en-us",
+        "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30639238384e9eb7381956a1bdfca6&amp%3Burl=https%3A%2F%2Fwww.channelnewsasia.com%2Fasia%2Fmalaysia-sabah-security-philippines-territorial-claim-6737421&amp%3Bc=8072669163906781021&amp%3Bmkt=en-us",
         "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tSMU5ybjFxczEtTVBTSmlGd2tpRjUyY21HQWJCMTk0XzB2cV9YWEZBNnFJZlFCMWJ4bU82Uzd5V2hpQ28tYnVOal9CTVZmbUhzUW9QWEpDMFFoVHJMX3g1QnFfek1Hc0F0UlV3dkZYZkV2ZHpPUnlzVlBySEZJMl8zM28zbWZxWEgwNExUWExyUEpQclM2QndBNDRGc0U?oc=5"
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T07:27:57+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_06_a95d8cbd.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_06_a95d8cbd.jpg"
-    },
-    {
-      "id": "art_sabah_07",
-      "category": "sabah",
-      "title": "沙巴从未承认外国主张",
-      "titleBM": "Sabah tidak pernah iktiraf tuntutan asing",
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzV FcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">沙巴从不接受外国人要求</a>  <font color=\"#6f6f6f\">马来西亚前锋报</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">Sabah tidak pernah iktiraf tuntutan asing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utusan Malaysia</font>",
-      "source": "Utusan Malaysia",
-      "sources": [
-        "Utusan Malaysia"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-26T08:45:00+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_07_d401f0b7.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_07_d401f0b7.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_07_a95d8cbd.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_07_a95d8cbd.jpg"
     },
     {
       "id": "art_sabah_08",
@@ -254,14 +254,14 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGs0SlFWLVlwUlhSM3hYMDhzbmF5YVZoZS1sM2tkenRldW1tekRhN2NpaF9jNjZPdUVyRHpURlpRelpJSERZSDl0UXlOV1p1MEFqMlFacXdLZWhtYXRYUy1BdElkcU9zSmpfYXhWbWdqTlkxMzE5eXlwb3hvUVdKeEtmWFEyT3ZIWTBMY25aM3VuSXBkN25aQ2g5ZUpKZm1aOThhMi1KdFlySXFGS1EtSVVnOEY5cWFHMzJycW9GYVRaZE40VHk4cmpweU1GR3U3RUt0WFBiazPSAd4BQVVfeXFMT1pMQnBqOGFCX3lkdGROd2JYUmwtVC13ZndUQ0Y5SFZNcThmeDQ1VWl2MzNGRmJhZWt4UXdiR1ZLSXE2aGN1LWplc1NQVWZILVhWUDVqX0w4akFDamlib0RsS0FzMWU0OTZMUnFRMWVQZGZEcnkwbTlHZUJwRDdjQXYtUl9xbXFLSDc5MVczN3JDeXYxRkxwaXJvZDNRZnpfNUJobXEzMVV5Ri1wdkFTdF9LemRQaDdhd25uNzVwQmtGMkJpeG9jajM3TDV0OVhSMUZyemNUUjJncHZ3TkRR?oc=5",
       "source_urls": [
-        "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.malaymail.com%2Fnews%2Fmalaysia%2F2026%2F12%2F26%2Fsabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim%2F248567&amp%3Bc=4076066934022983669&amp%3Bmkt=en-us",
+        "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30639238384e9eb7381956a1bdfca6&amp%3Burl=https%3A%2F%2Fwww.malaymail.com%2Fnews%2Fmalaysia%2F2026%2F12%2F26%2Fsabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim%2F248567&amp%3Bc=4076066934022983669&amp%3Bmkt=en-us",
         "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGs0SlFWLVlwUlhSM3hYMDhzbmF5YVZoZS1sM2tkenRldW1tekRhN2NpaF9jNjZPdUVyRHpURlpRelpJSERZSDl0UXlOV1p1MEFqMlFacXdLZWhtYXRYUy1BdElkcU9zSmpfYXhWbWdqTlkxMzE5eXlwb3hvUVdKeEtmWFEyT3ZIWTBMY25aM3VuSXBkN25aQ2g5ZUpKZm1aOThhMi1KdFlySXFGS1EtSVVnOEY5cWFHMzJycW9GYVRaZE40VHk4cmpweU1GR3U3RUt0WFBiazPSAd4BQVVfeXFMT1pMQnBqOGFCX3lkdGROd2JYUmwtVC13ZndUQ0Y5SFZNcThmeDQ1VWl2MzNGRmJhZWt4UXdiR1ZLSXE2aGN1LWplc1NQVWZILVhWUDVqX0w4akFDamlib0RsS0FzMWU0OTZMUnFRMWVQZGZEcnkwbTlHZUJwRDdjQXYtUl9xbXFLSDc5MVczN3JDeXYxRkxwaXJvZDNRZnpfNUJobXEzMVV5Ri1wdkFTdF9LemRQaDdhd25uNzVwQmtGMkJpeG9jajM3TDV0OVhSMUZyemNUUjJncHZ3TkRR?oc=5"
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T09:17:45+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261227_sabah_art_sabah_08_ddda5c00.jpg",
@@ -269,6 +269,56 @@
     },
     {
       "id": "art_sabah_09",
+      "category": "sabah",
+      "title": "沙巴从未承认外国主张",
+      "titleBM": "Sabah tidak pernah iktiraf tuntutan asing",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzV FcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">沙巴从不接受外国人要求</a>  <font color=\"#6f6f6f\">马来西亚前锋报</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">Sabah tidak pernah iktiraf tuntutan asing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utusan Malaysia</font>",
+      "source": "Utusan Malaysia",
+      "sources": [
+        "Utusan Malaysia"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-26T08:45:00+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_09_d401f0b7.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_09_d401f0b7.jpg"
+    },
+    {
+      "id": "art_sabah_10",
+      "category": "sabah",
+      "title": "哈吉吉：菲律宾重新提出主权声索，沙巴主权不容谈判",
+      "titleBM": "Hajiji: Sabah's sovereignty not up for negotiation amid renewed Philippine claim",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWk ZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNO DJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ？oc=5\" target=\"_blank\">哈吉吉：沙巴主权不需在新的和平协议中进行谈判",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5\" target=\"_blank\">Hajiji: Sabah's sovereignty not up for negotiation amid renewed Philippine claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Vibes</font>",
+      "source": "The Vibes",
+      "sources": [
+        "The Vibes"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5"
+      ],
+      "image_url": null,
+      "original_published_at": "2026-12-26T10:15:00+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
+      "is_updated": false,
+      "geo_scope": "sabah",
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_10_48a41200.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_10_48a41200.jpg"
+    },
+    {
+      "id": "art_sabah_11",
       "category": "sabah",
       "title": "马来西亚在新一轮领土争端中加强沙巴附近的安全",
       "titleBM": "Malaysia Boosts Security Off Sabah Amid Renewed Territorial Dispute",
@@ -284,16 +334,16 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T09:50:26+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_09_25de888d.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_09_25de888d.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_11_25de888d.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_11_25de888d.jpg"
     },
     {
-      "id": "art_sabah_10",
+      "id": "art_sabah_12",
       "category": "sabah",
       "title": "哈吉吉：沙巴仍然坚决反对菲律宾的领土主张",
       "titleBM": "Sabah remains firm against Philippine territorial claims: Hajiji",
@@ -309,88 +359,38 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T09:54:27+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_10_af0f957d.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_10_af0f957d.jpg"
-    },
-    {
-      "id": "art_sabah_11",
-      "category": "sabah",
-      "title": "观看 比利亚雷亚尔 VS 沙巴",
-      "titleBM": "Watch Villarreal vs Sabah",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2M GJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">观看比利亚雷亚尔 vs 沙巴</a>  <font color=\"#6f6f6f\">TOD</font>",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">Watch Villarreal vs Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TOD</font>",
-      "source": "TOD",
-      "sources": [
-        "TOD"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-26T08:47:04+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_11_0fcb50d9.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_11_0fcb50d9.jpg"
-    },
-    {
-      "id": "art_sabah_12",
-      "category": "sabah",
-      "title": "沙巴主张：马来西亚加强安全，警告不要对主权提出任何挑战",
-      "titleBM": "Sabah claim: Malaysia steps up security, warns against any challenge to sovereignty",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZj NGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAyS lNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5\" target=\"_blank\">沙巴声称：马来西亚加强安全，警告农业",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5\" target=\"_blank\">Sabah claim: Malaysia steps up security, warns against any challenge to sovereignty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Vibes</font>",
-      "source": "The Vibes",
-      "sources": [
-        "The Vibes"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5",
-      "source_urls": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5"
-      ],
-      "image_url": null,
-      "original_published_at": "2026-12-26T05:00:00+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
-      "is_updated": false,
-      "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_12_34f0eab7.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_12_34f0eab7.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_12_af0f957d.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_12_af0f957d.jpg"
     },
     {
       "id": "art_sabah_13",
       "category": "sabah",
-      "title": "巴淡岛57%，沙巴7.2%：我们可以从哈比比身上学到什么？",
-      "titleBM": "Batam at 57%, Sabah at 7.2%: What can we learn from Habibie?",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTn FLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5\" target=\"_blank\">巴淡岛为 57%，沙巴为 7.2%：我们可以从哈比比身上学到什么？</a>  <font color=\"#6f6f6f\">婆罗洲邮报</fo",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5\" target=\"_blank\">Batam at 57%, Sabah at 7.2%: What can we learn from Habibie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "title": "2026 年沙巴日落时",
+      "titleBM": "As the sun sets on Sabah 2026",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVD RCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">2026 年沙巴日落</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">As the sun sets on Sabah 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
       "source": "Borneo Post",
       "sources": [
         "Borneo Post"
       ],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5"
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-26T21:00:44+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "original_published_at": "2026-12-26T21:01:54+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_13_c8fa74a4.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_13_c8fa74a4.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_13_3e71bfd4.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_13_3e71bfd4.jpg"
     },
     {
       "id": "art_sabah_14",
@@ -409,9 +409,9 @@
       ],
       "image_url": null,
       "original_published_at": "2026-12-26T08:48:00+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
       "cover": "./assets/covers/cover_20261227_sabah_art_sabah_14_b7b6dd05.jpg",
@@ -420,27 +420,27 @@
     {
       "id": "art_sabah_15",
       "category": "sabah",
-      "title": "慕斯塔法沙克慕称，沙巴在马来西亚的主权不容谈判",
-      "titleBM": "Sabah’s sovereignty in Malaysia non-negotiable, says Mustapha Sakmud",
-      "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1R uV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5\" target=\"_blank\">Mustapha Sakmud 表示，沙巴在马来西亚的主权不容谈判</a>  <font color",
-      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5\" target=\"_blank\">Sabah’s sovereignty in Malaysia non-negotiable, says Mustapha Sakmud</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+      "title": "菲律宾敦促尊重马来西亚对沙巴的主权",
+      "titleBM": "Respect M’sia’s sovereignty over Sabah, Philippines urged",
+      "detail": "<一href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5Z mJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5\" target=\"_blank\">敦促尊重马来西亚对沙巴和菲律宾的主权</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+      "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5\" target=\"_blank\">Respect M’sia’s sovereignty over Sabah, Philippines urged</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
       "source": "Borneo Post",
       "sources": [
         "Borneo Post"
       ],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5"
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5"
       ],
       "image_url": null,
-      "original_published_at": "2026-12-26T03:23:42+00:00",
-      "collected_at": "2026-12-27T05:56:56.408080+08:00",
-      "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-      "updated_at": "2026-12-27T05:57:43.979316+08:00",
+      "original_published_at": "2026-12-26T23:00:52+00:00",
+      "collected_at": "2026-12-27T09:02:49.659753+08:00",
+      "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+      "updated_at": "2026-12-27T09:03:38.102830+08:00",
       "is_updated": false,
       "geo_scope": "sabah",
-      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_15_b648a0a0.jpg",
-      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_15_b648a0a0.jpg"
+      "cover": "./assets/covers/cover_20261227_sabah_art_sabah_15_fac9d3a9.jpg",
+      "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_15_fac9d3a9.jpg"
     }
   ],
   "events": [
@@ -516,27 +516,27 @@
       {
         "id": "art_sabah_01",
         "category": "sabah",
-        "title": "2026 年沙巴日落时",
-        "titleBM": "As the sun sets on Sabah 2026",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVD RCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">2026 年沙巴日落</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">As the sun sets on Sabah 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "title": "巴淡岛57%，沙巴7.2%：我们能从哈比比身上学到什么？",
+        "titleBM": "Batam at 57 pct, Sabah at 7.2 pct: What can we learn from Habibie?",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnS DRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5\" target=\"_blank\">巴淡岛占 57%，沙巴占 7.2%：我们可以从哈比比身上学到什么？</a>  <font color=\"#6f6f",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5\" target=\"_blank\">Batam at 57 pct, Sabah at 7.2 pct: What can we learn from Habibie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
         "source": "Borneo Post",
         "sources": [
           "Borneo Post"
         ],
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5"
+          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-26T21:01:54+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "original_published_at": "2026-12-26T21:00:44+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_01_3e71bfd4.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_01_3e71bfd4.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_01_6a72c996.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_01_6a72c996.jpg"
       },
       {
         "id": "art_sabah_02",
@@ -555,9 +555,9 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T07:48:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261227_sabah_art_sabah_02_ccc4fdb5.jpg",
@@ -566,33 +566,56 @@
       {
         "id": "art_sabah_03",
         "category": "sabah",
+        "title": "分析人士：马来西亚必须立场坚定，避免与菲律宾就沙巴主权主张进行接触",
+        "titleBM": "Analysts: Malaysia must stand firm, avoid engaging Philippines over Sabah claim",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJ Mk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVR Mdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1 dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5\" target=\"_blank\">Analysts: Malaysia must stand firm, avoid engaging Philippines over Sabah claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
+        "source": "NST Online",
+        "sources": [
+          "NST Online"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-26T23:00:44+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_03_dfc6ad9e.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_03_dfc6ad9e.jpg"
+      },
+      {
+        "id": "art_sabah_04",
+        "category": "sabah",
         "title": "哈吉吉告诉马尼拉，沙巴重复的主张没有任何意义",
         "titleBM": "Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila",
         "detail": "<一href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1V JS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5 Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5\" target=\"_blank\">哈吉，重复沙巴的主张没有任何意义",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5\" target=\"_blank\">Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
         "source": "Free Malaysia Today",
         "sources": [
-          "Bing News Sabah (EN)",
           "Free Malaysia Today"
         ],
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5",
         "source_urls": [
-          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.msn.com%2Fen-my%2Fnews%2Fother%2Frepeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila%2Far-AA2kms4w&amp%3Bc=3228265138258587754&amp%3Bmkt=en-us",
           "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWXB2Y3lSWXpOZDRCUzdLY2tnRmRoQ3dxeGllUng3TjRBb3pVbGhkb19SaG5VQldiaXdMT1pVSXBZNlQwRWFrQ21qTTJTalNNUG1lcVlIOWNsVDM2WGF2YUZB?oc=5",
           "https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T08:45:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_03_7f1581f5.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_03_7f1581f5.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_04_7f1581f5.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_04_7f1581f5.jpg"
       },
       {
-        "id": "art_sabah_04",
+        "id": "art_sabah_05",
         "category": "sabah",
         "title": "沙巴国阵主席阿瑟·古鲁（Arthur Kurup）写信给安华，表示准备继续担任部长",
         "titleBM": "Sabah BN chief Arthur Kurup writes to Anwar, says ready to stay on as minister",
@@ -600,53 +623,55 @@
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5\" target=\"_blank\">Sabah BN chief Arthur Kurup writes to Anwar, says ready to stay on as minister</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edge Malaysia</font>",
         "source": "The Edge Malaysia",
         "sources": [
-          "KLSE Screener",
           "The Edge Malaysia"
         ],
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5",
-          "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWmUzVTlKQ1dFb19fbkc1UGtwNkxPb3ZPMXlHOGRxdDZPM3g1anplTWhKYkU4bGpZRDdHUW5HOWRQdHVzdThYYlM3ZW5oR3YxMW1ZeFdFYmRrQmhJeXc?oc=5"
+          "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T12:45:51+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_04_c97fb26d.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_04_c97fb26d.jpg"
-      },
-      {
-        "id": "art_sabah_05",
-        "category": "sabah",
-        "title": "慕斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判",
-        "titleBM": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFh OUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHDaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkl JUGZYDHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUTQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3 LXTE9New9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUL2NnFnSl",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5\" target=\"_blank\">Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
-        "source": "NST Online",
-        "sources": [
-          "Bernama",
-          "NST Online"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uaWFKRk9oc2VYOU4wd3JKc0QwSHlkVmg0Q0RCRm42U18zMkxLemJsUE9WWVlHcTVQUmV3bFNTYmFmTGxUNkZnU3dzWEc5WE1WZXlVaQ?oc=5",
-          "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-25T14:53:48+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_05_beb2ccd6.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_05_beb2ccd6.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_05_c97fb26d.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_05_c97fb26d.jpg"
       },
       {
         "id": "art_sabah_06",
+        "category": "sabah",
+        "title": "慕斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判",
+        "titleBM": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X 3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYc UFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5\" target=\"_blank\">穆斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判</a>&nb",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5\" target=\"_blank\">Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KLSE Screener</font>",
+        "source": "KLSE Screener",
+        "sources": [
+          "Bernama",
+          "KLSE Screener",
+          "NST Online",
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uaWFKRk9oc2VYOU4wd3JKc0QwSHlkVmg0Q0RCRm42U18zMkxLemJsUE9WWVlHcTVQUmV3bFNTYmFmTGxUNkZnU3dzWEc5WE1WZXlVaQ?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5",
+          "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQklMa18xVnBQUlVoUWR0Vk5HY2p3SE1kSkl4Z3FHN0ZGV0ZBUHNTV2ZfSkJnTXpDU0hNUDFHNXVRelVzZElNSGcwMFM0YU91Rmd2NFJBQmpKdFZ6OHhDaHZGczFlaGFNYjN3VzBJSGlTRVhoNUlLLUl3d29OWmtla25BTGNTeVlwTkl0RmhNYVY3UGk1Uzg4YUZzVldObUVseWtZUGZTbF9rdFRuc1hiUEFHUFV4X0l6ZjlMVw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-25T15:37:10+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_06_beb2ccd6.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_06_beb2ccd6.jpg"
+      },
+      {
+        "id": "art_sabah_07",
         "category": "sabah",
         "title": "菲律宾再次提出领土主张，马来西亚加强沙巴附近的海上安全",
         "titleBM": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
@@ -659,43 +684,18 @@
         ],
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tSMU5ybjFxczEtTVBTSmlGd2tpRjUyY21HQWJCMTk0XzB2cV9YWEZBNnFJZlFCMWJ4bU82Uzd5V2hpQ28tYnVOal9CTVZmbUhzUW9QWEpDMFFoVHJMX3g1QnFfek1Hc0F0UlV3dkZYZkV2ZHpPUnlzVlBySEZJMl8zM28zbWZxWEgwNExUWExyUEpQclM2QndBNDRGc0U?oc=5",
         "source_urls": [
-          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.channelnewsasia.com%2Fasia%2Fmalaysia-sabah-security-philippines-territorial-claim-6737421&amp%3Bc=8072669163906781021&amp%3Bmkt=en-us",
+          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30639238384e9eb7381956a1bdfca6&amp%3Burl=https%3A%2F%2Fwww.channelnewsasia.com%2Fasia%2Fmalaysia-sabah-security-philippines-territorial-claim-6737421&amp%3Bc=8072669163906781021&amp%3Bmkt=en-us",
           "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tSMU5ybjFxczEtTVBTSmlGd2tpRjUyY21HQWJCMTk0XzB2cV9YWEZBNnFJZlFCMWJ4bU82Uzd5V2hpQ28tYnVOal9CTVZmbUhzUW9QWEpDMFFoVHJMX3g1QnFfek1Hc0F0UlV3dkZYZkV2ZHpPUnlzVlBySEZJMl8zM28zbWZxWEgwNExUWExyUEpQclM2QndBNDRGc0U?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T07:27:57+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_06_a95d8cbd.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_06_a95d8cbd.jpg"
-      },
-      {
-        "id": "art_sabah_07",
-        "category": "sabah",
-        "title": "沙巴从未承认外国主张",
-        "titleBM": "Sabah tidak pernah iktiraf tuntutan asing",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzV FcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">沙巴从不接受外国人要求</a>  <font color=\"#6f6f6f\">马来西亚前锋报</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">Sabah tidak pernah iktiraf tuntutan asing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utusan Malaysia</font>",
-        "source": "Utusan Malaysia",
-        "sources": [
-          "Utusan Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-26T08:45:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_07_d401f0b7.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_07_d401f0b7.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_07_a95d8cbd.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_07_a95d8cbd.jpg"
       },
       {
         "id": "art_sabah_08",
@@ -711,14 +711,14 @@
         ],
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGs0SlFWLVlwUlhSM3hYMDhzbmF5YVZoZS1sM2tkenRldW1tekRhN2NpaF9jNjZPdUVyRHpURlpRelpJSERZSDl0UXlOV1p1MEFqMlFacXdLZWhtYXRYUy1BdElkcU9zSmpfYXhWbWdqTlkxMzE5eXlwb3hvUVdKeEtmWFEyT3ZIWTBMY25aM3VuSXBkN25aQ2g5ZUpKZm1aOThhMi1KdFlySXFGS1EtSVVnOEY5cWFHMzJycW9GYVRaZE40VHk4cmpweU1GR3U3RUt0WFBiazPSAd4BQVVfeXFMT1pMQnBqOGFCX3lkdGROd2JYUmwtVC13ZndUQ0Y5SFZNcThmeDQ1VWl2MzNGRmJhZWt4UXdiR1ZLSXE2aGN1LWplc1NQVWZILVhWUDVqX0w4akFDamlib0RsS0FzMWU0OTZMUnFRMWVQZGZEcnkwbTlHZUJwRDdjQXYtUl9xbXFLSDc5MVczN3JDeXYxRkxwaXJvZDNRZnpfNUJobXEzMVV5Ri1wdkFTdF9LemRQaDdhd25uNzVwQmtGMkJpeG9jajM3TDV0OVhSMUZyemNUUjJncHZ3TkRR?oc=5",
         "source_urls": [
-          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.malaymail.com%2Fnews%2Fmalaysia%2F2026%2F12%2F26%2Fsabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim%2F248567&amp%3Bc=4076066934022983669&amp%3Bmkt=en-us",
+          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30639238384e9eb7381956a1bdfca6&amp%3Burl=https%3A%2F%2Fwww.malaymail.com%2Fnews%2Fmalaysia%2F2026%2F12%2F26%2Fsabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim%2F248567&amp%3Bc=4076066934022983669&amp%3Bmkt=en-us",
           "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGs0SlFWLVlwUlhSM3hYMDhzbmF5YVZoZS1sM2tkenRldW1tekRhN2NpaF9jNjZPdUVyRHpURlpRelpJSERZSDl0UXlOV1p1MEFqMlFacXdLZWhtYXRYUy1BdElkcU9zSmpfYXhWbWdqTlkxMzE5eXlwb3hvUVdKeEtmWFEyT3ZIWTBMY25aM3VuSXBkN25aQ2g5ZUpKZm1aOThhMi1KdFlySXFGS1EtSVVnOEY5cWFHMzJycW9GYVRaZE40VHk4cmpweU1GR3U3RUt0WFBiazPSAd4BQVVfeXFMT1pMQnBqOGFCX3lkdGROd2JYUmwtVC13ZndUQ0Y5SFZNcThmeDQ1VWl2MzNGRmJhZWt4UXdiR1ZLSXE2aGN1LWplc1NQVWZILVhWUDVqX0w4akFDamlib0RsS0FzMWU0OTZMUnFRMWVQZGZEcnkwbTlHZUJwRDdjQXYtUl9xbXFLSDc5MVczN3JDeXYxRkxwaXJvZDNRZnpfNUJobXEzMVV5Ri1wdkFTdF9LemRQaDdhd25uNzVwQmtGMkJpeG9jajM3TDV0OVhSMUZyemNUUjJncHZ3TkRR?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T09:17:45+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261227_sabah_art_sabah_08_ddda5c00.jpg",
@@ -726,6 +726,56 @@
       },
       {
         "id": "art_sabah_09",
+        "category": "sabah",
+        "title": "沙巴从未承认外国主张",
+        "titleBM": "Sabah tidak pernah iktiraf tuntutan asing",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzV FcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">沙巴从不接受外国人要求</a>  <font color=\"#6f6f6f\">马来西亚前锋报</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">Sabah tidak pernah iktiraf tuntutan asing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utusan Malaysia</font>",
+        "source": "Utusan Malaysia",
+        "sources": [
+          "Utusan Malaysia"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-26T08:45:00+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_09_d401f0b7.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_09_d401f0b7.jpg"
+      },
+      {
+        "id": "art_sabah_10",
+        "category": "sabah",
+        "title": "哈吉吉：菲律宾重新提出主权声索，沙巴主权不容谈判",
+        "titleBM": "Hajiji: Sabah's sovereignty not up for negotiation amid renewed Philippine claim",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWk ZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNO DJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ？oc=5\" target=\"_blank\">哈吉吉：沙巴主权不需在新的和平协议中进行谈判",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5\" target=\"_blank\">Hajiji: Sabah's sovereignty not up for negotiation amid renewed Philippine claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Vibes</font>",
+        "source": "The Vibes",
+        "sources": [
+          "The Vibes"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-26T10:15:00+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_10_48a41200.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_10_48a41200.jpg"
+      },
+      {
+        "id": "art_sabah_11",
         "category": "sabah",
         "title": "马来西亚在新一轮领土争端中加强沙巴附近的安全",
         "titleBM": "Malaysia Boosts Security Off Sabah Amid Renewed Territorial Dispute",
@@ -741,16 +791,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T09:50:26+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_09_25de888d.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_09_25de888d.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_11_25de888d.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_11_25de888d.jpg"
       },
       {
-        "id": "art_sabah_10",
+        "id": "art_sabah_12",
         "category": "sabah",
         "title": "哈吉吉：沙巴仍然坚决反对菲律宾的领土主张",
         "titleBM": "Sabah remains firm against Philippine territorial claims: Hajiji",
@@ -766,88 +816,38 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T09:54:27+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_10_af0f957d.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_10_af0f957d.jpg"
-      },
-      {
-        "id": "art_sabah_11",
-        "category": "sabah",
-        "title": "观看 比利亚雷亚尔 VS 沙巴",
-        "titleBM": "Watch Villarreal vs Sabah",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2M GJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">观看比利亚雷亚尔 vs 沙巴</a>  <font color=\"#6f6f6f\">TOD</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">Watch Villarreal vs Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TOD</font>",
-        "source": "TOD",
-        "sources": [
-          "TOD"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-26T08:47:04+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_11_0fcb50d9.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_11_0fcb50d9.jpg"
-      },
-      {
-        "id": "art_sabah_12",
-        "category": "sabah",
-        "title": "沙巴主张：马来西亚加强安全，警告不要对主权提出任何挑战",
-        "titleBM": "Sabah claim: Malaysia steps up security, warns against any challenge to sovereignty",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZj NGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAyS lNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5\" target=\"_blank\">沙巴声称：马来西亚加强安全，警告农业",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5\" target=\"_blank\">Sabah claim: Malaysia steps up security, warns against any challenge to sovereignty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Vibes</font>",
-        "source": "The Vibes",
-        "sources": [
-          "The Vibes"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-26T05:00:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_12_34f0eab7.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_12_34f0eab7.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_12_af0f957d.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_12_af0f957d.jpg"
       },
       {
         "id": "art_sabah_13",
         "category": "sabah",
-        "title": "巴淡岛57%，沙巴7.2%：我们可以从哈比比身上学到什么？",
-        "titleBM": "Batam at 57%, Sabah at 7.2%: What can we learn from Habibie?",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTn FLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5\" target=\"_blank\">巴淡岛为 57%，沙巴为 7.2%：我们可以从哈比比身上学到什么？</a>  <font color=\"#6f6f6f\">婆罗洲邮报</fo",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5\" target=\"_blank\">Batam at 57%, Sabah at 7.2%: What can we learn from Habibie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "title": "2026 年沙巴日落时",
+        "titleBM": "As the sun sets on Sabah 2026",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVD RCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">2026 年沙巴日落</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">As the sun sets on Sabah 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
         "source": "Borneo Post",
         "sources": [
           "Borneo Post"
         ],
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5"
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-26T21:00:44+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "original_published_at": "2026-12-26T21:01:54+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_13_c8fa74a4.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_13_c8fa74a4.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_13_3e71bfd4.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_13_3e71bfd4.jpg"
       },
       {
         "id": "art_sabah_14",
@@ -866,9 +866,9 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T08:48:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261227_sabah_art_sabah_14_b7b6dd05.jpg",
@@ -877,27 +877,27 @@
       {
         "id": "art_sabah_15",
         "category": "sabah",
-        "title": "慕斯塔法沙克慕称，沙巴在马来西亚的主权不容谈判",
-        "titleBM": "Sabah’s sovereignty in Malaysia non-negotiable, says Mustapha Sakmud",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1R uV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5\" target=\"_blank\">Mustapha Sakmud 表示，沙巴在马来西亚的主权不容谈判</a>  <font color",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5\" target=\"_blank\">Sabah’s sovereignty in Malaysia non-negotiable, says Mustapha Sakmud</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "title": "菲律宾敦促尊重马来西亚对沙巴的主权",
+        "titleBM": "Respect M’sia’s sovereignty over Sabah, Philippines urged",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5Z mJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5\" target=\"_blank\">敦促尊重马来西亚对沙巴和菲律宾的主权</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5\" target=\"_blank\">Respect M’sia’s sovereignty over Sabah, Philippines urged</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
         "source": "Borneo Post",
         "sources": [
           "Borneo Post"
         ],
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5"
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-26T03:23:42+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "original_published_at": "2026-12-26T23:00:52+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_15_b648a0a0.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_15_b648a0a0.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_15_fac9d3a9.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_15_fac9d3a9.jpg"
       }
     ],
     "2026-12-26": [
@@ -3471,27 +3471,27 @@
       {
         "id": "art_sabah_01",
         "category": "sabah",
-        "title": "2026 年沙巴日落时",
-        "titleBM": "As the sun sets on Sabah 2026",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVD RCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">2026 年沙巴日落</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">As the sun sets on Sabah 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "title": "巴淡岛57%，沙巴7.2%：我们能从哈比比身上学到什么？",
+        "titleBM": "Batam at 57 pct, Sabah at 7.2 pct: What can we learn from Habibie?",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnS DRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5\" target=\"_blank\">巴淡岛占 57%，沙巴占 7.2%：我们可以从哈比比身上学到什么？</a>  <font color=\"#6f6f",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5\" target=\"_blank\">Batam at 57 pct, Sabah at 7.2 pct: What can we learn from Habibie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
         "source": "Borneo Post",
         "sources": [
           "Borneo Post"
         ],
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5"
+          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hOeENDVXlZQ3d6QWJkLUlEWW1jcWtXcURBVi03dVMxN0E1QkQzY285RHhjXzhaNS1XQnNTUDZjUGdnSDRiM0VVQks3WWU2NFFCT05QVVlwaDNMMFdBVjQ1M0ZOQks4M0g3bUJoYjJ5Y2hWV1Y2anpDS2NqTTZmdHlKTE9JZnRWMG5YM0VkaXJYWjJkalZtQS11eVBCQ1VxbjhTNlgxT2M?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-26T21:01:54+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "original_published_at": "2026-12-26T21:00:44+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_01_3e71bfd4.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_01_3e71bfd4.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_01_6a72c996.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_01_6a72c996.jpg"
       },
       {
         "id": "art_sabah_02",
@@ -3510,9 +3510,9 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T07:48:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261227_sabah_art_sabah_02_ccc4fdb5.jpg",
@@ -3521,33 +3521,56 @@
       {
         "id": "art_sabah_03",
         "category": "sabah",
+        "title": "分析人士：马来西亚必须立场坚定，避免与菲律宾就沙巴主权主张进行接触",
+        "titleBM": "Analysts: Malaysia must stand firm, avoid engaging Philippines over Sabah claim",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJ Mk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVR Mdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1 dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5\" target=\"_blank\">Analysts: Malaysia must stand firm, avoid engaging Philippines over Sabah claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
+        "source": "NST Online",
+        "sources": [
+          "NST Online"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTTZWTk1ZVXNRcGgyUWgzZ2ZWN1luM1hsUFJzeHFJMk1od3pJTTdPNGtDNzIwMHpvRHJtcmRXWlBLUGxhWHBCMW04blZpTEFIVFZORDVyR0xFUDU2UVVvYy01NGRDNVJzMmpKaUdVTVRMdmh3RUNmcmZPUlFPWFVLM2xKRjhjUUctdENSQ2I2RERwaElCQXdnNnh1bDRPZURvSC1OVU8wNGhVYWV6cC1zTV9zdFZQVndJZ1dTSVJR0gHDAUFVX3lxTE9iZEFmSUlpSnppSmotSXJqVkdtVnJWZml2VE1LSjZXcmlhZFRFQ0NQRkdXT1UtSlMxSFRmV0JYX3FJbE8wZHM4U0dMU2RNa3dtSHRHM2prR0RuektNRFJ5cXRsWHVQak85RWt2bW12clVUcDdLcGY2ZXlqREFRbUQxc0Z2WFlfa0hXNUdaVWJYcHFzZHM0OWZrcDFrV01kaWlMdGN1d2FsX1c3TlVXS3dtdEUwcGVDSzNja1kzbUxUUENWUQ?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-26T23:00:44+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_03_dfc6ad9e.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_03_dfc6ad9e.jpg"
+      },
+      {
+        "id": "art_sabah_04",
+        "category": "sabah",
         "title": "哈吉吉告诉马尼拉，沙巴重复的主张没有任何意义",
         "titleBM": "Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila",
         "detail": "<一href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1V JS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5 Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5\" target=\"_blank\">哈吉，重复沙巴的主张没有任何意义",
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5\" target=\"_blank\">Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Free Malaysia Today</font>",
         "source": "Free Malaysia Today",
         "sources": [
-          "Bing News Sabah (EN)",
           "Free Malaysia Today"
         ],
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5",
         "source_urls": [
-          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.msn.com%2Fen-my%2Fnews%2Fother%2Frepeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila%2Far-AA2kms4w&amp%3Bc=3228265138258587754&amp%3Bmkt=en-us",
           "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EWXB2Y3lSWXpOZDRCUzdLY2tnRmRoQ3dxeGllUng3TjRBb3pVbGhkb19SaG5VQldiaXdMT1pVSXBZNlQwRWFrQ21qTTJTalNNUG1lcVlIOWNsVDM2WGF2YUZB?oc=5",
           "https://news.google.com/rss/articles/CBMiygFBVV95cUxQam9LZzE3ZExKOXdJRXl0V1g0cW84SDVfSTE2dWY4ZkFHZlBFWG0wVWJaRkg1TWhOVlc2V3pMb0loQUxoejk0OVdzOFlGcHI1bUZhM1VJS3Ruc0tzMHJhcjYzTDlZemdNSEkxRHF0RTlfYXRwd1NKd1ZzVmVIR01HT1JvUkZzQ2RTU1lQMXVaLTM5Y29jN3JHTmxQYTlsRVFTcm91VFk5cWNjODZ0dncyZTVqaUFGUk4wSDFkejdJRGlnVXRCMlNlRC1n?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T08:45:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_03_7f1581f5.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_03_7f1581f5.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_04_7f1581f5.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_04_7f1581f5.jpg"
       },
       {
-        "id": "art_sabah_04",
+        "id": "art_sabah_05",
         "category": "sabah",
         "title": "沙巴国阵主席阿瑟·古鲁（Arthur Kurup）写信给安华，表示准备继续担任部长",
         "titleBM": "Sabah BN chief Arthur Kurup writes to Anwar, says ready to stay on as minister",
@@ -3555,53 +3578,55 @@
         "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5\" target=\"_blank\">Sabah BN chief Arthur Kurup writes to Anwar, says ready to stay on as minister</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edge Malaysia</font>",
         "source": "The Edge Malaysia",
         "sources": [
-          "KLSE Screener",
           "The Edge Malaysia"
         ],
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5",
-          "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWmUzVTlKQ1dFb19fbkc1UGtwNkxPb3ZPMXlHOGRxdDZPM3g1anplTWhKYkU4bGpZRDdHUW5HOWRQdHVzdThYYlM3ZW5oR3YxMW1ZeFdFYmRrQmhJeXc?oc=5"
+          "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTWZ1U3B4ZGtuMUM3U2J2bDlhSEhsS3ZOazJMd3VBT0pFaFRVcTdWUFYydzNtcDJjUHNUcF9xWGI2ZG13OVhSNnMyaHNxRlIw?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T12:45:51+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_04_c97fb26d.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_04_c97fb26d.jpg"
-      },
-      {
-        "id": "art_sabah_05",
-        "category": "sabah",
-        "title": "慕斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判",
-        "titleBM": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFh OUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHDaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkl JUGZYDHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUTQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3 LXTE9New9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUL2NnFnSl",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5\" target=\"_blank\">Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NST Online</font>",
-        "source": "NST Online",
-        "sources": [
-          "Bernama",
-          "NST Online"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uaWFKRk9oc2VYOU4wd3JKc0QwSHlkVmg0Q0RCRm42U18zMkxLemJsUE9WWVlHcTVQUmV3bFNTYmFmTGxUNkZnU3dzWEc5WE1WZXlVaQ?oc=5",
-          "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-25T14:53:48+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_05_beb2ccd6.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_05_beb2ccd6.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_05_c97fb26d.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_05_c97fb26d.jpg"
       },
       {
         "id": "art_sabah_06",
+        "category": "sabah",
+        "title": "慕斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判",
+        "titleBM": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X 3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYc UFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5\" target=\"_blank\">穆斯塔法表示，沙巴主权是马来西亚的一部分，不容谈判</a>&nb",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5\" target=\"_blank\">Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KLSE Screener</font>",
+        "source": "KLSE Screener",
+        "sources": [
+          "Bernama",
+          "KLSE Screener",
+          "NST Online",
+          "The Star"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uaWFKRk9oc2VYOU4wd3JKc0QwSHlkVmg0Q0RCRm42U18zMkxLemJsUE9WWVlHcTVQUmV3bFNTYmFmTGxUNkZnU3dzWEc5WE1WZXlVaQ?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdW5SSkpKX3B3MmdMUUMzM2pmajJsTy0tMVhDWHFhOUJiUldKQ2F1TnVhZ2VWRWhhZlRtS1Y4OS16anhaWjJmWno5UHdaOWl3SFRCTWRub3R6Zk41Ykgzc09ReUlZUVR2OVVocjVjYkljUGZYdHZDWmptYzJYbHpTRW9WUjBNMEtoMTRQd1BucF8xOUtQdTNXZHBUX2VRU0hjNWtWWUV5bjdrMzItOUJsS3dn0gG3AUFVX3lxTE9NeW9JVnNINTBvVF9OV0FLM0gtTUlvdUI1ZzgtenRUd2V3Tl9xcGVGOGhTOGVBcEp3U2szNFdPdFdYUzEtSE92ZUl2NnFnSlFUVE8xVEQydkVoZlR3bHU5ellGTmF4Q280RWx0SFZKOWgwZmxFc0JhSDJRRm1uMEZIRWo0Wkw5TWlGRWxkb2RQRC1rNGZHbC1jTks2MUsyWXNsMWVQYUlxTzRlRFItTHd2UGRDZUdFdw?oc=5",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcG5FcGhIMC1WYW1DQjFnaWN5VDFFS1dBUFVhTEttbHZzVFRHbzk5bnc3NUkwNGMxWlhXMHdjQms2X01sMWQ2ZzFGdy14X3pNTXd4dlBWZUZBanpNbFdqQ0p3dW14bGMzT1ZKZ1NJSGJqSjUwSVg0dDZ2Q2c2YTNLRUkzMFVYcUFlTGlma01RR1A4OHhzUHhTNUxWLWpNUUY1Rk1pNjVPYUV1alRGS29rQjUwNHBaRW8tRVE?oc=5",
+          "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQklMa18xVnBQUlVoUWR0Vk5HY2p3SE1kSkl4Z3FHN0ZGV0ZBUHNTV2ZfSkJnTXpDU0hNUDFHNXVRelVzZElNSGcwMFM0YU91Rmd2NFJBQmpKdFZ6OHhDaHZGczFlaGFNYjN3VzBJSGlTRVhoNUlLLUl3d29OWmtla25BTGNTeVlwTkl0RmhNYVY3UGk1Uzg4YUZzVldObUVseWtZUGZTbF9rdFRuc1hiUEFHUFV4X0l6ZjlMVw?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-25T15:37:10+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_06_beb2ccd6.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_06_beb2ccd6.jpg"
+      },
+      {
+        "id": "art_sabah_07",
         "category": "sabah",
         "title": "菲律宾再次提出领土主张，马来西亚加强沙巴附近的海上安全",
         "titleBM": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
@@ -3614,43 +3639,18 @@
         ],
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tSMU5ybjFxczEtTVBTSmlGd2tpRjUyY21HQWJCMTk0XzB2cV9YWEZBNnFJZlFCMWJ4bU82Uzd5V2hpQ28tYnVOal9CTVZmbUhzUW9QWEpDMFFoVHJMX3g1QnFfek1Hc0F0UlV3dkZYZkV2ZHpPUnlzVlBySEZJMl8zM28zbWZxWEgwNExUWExyUEpQclM2QndBNDRGc0U?oc=5",
         "source_urls": [
-          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.channelnewsasia.com%2Fasia%2Fmalaysia-sabah-security-philippines-territorial-claim-6737421&amp%3Bc=8072669163906781021&amp%3Bmkt=en-us",
+          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30639238384e9eb7381956a1bdfca6&amp%3Burl=https%3A%2F%2Fwww.channelnewsasia.com%2Fasia%2Fmalaysia-sabah-security-philippines-territorial-claim-6737421&amp%3Bc=8072669163906781021&amp%3Bmkt=en-us",
           "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tSMU5ybjFxczEtTVBTSmlGd2tpRjUyY21HQWJCMTk0XzB2cV9YWEZBNnFJZlFCMWJ4bU82Uzd5V2hpQ28tYnVOal9CTVZmbUhzUW9QWEpDMFFoVHJMX3g1QnFfek1Hc0F0UlV3dkZYZkV2ZHpPUnlzVlBySEZJMl8zM28zbWZxWEgwNExUWExyUEpQclM2QndBNDRGc0U?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T07:27:57+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_06_a95d8cbd.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_06_a95d8cbd.jpg"
-      },
-      {
-        "id": "art_sabah_07",
-        "category": "sabah",
-        "title": "沙巴从未承认外国主张",
-        "titleBM": "Sabah tidak pernah iktiraf tuntutan asing",
-        "detail": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzV FcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">沙巴从不接受外国人要求</a>  <font color=\"#6f6f6f\">马来西亚前锋报</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">Sabah tidak pernah iktiraf tuntutan asing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utusan Malaysia</font>",
-        "source": "Utusan Malaysia",
-        "sources": [
-          "Utusan Malaysia"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-26T08:45:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_07_d401f0b7.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_07_d401f0b7.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_07_a95d8cbd.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_07_a95d8cbd.jpg"
       },
       {
         "id": "art_sabah_08",
@@ -3666,14 +3666,14 @@
         ],
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGs0SlFWLVlwUlhSM3hYMDhzbmF5YVZoZS1sM2tkenRldW1tekRhN2NpaF9jNjZPdUVyRHpURlpRelpJSERZSDl0UXlOV1p1MEFqMlFacXdLZWhtYXRYUy1BdElkcU9zSmpfYXhWbWdqTlkxMzE5eXlwb3hvUVdKeEtmWFEyT3ZIWTBMY25aM3VuSXBkN25aQ2g5ZUpKZm1aOThhMi1KdFlySXFGS1EtSVVnOEY5cWFHMzJycW9GYVRaZE40VHk4cmpweU1GR3U3RUt0WFBiazPSAd4BQVVfeXFMT1pMQnBqOGFCX3lkdGROd2JYUmwtVC13ZndUQ0Y5SFZNcThmeDQ1VWl2MzNGRmJhZWt4UXdiR1ZLSXE2aGN1LWplc1NQVWZILVhWUDVqX0w4akFDamlib0RsS0FzMWU0OTZMUnFRMWVQZGZEcnkwbTlHZUJwRDdjQXYtUl9xbXFLSDc5MVczN3JDeXYxRkxwaXJvZDNRZnpfNUJobXEzMVV5Ri1wdkFTdF9LemRQaDdhd25uNzVwQmtGMkJpeG9jajM3TDV0OVhSMUZyemNUUjJncHZ3TkRR?oc=5",
         "source_urls": [
-          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30380316f04f66857ca2bf46b3fcc3&amp%3Burl=https%3A%2F%2Fwww.malaymail.com%2Fnews%2Fmalaysia%2F2026%2F12%2F26%2Fsabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim%2F248567&amp%3Bc=4076066934022983669&amp%3Bmkt=en-us",
+          "http://www.bing.com/news/apiclick.aspx?amp%3Btid=6b30639238384e9eb7381956a1bdfca6&amp%3Burl=https%3A%2F%2Fwww.malaymail.com%2Fnews%2Fmalaysia%2F2026%2F12%2F26%2Fsabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim%2F248567&amp%3Bc=4076066934022983669&amp%3Bmkt=en-us",
           "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGs0SlFWLVlwUlhSM3hYMDhzbmF5YVZoZS1sM2tkenRldW1tekRhN2NpaF9jNjZPdUVyRHpURlpRelpJSERZSDl0UXlOV1p1MEFqMlFacXdLZWhtYXRYUy1BdElkcU9zSmpfYXhWbWdqTlkxMzE5eXlwb3hvUVdKeEtmWFEyT3ZIWTBMY25aM3VuSXBkN25aQ2g5ZUpKZm1aOThhMi1KdFlySXFGS1EtSVVnOEY5cWFHMzJycW9GYVRaZE40VHk4cmpweU1GR3U3RUt0WFBiazPSAd4BQVVfeXFMT1pMQnBqOGFCX3lkdGROd2JYUmwtVC13ZndUQ0Y5SFZNcThmeDQ1VWl2MzNGRmJhZWt4UXdiR1ZLSXE2aGN1LWplc1NQVWZILVhWUDVqX0w4akFDamlib0RsS0FzMWU0OTZMUnFRMWVQZGZEcnkwbTlHZUJwRDdjQXYtUl9xbXFLSDc5MVczN3JDeXYxRkxwaXJvZDNRZnpfNUJobXEzMVV5Ri1wdkFTdF9LemRQaDdhd25uNzVwQmtGMkJpeG9jajM3TDV0OVhSMUZyemNUUjJncHZ3TkRR?oc=5"
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T09:17:45+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261227_sabah_art_sabah_08_ddda5c00.jpg",
@@ -3681,6 +3681,56 @@
       },
       {
         "id": "art_sabah_09",
+        "category": "sabah",
+        "title": "沙巴从未承认外国主张",
+        "titleBM": "Sabah tidak pernah iktiraf tuntutan asing",
+        "detail": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzV FcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">沙巴从不接受外国人要求</a>  <font color=\"#6f6f6f\">马来西亚前锋报</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5\" target=\"_blank\">Sabah tidak pernah iktiraf tuntutan asing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utusan Malaysia</font>",
+        "source": "Utusan Malaysia",
+        "sources": [
+          "Utusan Malaysia"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0M3MzZDSExkNDZTeUpVd1RpbElaQXJHMmQwWFZhdGM3eDZGMUhLX19CQk40TzVFcGRXMVUybm1waERhYkI4VXI2cU85d2hPaXkxSVB4REhObE9SOG9vRXpDUWZGdF9pWk9CUEFQek5TZ1NVT3BSZU9YTVRyVi1ZNm1zQWRNa3hYVF83NHJ3?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-26T08:45:00+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_09_d401f0b7.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_09_d401f0b7.jpg"
+      },
+      {
+        "id": "art_sabah_10",
+        "category": "sabah",
+        "title": "哈吉吉：菲律宾重新提出主权声索，沙巴主权不容谈判",
+        "titleBM": "Hajiji: Sabah's sovereignty not up for negotiation amid renewed Philippine claim",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWk ZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNO DJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ？oc=5\" target=\"_blank\">哈吉吉：沙巴主权不需在新的和平协议中进行谈判",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5\" target=\"_blank\">Hajiji: Sabah's sovereignty not up for negotiation amid renewed Philippine claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Vibes</font>",
+        "source": "The Vibes",
+        "sources": [
+          "The Vibes"
+        ],
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5",
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHZaTEZQZlFlTExYb0lBWGRtZHAwV1lKNGh1Qm5BWEptUlU4SlVwdmxLc0pFV1p1UTVqZzJGMU15MXdLMGlEN1E3S3BTbWZyWkZCdjFSbzJHQWdTZ0p3N2ZteVNfTmFyRTlxUEVCcWtTUEZRQ1QtVVZoeDNjTWpHM2lJd3NrYmpwc1RNODJGQno2dW9ySXF4RU1BN1dhZ1RqN2JidkFwbEtfUzVuakJkOTNqVHE2VlRVa3dNeklpVU11UQ?oc=5"
+        ],
+        "image_url": null,
+        "original_published_at": "2026-12-26T10:15:00+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
+        "is_updated": false,
+        "geo_scope": "sabah",
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_10_48a41200.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_10_48a41200.jpg"
+      },
+      {
+        "id": "art_sabah_11",
         "category": "sabah",
         "title": "马来西亚在新一轮领土争端中加强沙巴附近的安全",
         "titleBM": "Malaysia Boosts Security Off Sabah Amid Renewed Territorial Dispute",
@@ -3696,16 +3746,16 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T09:50:26+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_09_25de888d.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_09_25de888d.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_11_25de888d.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_11_25de888d.jpg"
       },
       {
-        "id": "art_sabah_10",
+        "id": "art_sabah_12",
         "category": "sabah",
         "title": "哈吉吉：沙巴仍然坚决反对菲律宾的领土主张",
         "titleBM": "Sabah remains firm against Philippine territorial claims: Hajiji",
@@ -3721,88 +3771,38 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T09:54:27+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_10_af0f957d.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_10_af0f957d.jpg"
-      },
-      {
-        "id": "art_sabah_11",
-        "category": "sabah",
-        "title": "观看 比利亚雷亚尔 VS 沙巴",
-        "titleBM": "Watch Villarreal vs Sabah",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2M GJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">观看比利亚雷亚尔 vs 沙巴</a>  <font color=\"#6f6f6f\">TOD</font>",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5\" target=\"_blank\">Watch Villarreal vs Sabah</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TOD</font>",
-        "source": "TOD",
-        "sources": [
-          "TOD"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1MNHRMSjJNclZBdVhIR1FlMGxfYUFFNXBHSmg5WUFQT3pxVm1vTlppYmZNZjBqWTRfUjVKZjM2MGJfNkxzT3FuY3doZGcxbEhmbTgta2xIc1dPMS1iM1VySTI4ZkZoQXE0dWFWbjFGazZseW5iQ2ZScVprVWdEZ2xleTYtYUZ5VUNsQTA3clFUTkEyb2t6bU1uVUNBSjh2UWc?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-26T08:47:04+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_11_0fcb50d9.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_11_0fcb50d9.jpg"
-      },
-      {
-        "id": "art_sabah_12",
-        "category": "sabah",
-        "title": "沙巴主张：马来西亚加强安全，警告不要对主权提出任何挑战",
-        "titleBM": "Sabah claim: Malaysia steps up security, warns against any challenge to sovereignty",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZj NGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAyS lNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5\" target=\"_blank\">沙巴声称：马来西亚加强安全，警告农业",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5\" target=\"_blank\">Sabah claim: Malaysia steps up security, warns against any challenge to sovereignty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Vibes</font>",
-        "source": "The Vibes",
-        "sources": [
-          "The Vibes"
-        ],
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5",
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVTR25hMjlsYWh2YnBYbktvRjVWSDcxbnBTU3hKVDMxMGhSUll2cm9KMTBaOUJJWkxwNkYzbXNGbks4dTlMYzhGbW1OeUxCcXd3QjVSZjNGSGJHNVFZRnVSdE5TS0pxeFowaDFHeDY4aVdsNGRMUzg3NGFsRGR3T0JsSzg2NlZOaUhqMldVZlhSSFAySlNlQ18wZDQ2clozYzdDMU8zVEJ6VkZSdlZMdnZwdll3SXY0YXRXTE1JelBDWEFGeXlGemRoV1NEZw?oc=5"
-        ],
-        "image_url": null,
-        "original_published_at": "2026-12-26T05:00:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
-        "is_updated": false,
-        "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_12_34f0eab7.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_12_34f0eab7.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_12_af0f957d.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_12_af0f957d.jpg"
       },
       {
         "id": "art_sabah_13",
         "category": "sabah",
-        "title": "巴淡岛57%，沙巴7.2%：我们可以从哈比比身上学到什么？",
-        "titleBM": "Batam at 57%, Sabah at 7.2%: What can we learn from Habibie?",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTn FLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5\" target=\"_blank\">巴淡岛为 57%，沙巴为 7.2%：我们可以从哈比比身上学到什么？</a>  <font color=\"#6f6f6f\">婆罗洲邮报</fo",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5\" target=\"_blank\">Batam at 57%, Sabah at 7.2%: What can we learn from Habibie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "title": "2026 年沙巴日落时",
+        "titleBM": "As the sun sets on Sabah 2026",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVD RCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">2026 年沙巴日落</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5\" target=\"_blank\">As the sun sets on Sabah 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
         "source": "Borneo Post",
         "sources": [
           "Borneo Post"
         ],
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NhNWJCNEpaYUU0eTJEV1pDZkJ0T2pQSHBWVkpSZHZFS0FCYzdWYVpBQ0NqWGluWENmNlZsTnFLeU1lR0RYQ01hUmlUVG14eVlBQjVValZsSDJYU0I0WFlmdnpEQkRVTmhIMGJ4MVROcHVhMzl5ckptYzBLNVZvQk1XNml3NDBkaFhIclk2dDE2cloyNU5VNmZGUUF6QQ?oc=5"
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBR3h2OFA3c08wVjFjNUt6SXFKRjVFTUJKNWlETnZNY0ZlSU1NVDRCQnNERmlXTjZZQzVCNDRiOWNQLUwxSW9nQ041cFptTjBUd0U5bzJxRnhHeEJKNWt0SzI1aDlkby1FQVUzVGdKTGZ6M2pwWk9uTWhTcw?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-26T21:00:44+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "original_published_at": "2026-12-26T21:01:54+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_13_c8fa74a4.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_13_c8fa74a4.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_13_3e71bfd4.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_13_3e71bfd4.jpg"
       },
       {
         "id": "art_sabah_14",
@@ -3821,9 +3821,9 @@
         ],
         "image_url": null,
         "original_published_at": "2026-12-26T08:48:00+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
         "cover": "./assets/covers/cover_20261227_sabah_art_sabah_14_b7b6dd05.jpg",
@@ -3832,27 +3832,27 @@
       {
         "id": "art_sabah_15",
         "category": "sabah",
-        "title": "慕斯塔法沙克慕称，沙巴在马来西亚的主权不容谈判",
-        "titleBM": "Sabah’s sovereignty in Malaysia non-negotiable, says Mustapha Sakmud",
-        "detail": "<一href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1R uV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5\" target=\"_blank\">Mustapha Sakmud 表示，沙巴在马来西亚的主权不容谈判</a>  <font color",
-        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5\" target=\"_blank\">Sabah’s sovereignty in Malaysia non-negotiable, says Mustapha Sakmud</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
+        "title": "菲律宾敦促尊重马来西亚对沙巴的主权",
+        "titleBM": "Respect M’sia’s sovereignty over Sabah, Philippines urged",
+        "detail": "<一href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5Z mJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5\" target=\"_blank\">敦促尊重马来西亚对沙巴和菲律宾的主权</a>  <font color=\"#6f6f6f\">婆罗洲邮报</font>",
+        "detailBM": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5\" target=\"_blank\">Respect M’sia’s sovereignty over Sabah, Philippines urged</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Borneo Post</font>",
         "source": "Borneo Post",
         "sources": [
           "Borneo Post"
         ],
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5",
         "source_urls": [
-          "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFREckhXWGRCOFloZmVma3hUVTlPLXpiT09NNU9UQkliSjRZRUFCZXFudl9JV2RJdWRINTk1SVFmLXlJV1RuV0YwQ25WbS1OVHhNNHVtMUJzSkFYUzNVMEJ0T0liRGVoUmhIc2hVUXFOaU1COTU3WFNnNUJIWjQ1SUdtOFBNTG9PVEpBc3hrUi1CYWkzMzN0T3FfMjZSaVg0RTcyRFpNMHZSemxD?oc=5"
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVpVdjIwY0ljNW14aDR3MHhFS0NsZU90M2s4eWNSOFNOOTNBM09TX0hwZFZkb213VDlwVUQ5ZmJtcFNVT2g1RUFVTWpzUXVJVFdJampzMTFNYWM0OEkwZl9NUHotb0V3eXJGNVZsTGZORkM4QVJsSlg3NnpJaWszV2R5OTl6d1FyUkQtWElqV3dWa2s0SllyOGNJVjI?oc=5"
         ],
         "image_url": null,
-        "original_published_at": "2026-12-26T03:23:42+00:00",
-        "collected_at": "2026-12-27T05:56:56.408080+08:00",
-        "site_published_at": "2026-12-27T05:57:43.979316+08:00",
-        "updated_at": "2026-12-27T05:57:43.979316+08:00",
+        "original_published_at": "2026-12-26T23:00:52+00:00",
+        "collected_at": "2026-12-27T09:02:49.659753+08:00",
+        "site_published_at": "2026-12-27T09:03:38.102830+08:00",
+        "updated_at": "2026-12-27T09:03:38.102830+08:00",
         "is_updated": false,
         "geo_scope": "sabah",
-        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_15_b648a0a0.jpg",
-        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_15_b648a0a0.jpg"
+        "cover": "./assets/covers/cover_20261227_sabah_art_sabah_15_fac9d3a9.jpg",
+        "cover_image": "./assets/covers/cover_20261227_sabah_art_sabah_15_fac9d3a9.jpg"
       }
     ],
     "12/26": [
