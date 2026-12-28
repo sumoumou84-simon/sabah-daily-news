@@ -1,0 +1,325 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-29_fb7b09f6",
+  "target_date": "2026-12-29",
+  "source_file_name": "西门看看网每日新闻_2026-12-29.md",
+  "source_file_id": "127cgy8A3DS-ogk7qZOrzM1aW18P4oEmsmia0AxUwips",
+  "read_timestamp": "2026-12-29T05:51:23.267141+08:00",
+  "total_stories_found": 17,
+  "news_stories_count": 14,
+  "event_stories_count": 3,
+  "markdown_sha256": "fb7b09f68f9af689d98dbe91dd82b53496902e8d1b9a37d01606d85c28406900",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "男子瀑布救两童不幸溺亡",
+      "body": "2026-12-28，山打根 Makiau Waterfall 发生溺水事件，一名 20 岁男子为救两名遇溺儿童下水，成功把两名儿童推向安全处后自己沉入水中，消拯人员到场证实男子已溺亡。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 男子瀑布救两童不幸溺亡",
+      "title_bm": "男子瀑布救两童不幸溺亡",
+      "body_bm": "2026-12-28，山打根 Makiau Waterfall 发生溺水事件，一名 20 岁男子为救两名遇溺儿童下水，成功把两名儿童推向安全处后自己沉入水中，消拯人员到场证实男子已溺亡。"
+    },
+    {
+      "index": 2,
+      "title": "Kampung Sim Sim 多座桥梁下沉，议员促紧急检查",
+      "body": "2026-12-28 报道指，山打根 Kampung Sim Sim 多座桥梁部分走道下沉并在大潮期间被淹，Tanjong Papat 州议员 Alex Thien 促请当局紧急检查，担心海浪持续冲击与海平面变化会令结构问题恶化。民防部队已在 Kampung Tinusa 2、Kampung Forest 及 Kampung Air 一带巡逻监测大潮情况。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. Kampung Sim Sim 多座桥梁下沉，议员促紧急检查",
+      "title_bm": "Kampung Sim Sim 多座桥梁下沉，议员促紧急检查",
+      "body_bm": "2026-12-28 报道指，山打根 Kampung Sim Sim 多座桥梁部分走道下沉并在大潮期间被淹，Tanjong Papat 州议员 Alex Thien 促请当局紧急检查，担心海浪持续冲击与海平面变化会令结构问题恶化。民防部队已在 Kampung Tinusa 2、Kampung Forest 及 Kampung Air 一带巡逻监测大潮情况。"
+    },
+    {
+      "index": 3,
+      "title": "山打根疏散中心仍有 688 名灾民",
+      "body": "截至 2026-12-28 下午，沙巴仅剩山打根一间临时疏散中心仍在运作，安置 688 名灾民，地点为 SK Sungai Anib 2。Pitas 区六间疏散中心已关闭，当地灾民早前因大潮现象自 12 月 23 日起撤离。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Kuala Lumpur Press"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 山打根疏散中心仍有 688 名灾民",
+      "title_bm": "山打根疏散中心仍有 688 名灾民",
+      "body_bm": "截至 2026-12-28 下午，沙巴仅剩山打根一间临时疏散中心仍在运作，安置 688 名灾民，地点为 SK Sungai Anib 2。Pitas 区六间疏散中心已关闭，当地灾民早前因大潮现象自 12 月 23 日起撤离。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴水灾好转，四间疏散中心关闭",
+      "body": "沙巴水灾情况好转，Penampang、Putatan、Tuaran 及 Tamparuli 四间临时疏散中心已关闭，其中 Penampang 文化会堂疏散中心于下午 5:00 关闭，Sri Putatan 礼堂疏散中心于下午 3:00 关闭。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴水灾好转，四间疏散中心关闭",
+      "title_bm": "沙巴水灾好转，四间疏散中心关闭",
+      "body_bm": "沙巴水灾情况好转，Penampang、Putatan、Tuaran 及 Tamparuli 四间临时疏散中心已关闭，其中 Penampang 文化会堂疏散中心于下午 5:00 关闭，Sri Putatan 礼堂疏散中心于下午 3:00 关闭。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴移民局上月遣返 755 名无证菲律宾人",
+      "body": "沙巴移民局上月从山打根遣返 755 名无证菲律宾人，但有未经证实消息指部分人已设法返回，情况有待当局进一步核实。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴移民局上月遣返 755 名无证菲律宾人",
+      "title_bm": "沙巴移民局上月遣返 755 名无证菲律宾人",
+      "body_bm": "沙巴移民局上月从山打根遣返 755 名无证菲律宾人，但有未经证实消息指部分人已设法返回，情况有待当局进一步核实。"
+    },
+    {
+      "index": 6,
+      "title": "国家元首介入，政府继续执政至国会解散",
+      "body": "2026-12-28，国家王宫宣布，在国家元首劝说国阵不撤回部长后，现任政府将继续执政，直至本届国会任期结束前解散国会。首相 Anwar Ibrahim 当日觐见国家元首 Sultan Ibrahim 后，王宫确认元首已同意所有部长与副部长复职，并同意首相提出的小幅内阁改组。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Reuters"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 国家元首介入，政府继续执政至国会解散",
+      "title_bm": "国家元首介入，政府继续执政至国会解散",
+      "body_bm": "2026-12-28，国家王宫宣布，在国家元首劝说国阵不撤回部长后，现任政府将继续执政，直至本届国会任期结束前解散国会。首相 Anwar Ibrahim 当日觐见国家元首 Sultan Ibrahim 后，王宫确认元首已同意所有部长与副部长复职，并同意首相提出的小幅内阁改组。"
+    },
+    {
+      "index": 7,
+      "title": "安华宣布拨款 RM3.5 million 修缮 Sungai Siput 公共设施与水灾损坏",
+      "body": "2026-12-28，首相 Anwar Ibrahim 在 Sungai Siput 宣布，额外拨款 RM3.5 million 用于修缮当地公共设施与水灾损坏。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 安华宣布拨款 RM3.5 million 修缮 Sungai Siput 公共设施与水灾损坏",
+      "title_bm": "安华宣布拨款 RM3.5 million 修缮 Sungai Siput 公共设施与水灾损坏",
+      "body_bm": "2026-12-28，首相 Anwar Ibrahim 在 Sungai Siput 宣布，额外拨款 RM3.5 million 用于修缮当地公共设施与水灾损坏。"
+    },
+    {
+      "index": 8,
+      "title": "全国水灾 7989 人撤离，六州受影响并有一人死亡",
+      "body": "截至 2026-12-28 早上 6:00，全国水灾已造成 7989 人、2118 个家庭撤离至 51 间疏散中心，受影响州属包括登嘉楼、彭亨、柔佛、吉兰丹、霹雳及砂拉越，并有一人死亡。气象局已对登嘉楼、彭亨及柔佛部分地区发出严重级别持续暴雨警告。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 全国水灾 7989 人撤离，六州受影响并有一人死亡",
+      "title_bm": "全国水灾 7989 人撤离，六州受影响并有一人死亡",
+      "body_bm": "截至 2026-12-28 早上 6:00，全国水灾已造成 7989 人、2118 个家庭撤离至 51 间疏散中心，受影响州属包括登嘉楼、彭亨、柔佛、吉兰丹、霹雳及砂拉越，并有一人死亡。气象局已对登嘉楼、彭亨及柔佛部分地区发出严重级别持续暴雨警告。"
+    },
+    {
+      "index": 9,
+      "title": "吉兰丹 Jeli 河 63 岁男子失踪，搜救行动展开",
+      "body": "2026-12-28，吉兰丹 Jeli 河一名 63 岁男子失踪，搜救人员在约 5 公里外寻获船只与个人物品，搜救行动仍在进行。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 吉兰丹 Jeli 河 63 岁男子失踪，搜救行动展开",
+      "title_bm": "吉兰丹 Jeli 河 63 岁男子失踪，搜救行动展开",
+      "body_bm": "2026-12-28，吉兰丹 Jeli 河一名 63 岁男子失踪，搜救人员在约 5 公里外寻获船只与个人物品，搜救行动仍在进行。"
+    },
+    {
+      "index": 10,
+      "title": "羽毛球：Soon Kit 看好 Aaron Tai 与 Roy King",
+      "body": "马来西亚羽毛球在 2026 年取得进步，全年夺得 18 个世界巡回赛冠军，年轻男双组合 Aaron Tai 与 Yap Roy King 表现突出，获得前国手 Soon Kit 看好。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 羽毛球：Soon Kit 看好 Aaron Tai 与 Roy King",
+      "title_bm": "羽毛球：Soon Kit 看好 Aaron Tai 与 Roy King",
+      "body_bm": "马来西亚羽毛球在 2026 年取得进步，全年夺得 18 个世界巡回赛冠军，年轻男双组合 Aaron Tai 与 Yap Roy King 表现突出，获得前国手 Soon Kit 看好。"
+    },
+    {
+      "index": 11,
+      "title": "羽毛球：大马队评估 BWF 新计分制，Pearly 与 Thinaah 面临考验",
+      "body": "马来西亚羽毛球队已开始评估 BWF 提出的新计分制，包括 15 分制对比赛节奏与球员体能的影响，女双组合 Pearly Tan 与 Thinaah Muralitharan 被视为受考验的组合之一。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "The AQ Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 羽毛球：大马队评估 BWF 新计分制，Pearly 与 Thinaah 面临考验",
+      "title_bm": "羽毛球：大马队评估 BWF 新计分制，Pearly 与 Thinaah 面临考验",
+      "body_bm": "马来西亚羽毛球队已开始评估 BWF 提出的新计分制，包括 15 分制对比赛节奏与球员体能的影响，女双组合 Pearly Tan 与 Thinaah Muralitharan 被视为受考验的组合之一。"
+    },
+    {
+      "index": 12,
+      "title": "足球：Kuching City 3 比 2 逆转 Star City，Melaka 3 比 1 胜 Kelantan Red Warrior",
+      "body": "2026-12-27 超级联赛，Kuching City 在落后两球下连追三球，以 3 比 2 逆转 Star City，队长 James Okwuosa 在第 89 分钟攻入制胜球。另一场，Melaka 以 3 比 1 击败 Kelantan Red Warrior。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 足球：Kuching City 3 比 2 逆转 Star City，Melaka 3 比 1 胜 Kelantan Red Warrior",
+      "title_bm": "足球：Kuching City 3 比 2 逆转 Star City，Melaka 3 比 1 胜 Kelantan Red Warrior",
+      "body_bm": "2026-12-27 超级联赛，Kuching City 在落后两球下连追三球，以 3 比 2 逆转 Star City，队长 James Okwuosa 在第 89 分钟攻入制胜球。另一场，Melaka 以 3 比 1 击败 Kelantan Red Warrior。"
+    },
+    {
+      "index": 13,
+      "title": "SARA RM100 须在 12 月 31 日前用完",
+      "body": "全民斋戒月期间发放的 SARA RM100 须在 2026-12-31 前用完，仍有约 130 万人尚未使用，民众受促留意截止日期。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "媒体报道"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. SARA RM100 须在 12 月 31 日前用完",
+      "title_bm": "SARA RM100 须在 12 月 31 日前用完",
+      "body_bm": "全民斋戒月期间发放的 SARA RM100 须在 2026-12-31 前用完，仍有约 130 万人尚未使用，民众受促留意截止日期。"
+    },
+    {
+      "index": 14,
+      "title": "山打根今日上午有阵雨，最高 30 度",
+      "body": "2026-12-29 山打根天气为上午阵雨，全日最高约 30 度，最低约 26 度，早上出门民众受促携带雨具并留意大潮与低洼地区积水。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Weather"
+      ],
+      "source_urls": [],
+      "date": "2026-12-29",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 山打根今日上午有阵雨，最高 30 度",
+      "title_bm": "山打根今日上午有阵雨，最高 30 度",
+      "body_bm": "2026-12-29 山打根天气为上午阵雨，全日最高约 30 度，最低约 26 度，早上出门民众受促携带雨具并留意大潮与低洼地区积水。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Ormond Midnight Sky Countdown",
+      "body": "跨年倒数活动，包括节日晚宴与倒数环节。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Hotel Sandakan 【活动目的与亮点】迎接新年，集合节日餐饮与倒数氛围，适合与家人朋友一起跨年。 【参与与咨询方式】收费 RM100 nett，详情请留意 Ormond Hotel Sandakan 官方专页，暂未公布则写暂未公布"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "暂未公布",
+        "location": "Ormond Hotel Sandakan",
+        "organizer": "Ormond Hotel Sandakan 【活动目的与亮点】迎接新年，集合节日餐饮与倒数氛围，适合与家人朋友一起跨年。 【参与与咨询方式】收费 RM100 nett，详情请留意 Ormond Hotel Sandakan 官方专页，暂未公布则写暂未公布",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Ormond Midnight Sky Countdown",
+      "title_bm": "Ormond Midnight Sky Countdown",
+      "body_bm": "跨年倒数活动，包括节日晚宴与倒数环节。"
+    },
+    {
+      "index": 16,
+      "title": "KOPI WALK 2027 - SANDAKAN",
+      "body": "5km Fun Walk 欢乐走活动。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Pulse Events Enterprise 【活动目的与亮点】以咖啡与健走为主题，推广健康生活与社区交流，适合各年龄层参与。 【参与与咨询方式】需提前报名，报名截止 2026-12-31，详情请留意主办单位官方专页"
+      ],
+      "source_urls": [],
+      "date": "2027-01-10",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 6:00",
+        "location": "暂未公布",
+        "organizer": "Pulse Events Enterprise 【活动目的与亮点】以咖啡与健走为主题，推广健康生活与社区交流，适合各年龄层参与。 【参与与咨询方式】需提前报名，报名截止 2026-12-31，详情请留意主办单位官方专页",
+        "tel": "",
+        "end_date": "2027-01-10",
+        "raw_date_str": "2027-01-10"
+      },
+      "raw_header": "### KOPI WALK 2027 - SANDAKAN",
+      "title_bm": "KOPI WALK 2027 - SANDAKAN",
+      "body_bm": "5km Fun Walk 欢乐走活动。"
+    },
+    {
+      "index": 17,
+      "title": "年山打根区中华杯挥春比赛",
+      "body": "挥春比赛活动。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】配合农历新年推广书法与中华文化，让学生与书法爱好者同场交流。 【参与与咨询方式】暂未公布"
+      ],
+      "source_urls": [],
+      "date": "2027-01-23",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 8:20 报到、9:00 开赛",
+        "location": "山打根中华中学学生活动中心",
+        "organizer": "暂未公布 【活动目的与亮点】配合农历新年推广书法与中华文化，让学生与书法爱好者同场交流。 【参与与咨询方式】暂未公布",
+        "tel": "",
+        "end_date": "2027-01-23",
+        "raw_date_str": "2027-01-23"
+      },
+      "raw_header": "### 年山打根区中华杯挥春比赛",
+      "title_bm": "年山打根区中华杯挥春比赛",
+      "body_bm": "挥春比赛活动。"
+    }
+  ]
+}
