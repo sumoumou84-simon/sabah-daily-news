@@ -1,0 +1,325 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-30_4dab2cea",
+  "target_date": "2026-12-30",
+  "source_file_name": "西门看看网每日新闻_2026-12-30.md",
+  "source_file_id": "1ujVsrqOh2SOL_E5XLb8l_1PL9vVRP7VWsJtzgoeXr0o",
+  "read_timestamp": "2026-12-30T05:50:15.294045+08:00",
+  "total_stories_found": 17,
+  "news_stories_count": 14,
+  "event_stories_count": 3,
+  "markdown_sha256": "4dab2cea2c5bf07f4bb9764c854ef34696719349f86fa0812a4aab9b1b3bce65",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "山打根太阳能电站完成百分之八十一",
+      "body": "Coastal Contracts 在山打根的首座太阳能电站已完成百分之八十一，装机容量 15 MW，目标在 2027 年 6 月底合约期限前提前投入商业运营，须取得购电方同意。购电方为 Sabah Electricity，项目签有 25 年购电协议。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Borneo Post"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 山打根太阳能电站完成百分之八十一",
+      "title_bm": "山打根太阳能电站完成百分之八十一",
+      "body_bm": "Coastal Contracts 在山打根的首座太阳能电站已完成百分之八十一，装机容量 15 MW，目标在 2027 年 6 月底合约期限前提前投入商业运营，须取得购电方同意。购电方为 Sabah Electricity，项目签有 25 年购电协议。"
+    },
+    {
+      "index": 2,
+      "title": "Kampung Sim Sim 多座桥梁需紧急检查",
+      "body": "Tanjong Papat 州议员 Alex Thien 指出，Kampung Sim Sim 多座桥梁出现下沉及人行道被淹情况，潮水反复冲击可能加剧结构问题，促请当局紧急检查。潮汐预报显示，2026-12-27 晚上 11:44 潮位可达 2.8 米。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. Kampung Sim Sim 多座桥梁需紧急检查",
+      "title_bm": "Kampung Sim Sim 多座桥梁需紧急检查",
+      "body_bm": "Tanjong Papat 州议员 Alex Thien 指出，Kampung Sim Sim 多座桥梁出现下沉及人行道被淹情况，潮水反复冲击可能加剧结构问题，促请当局紧急检查。潮汐预报显示，2026-12-27 晚上 11:44 潮位可达 2.8 米。"
+    },
+    {
+      "index": 3,
+      "title": "沙巴今年录得 105 宗性侵案",
+      "body": "沙巴今年录得 105 宗性侵案，受害者多为未成年少女。有关数据提醒家长与社区加强防范，案件详情与后续处理有待当局进一步公布。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 沙巴今年录得 105 宗性侵案",
+      "title_bm": "沙巴今年录得 105 宗性侵案",
+      "body_bm": "沙巴今年录得 105 宗性侵案，受害者多为未成年少女。有关数据提醒家长与社区加强防范，案件详情与后续处理有待当局进一步公布。"
+    },
+    {
+      "index": 4,
+      "title": "Kayu Madang 垃圾场大火逾八成已扑灭",
+      "body": "截至 2026-12-29，Kayu Madang 垃圾场受影响 8.90 公顷中，已有逾百分之八十四，即 7.49 公顷的火势被扑灭，灭火行动进入第 14 天。消拯局仍在处理剩余火点，暂未公布人员伤亡。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. Kayu Madang 垃圾场大火逾八成已扑灭",
+      "title_bm": "Kayu Madang 垃圾场大火逾八成已扑灭",
+      "body_bm": "截至 2026-12-29，Kayu Madang 垃圾场受影响 8.90 公顷中，已有逾百分之八十四，即 7.49 公顷的火势被扑灭，灭火行动进入第 14 天。消拯局仍在处理剩余火点，暂未公布人员伤亡。"
+    },
+    {
+      "index": 5,
+      "title": "沙巴 AMK 明年 1 月展开 Rise Again 巡回",
+      "body": "沙巴人民公正党青年团 AMK Sabah 将于 2027 年 1 月展开 Rise Again 巡回，首站 2027-01-09 在 Tawau，之后走访 Tenom、Putatan、Sepanggar、Kudat、Penampang，最后在 Kota Marudu 结束，旨在重新激活青年组织机器。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. 沙巴 AMK 明年 1 月展开 Rise Again 巡回",
+      "title_bm": "沙巴 AMK 明年 1 月展开 Rise Again 巡回",
+      "body_bm": "沙巴人民公正党青年团 AMK Sabah 将于 2027 年 1 月展开 Rise Again 巡回，首站 2027-01-09 在 Tawau，之后走访 Tenom、Putatan、Sepanggar、Kudat、Penampang，最后在 Kota Marudu 结束，旨在重新激活青年组织机器。"
+    },
+    {
+      "index": 6,
+      "title": "安华宣布小幅内阁改组",
+      "body": "首相 Anwar Ibrahim 于 2026-12-29 宣布小幅内阁改组，Fadillah Yusof 留任马来西亚唯一副首相。Zahid Hamidi 不再担任副首相，获献议出任部长职，是否接受有待确认。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 安华宣布小幅内阁改组",
+      "title_bm": "安华宣布小幅内阁改组",
+      "body_bm": "首相 Anwar Ibrahim 于 2026-12-29 宣布小幅内阁改组，Fadillah Yusof 留任马来西亚唯一副首相。Zahid Hamidi 不再担任副首相，获献议出任部长职，是否接受有待确认。"
+    },
+    {
+      "index": 7,
+      "title": "巫统最高理事会今日讨论内阁改组",
+      "body": "巫统已定于 2026-12-30 召开最高理事会会议，讨论对最新内阁改组的回应。这是安华两周内第二次内阁改组，政局走向有待会议结果。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. 巫统最高理事会今日讨论内阁改组",
+      "title_bm": "巫统最高理事会今日讨论内阁改组",
+      "body_bm": "巫统已定于 2026-12-30 召开最高理事会会议，讨论对最新内阁改组的回应。这是安华两周内第二次内阁改组，政局走向有待会议结果。"
+    },
+    {
+      "index": 8,
+      "title": "全国水灾灾民降至 5846 人",
+      "body": "截至 2026-12-29 晚上，全国四个州属水灾灾民降至 5846 人，早上为 6442 人。首相已指示 NADMA 及相关机构优先处理水灾救援，加快疏通沟渠与河流，降低进一步水灾风险。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 全国水灾灾民降至 5846 人",
+      "title_bm": "全国水灾灾民降至 5846 人",
+      "body_bm": "截至 2026-12-29 晚上，全国四个州属水灾灾民降至 5846 人，早上为 6442 人。首相已指示 NADMA 及相关机构优先处理水灾救援，加快疏通沟渠与河流，降低进一步水灾风险。"
+    },
+    {
+      "index": 9,
+      "title": "SARA RM100 须在 12 月 31 日前用完",
+      "body": "财政部副部长 Liew Chin Tong 提醒，SARA Bulanan 及 SARA Untuk Semua 剩余余额须在 2026-12-31 前用完，不可带入 2027 年。截至 2026-12-15，仍有约 130 万人未使用一次性 RM100 援助金。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Bernama"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. SARA RM100 须在 12 月 31 日前用完",
+      "title_bm": "SARA RM100 须在 12 月 31 日前用完",
+      "body_bm": "财政部副部长 Liew Chin Tong 提醒，SARA Bulanan 及 SARA Untuk Semua 剩余余额须在 2026-12-31 前用完，不可带入 2027 年。截至 2026-12-15，仍有约 130 万人未使用一次性 RM100 援助金。"
+    },
+    {
+      "index": 10,
+      "title": "汤杯改制或对马来西亚不利",
+      "body": "前国羽男双球员 Chan Chong Ming 警告，Thomas Cup 赛制改动将于 2028 年起实施，可能对马来西亚不利。马来西亚须提前调整阵容与战术，以适应新赛制。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 汤杯改制或对马来西亚不利",
+      "title_bm": "汤杯改制或对马来西亚不利",
+      "body_bm": "前国羽男双球员 Chan Chong Ming 警告，Thomas Cup 赛制改动将于 2028 年起实施，可能对马来西亚不利。马来西亚须提前调整阵容与战术，以适应新赛制。"
+    },
+    {
+      "index": 11,
+      "title": "Kien Keat 相信 Rexy 仍能培养冠军",
+      "body": "前国羽球员 Kien Keat 相信，Rexy 在新职位上仍能培养冠军。马来西亚羽球队 2026 年夺得 18 个世界巡回赛冠军，年轻男双 Aaron Tai 与 Yap Roy King 表现突出。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "The Star"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. Kien Keat 相信 Rexy 仍能培养冠军",
+      "title_bm": "Kien Keat 相信 Rexy 仍能培养冠军",
+      "body_bm": "前国羽球员 Kien Keat 相信，Rexy 在新职位上仍能培养冠军。马来西亚羽球队 2026 年夺得 18 个世界巡回赛冠军，年轻男双 Aaron Tai 与 Yap Roy King 表现突出。"
+    },
+    {
+      "index": 12,
+      "title": "Melaka 对 JDT 联赛延后",
+      "body": "原定 2026-12-30 晚上 9:00 举行的 Melaka 对 Johor Darul Ta'zim 超级联赛已延后。JDT 早前以 4 比 0 大胜 Selangor，重登超级联赛榜首。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "Sportradar"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. Melaka 对 JDT 联赛延后",
+      "title_bm": "Melaka 对 JDT 联赛延后",
+      "body_bm": "原定 2026-12-30 晚上 9:00 举行的 Melaka 对 Johor Darul Ta'zim 超级联赛已延后。JDT 早前以 4 比 0 大胜 Selangor，重登超级联赛榜首。"
+    },
+    {
+      "index": 13,
+      "title": "联合国安理会就古巴遇袭召开紧急会议",
+      "body": "联合国安理会已就美国对古巴的军事打击召开紧急会议。古巴已与美国断交，联合国秘书长谴责有关袭击违反国际法。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "综合外电"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 联合国安理会就古巴遇袭召开紧急会议",
+      "title_bm": "联合国安理会就古巴遇袭召开紧急会议",
+      "body_bm": "联合国安理会已就美国对古巴的军事打击召开紧急会议。古巴已与美国断交，联合国秘书长谴责有关袭击违反国际法。"
+    },
+    {
+      "index": 14,
+      "title": "加沙死亡人数达 75000 人",
+      "body": "加沙卫生部通报，以哈战争中巴勒斯坦死亡人数已达 75000 人。有关数字为当地卫生部门统计，国际社会持续关注停火与人道援助进展。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "综合外电"
+      ],
+      "source_urls": [],
+      "date": "2026-12-30",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 加沙死亡人数达 75000 人",
+      "title_bm": "加沙死亡人数达 75000 人",
+      "body_bm": "加沙卫生部通报，以哈战争中巴勒斯坦死亡人数已达 75000 人。有关数字为当地卫生部门统计，国际社会持续关注停火与人道援助进展。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Ormond Midnight Sky Countdown",
+      "body": "跨年倒数活动，包括节日晚宴与倒数庆祝。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Ormond Hotel Sandakan 【活动目的与亮点】迎接 2027 年，现场有 3 Celebrations, 1 Spectacular Countdown 节日安排，适合与家人朋友一起倒数。 【参与与咨询方式】RM100 nett，详情请留意 Ormond Hotel Sandakan 官方专页。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "暂未公布",
+        "location": "Ormond Hotel Sandakan",
+        "organizer": "Ormond Hotel Sandakan 【活动目的与亮点】迎接 2027 年，现场有 3 Celebrations, 1 Spectacular Countdown 节日安排，适合与家人朋友一起倒数。 【参与与咨询方式】RM100 nett，详情请留意 Ormond Hotel Sandakan 官方专页。",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Ormond Midnight Sky Countdown",
+      "title_bm": "Ormond Midnight Sky Countdown",
+      "body_bm": "跨年倒数活动，包括节日晚宴与倒数庆祝。"
+    },
+    {
+      "index": 16,
+      "title": "KOPI WALK 2027 - SANDAKAN",
+      "body": "5km Fun Walk 健走活动。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Pulse Events Enterprise 【活动目的与亮点】推广健康生活与咖啡文化，适合各年龄层参与，沿途体验山打根社区氛围。 【参与与咨询方式】需提前报名，报名截止 2026-12-31，详情请留意主办单位官方专页。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-10",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 6:00",
+        "location": "暂未公布",
+        "organizer": "Pulse Events Enterprise 【活动目的与亮点】推广健康生活与咖啡文化，适合各年龄层参与，沿途体验山打根社区氛围。 【参与与咨询方式】需提前报名，报名截止 2026-12-31，详情请留意主办单位官方专页。",
+        "tel": "",
+        "end_date": "2027-01-10",
+        "raw_date_str": "2027-01-10"
+      },
+      "raw_header": "### KOPI WALK 2027 - SANDAKAN",
+      "title_bm": "KOPI WALK 2027 - SANDAKAN",
+      "body_bm": "5km Fun Walk 健走活动。"
+    },
+    {
+      "index": 17,
+      "title": "年山打根区中华杯挥春比赛",
+      "body": "挥春比赛，迎接农历新年。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】推广中华书法与挥春文化，让学生与社区在新年前夕感受节日气氛。 【参与与咨询方式】报名详情暂未公布。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-23",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 8:20 报到，9:00 开赛",
+        "location": "山打根中华中学学生活动中心",
+        "organizer": "暂未公布 【活动目的与亮点】推广中华书法与挥春文化，让学生与社区在新年前夕感受节日气氛。 【参与与咨询方式】报名详情暂未公布。",
+        "tel": "",
+        "end_date": "2027-01-23",
+        "raw_date_str": "2027-01-23"
+      },
+      "raw_header": "### 年山打根区中华杯挥春比赛",
+      "title_bm": "年山打根区中华杯挥春比赛",
+      "body_bm": "挥春比赛，迎接农历新年。"
+    }
+  ]
+}
