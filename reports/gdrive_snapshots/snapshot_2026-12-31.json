@@ -1,0 +1,325 @@
+{
+  "snapshot_id": "gdrive_snap_2026-12-31_16c517eb",
+  "target_date": "2026-12-31",
+  "source_file_name": "西门看看网每日新闻_2026-12-31.md",
+  "source_file_id": "1KW2CKmsfTtAxFNHfaEE1xV3NkXxDaXsH5Qv5SB7sUas",
+  "read_timestamp": "2026-12-31T07:44:45.557095+08:00",
+  "total_stories_found": 17,
+  "news_stories_count": 14,
+  "event_stories_count": 3,
+  "markdown_sha256": "16c517eb3d57ee5e7219eda79611d974e21c4b16841fb51f9016101112e108b2",
+  "news_stories": [
+    {
+      "index": 1,
+      "title": "马来熊宝宝 Lumaku 获逾 RM7,000 领养赞助",
+      "body": "一岁婆罗洲马来熊宝宝 Lumaku 通过 My Bear Adoption 计划获得逾 RM7,000 赞助，用于在 Bornean Sun Bear Conservation Centre 的医疗用品与照顾开销。Lumaku 由 Sabah Wildlife Department 救起，目前仍在隔离，之后将转入第二个熊舍，并逐步适应森林围场。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 1. 马来熊宝宝 Lumaku 获逾 RM7,000 领养赞助",
+      "title_bm": "马来熊宝宝 Lumaku 获逾 RM7,000 领养赞助",
+      "body_bm": "一岁婆罗洲马来熊宝宝 Lumaku 通过 My Bear Adoption 计划获得逾 RM7,000 赞助，用于在 Bornean Sun Bear Conservation Centre 的医疗用品与照顾开销。Lumaku 由 Sabah Wildlife Department 救起，目前仍在隔离，之后将转入第二个熊舍，并逐步适应森林围场。"
+    },
+    {
+      "index": 2,
+      "title": "水上村妇女将获扩大癌症筛查服务",
+      "body": "山打根水上村与岛屿社区妇女将通过 National Population and Family Development Board 的流动探访，获得扩大癌症筛查服务。服务包括 HPV DNA 子宫颈癌检测与临床乳房检查，需要进一步评估的妇女将转介至 panel 乳房 X 光中心。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Daily Express"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 2. 水上村妇女将获扩大癌症筛查服务",
+      "title_bm": "水上村妇女将获扩大癌症筛查服务",
+      "body_bm": "山打根水上村与岛屿社区妇女将通过 National Population and Family Development Board 的流动探访，获得扩大癌症筛查服务。服务包括 HPV DNA 子宫颈癌检测与临床乳房检查，需要进一步评估的妇女将转介至 panel 乳房 X 光中心。"
+    },
+    {
+      "index": 3,
+      "title": "沙巴水灾 474 人仍在四间疏散中心",
+      "body": "截至 12 月 30 日早上，沙巴仍有 474 人来自 144 个家庭，安置在 Penampang、Putatan、Tuaran 及 Tamparuli 的四间临时疏散中心，较前一晚的 481 人略减。Penampang 文化中心疏散人数仍是全州最多。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Sabah State Disaster Management Committee"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 3. 沙巴水灾 474 人仍在四间疏散中心",
+      "title_bm": "沙巴水灾 474 人仍在四间疏散中心",
+      "body_bm": "截至 12 月 30 日早上，沙巴仍有 474 人来自 144 个家庭，安置在 Penampang、Putatan、Tuaran 及 Tamparuli 的四间临时疏散中心，较前一晚的 481 人略减。Penampang 文化中心疏散人数仍是全州最多。"
+    },
+    {
+      "index": 4,
+      "title": "沙巴车祸一男童死亡",
+      "body": "12 月 29 日傍晚，Jalan Kimanis-Keningau 发生三车相撞车祸，一名乘坐在 Toyota Hilux 的男童死亡。车祸涉及一辆 SUV 及一辆摩托车，详情仍待警方调查。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 4. 沙巴车祸一男童死亡",
+      "title_bm": "沙巴车祸一男童死亡",
+      "body_bm": "12 月 29 日傍晚，Jalan Kimanis-Keningau 发生三车相撞车祸，一名乘坐在 Toyota Hilux 的男童死亡。车祸涉及一辆 SUV 及一辆摩托车，详情仍待警方调查。"
+    },
+    {
+      "index": 5,
+      "title": "DBKK 柜台与线上缴付今日下午 1 点停止",
+      "body": "DBKK eServices、GoDBKK、SabahPay 及 PBTPay 线上缴付，以及四个缴付柜台，今日 12 月 31 日下午 1 点起停止服务，配合除夕安排。民众受促提前处理缴付事宜。",
+      "category": "sabah",
+      "geo_scope": "sandakan",
+      "sources": [
+        "DBKK"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 5. DBKK 柜台与线上缴付今日下午 1 点停止",
+      "title_bm": "DBKK 柜台与线上缴付今日下午 1 点停止",
+      "body_bm": "DBKK eServices、GoDBKK、SabahPay 及 PBTPay 线上缴付，以及四个缴付柜台，今日 12 月 31 日下午 1 点起停止服务，配合除夕安排。民众受促提前处理缴付事宜。"
+    },
+    {
+      "index": 6,
+      "title": "巫统内阁去留今日截止，最终决定留待 1 月 9 日",
+      "body": "首相 Anwar Ibrahim 给巫统部长至今日 12 月 31 日，确认是否留任联邦政府，否则可能被撤换。巫统维持立场，指小幅内阁改组违背国家元首维持现状谕令的精神，最终决定留待 1 月 9 日特别大会。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 6. 巫统内阁去留今日截止，最终决定留待 1 月 9 日",
+      "title_bm": "巫统内阁去留今日截止，最终决定留待 1 月 9 日",
+      "body_bm": "首相 Anwar Ibrahim 给巫统部长至今日 12 月 31 日，确认是否留任联邦政府，否则可能被撤换。巫统维持立场，指小幅内阁改组违背国家元首维持现状谕令的精神，最终决定留待 1 月 9 日特别大会。"
+    },
+    {
+      "index": 7,
+      "title": "SARA 余额今晚午夜到期，约 RM200 million 尚未使用",
+      "body": "未使用的 Sumbangan Asas Rahmah 余额须在今日 12 月 31 日午夜前用完，逾期将被没收并归还政府重新分配。截至 12 月中，全国仍有约 RM200 million 未用余额留在 MyKad 内。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Rakyat Post"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 7. SARA 余额今晚午夜到期，约 RM200 million 尚未使用",
+      "title_bm": "SARA 余额今晚午夜到期，约 RM200 million 尚未使用",
+      "body_bm": "未使用的 Sumbangan Asas Rahmah 余额须在今日 12 月 31 日午夜前用完，逾期将被没收并归还政府重新分配。截至 12 月中，全国仍有约 RM200 million 未用余额留在 MyKad 内。"
+    },
+    {
+      "index": 8,
+      "title": "吉隆坡跨年夜 18 地点今晚 10 点起封路改道",
+      "body": "吉隆坡警方宣布，配合跨年夜庆祝，首都 18 个地点今晚 10 点起实施封路与改道，包括 Jalan Tun Razak、Jalan Bukit Bintang、Jalan Ampang 及 Jalan Parlimen。部分 Rapid KL 列车将延长服务至凌晨 2 点。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "Malay Mail"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 8. 吉隆坡跨年夜 18 地点今晚 10 点起封路改道",
+      "title_bm": "吉隆坡跨年夜 18 地点今晚 10 点起封路改道",
+      "body_bm": "吉隆坡警方宣布，配合跨年夜庆祝，首都 18 个地点今晚 10 点起实施封路与改道，包括 Jalan Tun Razak、Jalan Bukit Bintang、Jalan Ampang 及 Jalan Parlimen。部分 Rapid KL 列车将延长服务至凌晨 2 点。"
+    },
+    {
+      "index": 9,
+      "title": "四州水灾灾民降至 3,608 人",
+      "body": "截至 12 月 30 日傍晚，Terengganu、Pahang、Johor 及 Perak 仍在临时疏散中心的水灾灾民降至 3,608 人，较早上 4,027 人减少。MetMalaysia 已在 12 月 30 日午夜结束连续降雨警报。",
+      "category": "national",
+      "geo_scope": "national",
+      "sources": [
+        "The Malaysian Reserve"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 9. 四州水灾灾民降至 3,608 人",
+      "title_bm": "四州水灾灾民降至 3,608 人",
+      "body_bm": "截至 12 月 30 日傍晚，Terengganu、Pahang、Johor 及 Perak 仍在临时疏散中心的水灾灾民降至 3,608 人，较早上 4,027 人减少。MetMalaysia 已在 12 月 30 日午夜结束连续降雨警报。"
+    },
+    {
+      "index": 10,
+      "title": "大马羽球 2026 年夺 18 冠，逆境中仍有亮点",
+      "body": "马来西亚羽球队在 2026 年共夺得 18 个冠军，尽管场外经历不少波折与争议。年轻双打组合 Aaron Tai 与 Yap Roy King 表现突出，被视为新一代领军人物。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "The Star"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 10. 大马羽球 2026 年夺 18 冠，逆境中仍有亮点",
+      "title_bm": "大马羽球 2026 年夺 18 冠，逆境中仍有亮点",
+      "body_bm": "马来西亚羽球队在 2026 年共夺得 18 个冠军，尽管场外经历不少波折与争议。年轻双打组合 Aaron Tai 与 Yap Roy King 表现突出，被视为新一代领军人物。"
+    },
+    {
+      "index": 11,
+      "title": "羽球混合团体赛大马派二线阵容出战青岛",
+      "body": "马来西亚将派二线阵容参加 1 月 12 日至 17 日在青岛举行的亚洲混合团体锦标赛，主力球员留力备战马来西亚公开赛。Aaron Tai 与 Yap Roy King、Low Zi Yu 与 Noraqilah Maisarah Ramdan 将领衔出战。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 11. 羽球混合团体赛大马派二线阵容出战青岛",
+      "title_bm": "羽球混合团体赛大马派二线阵容出战青岛",
+      "body_bm": "马来西亚将派二线阵容参加 1 月 12 日至 17 日在青岛举行的亚洲混合团体锦标赛，主力球员留力备战马来西亚公开赛。Aaron Tai 与 Yap Roy King、Low Zi Yu 与 Noraqilah Maisarah Ramdan 将领衔出战。"
+    },
+    {
+      "index": 12,
+      "title": "超级联赛 Kuching City 0 比 0 战平 Penang",
+      "body": "Kuching City 在超级联赛主场被 Penang 以 0 比 0 逼平，未能以胜利结束 2026 年。Penang 结束三连败，全场多次化解主队攻势。",
+      "category": "sports",
+      "geo_scope": "national",
+      "sources": [
+        "New Straits Times"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 12. 超级联赛 Kuching City 0 比 0 战平 Penang",
+      "title_bm": "超级联赛 Kuching City 0 比 0 战平 Penang",
+      "body_bm": "Kuching City 在超级联赛主场被 Penang 以 0 比 0 逼平，未能以胜利结束 2026 年。Penang 结束三连败，全场多次化解主队攻势。"
+    },
+    {
+      "index": 13,
+      "title": "新年回程车流料 1 月 2 日至 3 日增加",
+      "body": "PLUS Malaysia 预计，返回 Klang Valley 的车流将在 2027 年 1 月 2 日星期六及 1 月 3 日星期日增加，高峰日全网车流量可达每日 210 万辆，高于平日约 190 万辆。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "PLUS Malaysia"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 13. 新年回程车流料 1 月 2 日至 3 日增加",
+      "title_bm": "新年回程车流料 1 月 2 日至 3 日增加",
+      "body_bm": "PLUS Malaysia 预计，返回 Klang Valley 的车流将在 2027 年 1 月 2 日星期六及 1 月 3 日星期日增加，高峰日全网车流量可达每日 210 万辆，高于平日约 190 万辆。"
+    },
+    {
+      "index": 14,
+      "title": "新年假期新马关卡车流拥堵",
+      "body": "新加坡移民与关卡局指出，12 月 30 日傍晚 Tuas Checkpoint 离境车流拥堵，车龙延伸至第二通道大桥。当局早前已提醒，12 月 24 日至 1 月 4 日圣诞与新年假期，两座陆路关卡料出现严重拥堵。",
+      "category": "general",
+      "geo_scope": "sabah",
+      "sources": [
+        "Immigration and Checkpoints Authority"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": false,
+      "event_metadata": null,
+      "raw_header": "### 14. 新年假期新马关卡车流拥堵",
+      "title_bm": "新年假期新马关卡车流拥堵",
+      "body_bm": "新加坡移民与关卡局指出，12 月 30 日傍晚 Tuas Checkpoint 离境车流拥堵，车龙延伸至第二通道大桥。当局早前已提醒，12 月 24 日至 1 月 4 日圣诞与新年假期，两座陆路关卡料出现严重拥堵。"
+    }
+  ],
+  "event_stories": [
+    {
+      "index": 15,
+      "title": "Ormond Midnight Sky Countdown",
+      "body": "跨年倒数晚宴与倒数庆祝，今晚举行。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "Ormond Hotel Sandakan 【活动目的与亮点】以 3 Celebrations, 1 Spectacular Countdown 为主题，集合节日晚宴与跨年倒数，让市民与游客在山打根迎接 2027 年。 【参与与咨询方式】RM100 nett，详情请留意 Ormond Hotel Sandakan 官方专页。"
+      ],
+      "source_urls": [],
+      "date": "2026-12-31",
+      "is_event": true,
+      "event_metadata": {
+        "time": "暂未公布",
+        "location": "Ormond Hotel Sandakan，山打根",
+        "organizer": "Ormond Hotel Sandakan 【活动目的与亮点】以 3 Celebrations, 1 Spectacular Countdown 为主题，集合节日晚宴与跨年倒数，让市民与游客在山打根迎接 2027 年。 【参与与咨询方式】RM100 nett，详情请留意 Ormond Hotel Sandakan 官方专页。",
+        "tel": "",
+        "end_date": "2026-12-31",
+        "raw_date_str": "2026-12-31"
+      },
+      "raw_header": "### Ormond Midnight Sky Countdown",
+      "title_bm": "Ormond Midnight Sky Countdown",
+      "body_bm": "跨年倒数晚宴与倒数庆祝，今晚举行。"
+    },
+    {
+      "index": 16,
+      "title": "KOPI WALK 2027 - SANDAKAN",
+      "body": "5km Fun Walk 健走活动。",
+      "category": "event",
+      "geo_scope": "sabah",
+      "sources": [
+        "Pulse Events Enterprise 【活动目的与亮点】以咖啡与健走结合社区活动，鼓励市民以健康方式迎接新一年，适合一家大小参与。 【参与与咨询方式】需提前报名，报名截止 2026-12-31，详情请留意主办单位官方专页。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-10",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 6:00",
+        "location": "暂未公布",
+        "organizer": "Pulse Events Enterprise 【活动目的与亮点】以咖啡与健走结合社区活动，鼓励市民以健康方式迎接新一年，适合一家大小参与。 【参与与咨询方式】需提前报名，报名截止 2026-12-31，详情请留意主办单位官方专页。",
+        "tel": "",
+        "end_date": "2027-01-10",
+        "raw_date_str": "2027-01-10"
+      },
+      "raw_header": "### KOPI WALK 2027 - SANDAKAN",
+      "title_bm": "KOPI WALK 2027 - SANDAKAN",
+      "body_bm": "5km Fun Walk 健走活动。"
+    },
+    {
+      "index": 17,
+      "title": "年山打根区中华杯挥春比赛",
+      "body": "挥春比赛。",
+      "category": "event",
+      "geo_scope": "sandakan",
+      "sources": [
+        "暂未公布 【活动目的与亮点】配合农历新年，以挥春比赛推广中华书法文化，让学生与书法爱好者同场交流。 【参与与咨询方式】主办单位与报名详情暂未公布。"
+      ],
+      "source_urls": [],
+      "date": "2027-01-23",
+      "is_event": true,
+      "event_metadata": {
+        "time": "早上 8:20 报到，9:00 开赛",
+        "location": "山打根中华中学学生活动中心",
+        "organizer": "暂未公布 【活动目的与亮点】配合农历新年，以挥春比赛推广中华书法文化，让学生与书法爱好者同场交流。 【参与与咨询方式】主办单位与报名详情暂未公布。",
+        "tel": "",
+        "end_date": "2027-01-23",
+        "raw_date_str": "2027-01-23"
+      },
+      "raw_header": "### 年山打根区中华杯挥春比赛",
+      "title_bm": "年山打根区中华杯挥春比赛",
+      "body_bm": "挥春比赛。"
+    }
+  ]
+}
