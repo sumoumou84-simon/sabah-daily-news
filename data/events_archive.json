@@ -1,6 +1,28 @@
 [
   {
     "id": 1,
+    "month": "12",
+    "day": "31",
+    "full_date": "2026-12-31",
+    "end_date": "2027-01-03",
+    "name": "HARBOUR POP UP 2027",
+    "nameBM": "HARBOUR POP UP 2027",
+    "time": "暂未公布",
+    "timeBM": "暂未公布",
+    "location": "Harbour Mall Sandakan 地面层 Concourse",
+    "category": "社区活动",
+    "categoryBM": "社区活动",
+    "badgeColor": "bg-[#14532d] text-[#86efac]",
+    "desc": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。",
+    "descBM": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。",
+    "tel": "",
+    "source": "暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页",
+    "sourceBM": "暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页",
+    "countdown_days": 0,
+    "first_seen_date": "2027-01-02"
+  },
+  {
+    "id": 2,
     "month": "01",
     "day": "10",
     "full_date": "2027-01-10",
@@ -18,11 +40,11 @@
     "tel": "",
     "source": "Pulse Events Enterprise 【活动目的与亮点】推广健康生活与咖啡文化，集合社区民众一起健走交流。参加者可在 2027 年 1 月 9 日上午 11 点至下午 5 点，在 Taman Tun Abdul Razak 领取活动装备。 【参与与咨询方式】需提前报名，报名已截止，详情请留意 Pulse Events Enterprise 官方公布。",
     "sourceBM": "Pulse Events Enterprise 【活动目的与亮点】推广健康生活与咖啡文化，集合社区民众一起健走交流。参加者可在 2027 年 1 月 9 日上午 11 点至下午 5 点，在 Taman Tun Abdul Razak 领取活动装备。 【参与与咨询方式】需提前报名，报名已截止，详情请留意 Pulse Events Enterprise 官方公布。",
-    "countdown_days": 9,
+    "countdown_days": 8,
     "first_seen_date": "2026-12-21"
   },
   {
-    "id": 2,
+    "id": 3,
     "month": "01",
     "day": "23",
     "full_date": "2027-01-23",
@@ -40,7 +62,7 @@
     "tel": "",
     "source": "暂未公布 【活动目的与亮点】通过挥春比赛推广书法与农历新年文化，让学生与社区民众参与新春活动。 【参与与咨询方式】暂未公布",
     "sourceBM": "暂未公布 【活动目的与亮点】通过挥春比赛推广书法与农历新年文化，让学生与社区民众参与新春活动。 【参与与咨询方式】暂未公布",
-    "countdown_days": 22,
+    "countdown_days": 21,
     "first_seen_date": "2026-12-24"
   }
 ]
