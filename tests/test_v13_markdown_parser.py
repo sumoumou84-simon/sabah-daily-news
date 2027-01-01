@@ -259,5 +259,57 @@ class TestVersion13MarkdownParser(unittest.TestCase):
         # BM title should preserve original
         self.assertEqual(out[1]["titleBM"], "Five seriously injured after tour bus crashes in Sabah")
 
+    def test_title_leading_year_and_number_preservation(self):
+        """Verify leading years/numbers (e.g. 2027 年, 16 岁, 3.5 亿) are preserved while list indices are stripped."""
+        from pipeline.gdrive_reader import strip_title_brackets
+
+        cases = [
+            ("[2027 年多项新措施今日生效]", "2027 年多项新措施今日生效"),
+            ("2027 年多项新措施今日生效", "2027 年多项新措施今日生效"),
+            ("2027年山打根区中华杯挥春比赛", "2027年山打根区中华杯挥春比赛"),
+            ("16 岁以下今日起不得开设新社交媒体账号", "16 岁以下今日起不得开设新社交媒体账号"),
+            ("3.5 亿令吉拨款修复沙巴基建", "3.5 亿令吉拨款修复沙巴基建"),
+            ("10:30 举行开幕仪式", "10:30 举行开幕仪式"),
+            ("### 6. 2027 年多项新措施今日生效", "2027 年多项新措施今日生效"),
+            ("[1][2027 年多项新措施今日生效]", "2027 年多项新措施今日生效"),
+            ("6、2027 年多项新措施今日生效", "2027 年多项新措施今日生效"),
+            ("2026/27 赛季足总杯决赛", "2026/27 赛季足总杯决赛"),
+        ]
+        for raw, expected in cases:
+            self.assertEqual(strip_title_brackets(raw), expected, f"Failed for input: {raw!r}")
+
+        raw_gdoc_2027 = (
+            "\ufeff西门看看网每日新闻_2027-01-01\r\n"
+            "第一部分 民生通告\r\n"
+            "本期未收到山打根新的官方民生通告，留空。\r\n"
+            "第二部分 重点新闻\r\n"
+            "[全国][1][2027 年多项新措施今日生效]\r\n"
+            "【正文】多项 2027 年财政预算案措施从 2027 年 1 月 1 日起生效。 【来源】Bernama 【状态】已确认\r\n"
+            "[全国] 2027 年财政预算案重点落地\r\n"
+            "【正文】多项税务减免及民生补贴从今日起正式落实。 【来源】Bernama 【状态】已确认\r\n"
+            "[沙巴山打根][3][沙巴基建拨款包括山打根五处山坡修复]\r\n"
+            "【正文】沙巴获得 RM1.825 billion 基本基建拨款。 【来源】TV Sabah 【状态】已确认\r\n"
+            "[综合][1][全国倒数迎接 2027 年与 Visit Malaysia 2027]\r\n"
+            "【正文】全国各地以烟花与灯光秀迎接 2027 年。 【来源】New Malaysia Times 【状态】已确认\r\n"
+            "第三部分 未来活动通告\r\n"
+            "活动 1\r\n"
+            "【活动名称】2027 年山打根区中华杯挥春比赛 【活动日期】2027-01-23 【活动时间】8:20 AM 报到 【活动地点】山打根中华中学学生活动中心 【活动内容】挥春比赛，迎接农历新年。 【主办单位】山打根中华中学 【状态】待核实\r\n"
+        )
+        stories = self.reader.parse_markdown(raw_gdoc_2027, "2027-01-01")
+        news = [s for s in stories if not s.is_event]
+        events = [s for s in stories if s.is_event]
+
+        self.assertEqual(len(news), 4)
+        self.assertEqual(news[0].title, "2027 年多项新措施今日生效")
+        self.assertEqual(news[1].title, "2027 年财政预算案重点落地")
+        self.assertEqual(news[2].title, "沙巴基建拨款包括山打根五处山坡修复")
+        self.assertEqual(news[3].title, "全国倒数迎接 2027 年与 Visit Malaysia 2027")
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0].title, "2027 年山打根区中华杯挥春比赛")
+
+        headlines, web_events = self.reader.convert_stories_to_direct_output(stories, "2027-01-01")
+        self.assertEqual(headlines[0]["title"], "2027 年多项新措施今日生效")
+        self.assertEqual(web_events[0]["name"], "2027 年山打根区中华杯挥春比赛")
+
 if __name__ == "__main__":
     unittest.main()

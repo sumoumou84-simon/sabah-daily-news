@@ -430,5 +430,82 @@ class TestGDriveMarkdownPipeline(unittest.TestCase):
         self.assertIn("descBM", first_e)
         self.assertIn("countdown_days", first_e)
 
+    # =========================================================================
+    # Test 15: Idempotent skip when same-day Drive doc is unchanged
+    # =========================================================================
+    def test_15_idempotent_skip_when_drive_unchanged(self):
+        """Test 15: Verify unchanged same-day Drive doc skips redundant rebuild & snapshot overwrite."""
+        base_snap = GDriveInputSnapshot(
+            snapshot_id="gdrive_snap_2027-01-01_11111111",
+            target_date="2027-01-01",
+            source_file_name="西门看看网每日新闻_2027-01-01.md",
+            source_file_id="file_abc",
+            read_timestamp="2027-01-01T09:57:00+08:00",
+            total_stories_found=14,
+            news_stories_count=14,
+            event_stories_count=0,
+            markdown_sha256="a" * 64,
+            source_modified_time="2026-12-31T19:00:56.492Z",
+        )
+        prev_dict = {
+            "target_date": "2027-01-01",
+            "source_file_id": "file_abc",
+            "markdown_sha256": "a" * 64,
+            "source_modified_time": "2026-12-31T19:00:56.492Z",
+        }
+        self.assertTrue(GDriveMarkdownReader.is_snapshot_unchanged(prev_dict, base_snap))
+
+        # Backwards compatibility: legacy snapshot without source_modified_time still matches by date+id+hash
+        legacy_dict = {
+            "target_date": "2027-01-01",
+            "source_file_id": "file_abc",
+            "markdown_sha256": "a" * 64,
+        }
+        self.assertTrue(GDriveMarkdownReader.is_snapshot_unchanged(legacy_dict, base_snap))
+
+        # Content hash change triggers rebuild
+        changed_hash = dict(prev_dict, markdown_sha256="b" * 64)
+        self.assertFalse(GDriveMarkdownReader.is_snapshot_unchanged(changed_hash, base_snap))
+
+        # Modified time change triggers rebuild
+        changed_mod = dict(prev_dict, source_modified_time="2027-01-01T01:00:00.000Z")
+        self.assertFalse(GDriveMarkdownReader.is_snapshot_unchanged(changed_mod, base_snap))
+
+        # End-to-end run_pipeline() short-circuit check
+        temp_news = os.path.join(self.test_dir.name, "news_data.json")
+        temp_index = os.path.join(self.test_dir.name, "index.html")
+        with open(temp_news, "w", encoding="utf-8") as f:
+            json.dump({"date": "2027-01-01", "headlines": [{"id": f"h{i}"} for i in range(12)]}, f)
+        with open(temp_index, "w", encoding="utf-8") as f:
+            f.write("<html>ok</html>")
+
+        fixed_now = datetime(2027, 1, 1, 9, 57, 40, tzinfo=MYT)
+        with patch.object(agent_reach_editor, "get_myt_now", return_value=fixed_now), \
+             patch.object(agent_reach_editor, "NEWS_DATA_FILE", temp_news), \
+             patch.object(agent_reach_editor, "INDEX_HTML_FILE", temp_index), \
+             patch.object(GDriveMarkdownReader, "load_existing_snapshot", return_value=prev_dict), \
+             patch.object(GDriveMarkdownReader, "fetch_and_parse_today", return_value=(base_snap, "# dummy")), \
+             patch.object(GDriveMarkdownReader, "save_snapshot") as mock_save, \
+             patch.dict(os.environ, {"FORCE_REBUILD": "false"}):
+            ok = agent_reach_editor.run_pipeline()
+            self.assertTrue(ok)
+            mock_save.assert_not_called()
+
+    # =========================================================================
+    # Test 16: Workflow YAML hygiene (concurrency, Node 24 actions, skip empty commit)
+    # =========================================================================
+    def test_16_morning_publish_workflow_hygiene(self):
+        """Test 16: Verify morning_publish.yml has valid concurrency, Node 24 actions, and skips empty commits."""
+        wf_path = os.path.join(self.base_dir, ".github", "workflows", "morning_publish.yml")
+        with open(wf_path, "r", encoding="utf-8") as f:
+            wf_code = f.read()
+
+        self.assertIn("cancel-in-progress: false", wf_code)
+        self.assertNotIn("queue: max", wf_code)
+        self.assertIn("actions/checkout@v7", wf_code)
+        self.assertIn("actions/setup-python@v7", wf_code)
+        self.assertIn("git diff --cached --quiet", wf_code)
+        self.assertIn("FORCE_REBUILD", wf_code)
+
 if __name__ == "__main__":
     unittest.main()
