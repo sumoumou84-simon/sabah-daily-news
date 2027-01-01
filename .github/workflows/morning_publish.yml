@@ -2,12 +2,18 @@ name: 每日西门日报全自动采编推送
 
 on:
   schedule:
-    - cron: '30 21 * * *'  # 05:30 AM MYT (UTC+8) - 顺延执行避开凌晨排队并预留充裕生成时间
-  workflow_dispatch: # 保留 GitHub 网页上一键手动立即运行按钮
+    - cron: '30 21 * * *'  # 05:30 AM MYT (UTC+8) - 作为兜底定时任务；若同日源文档无变化将自动跳过提交
+  workflow_dispatch: # 保留 GitHub 网页与外部触发器一键运行入口
+    inputs:
+      force_rebuild:
+        description: '即使今日 Google Drive 源文档未更新，也强制重新生成并提交'
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: sabah-news-publishing-lock
-  queue: max
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -17,7 +23,7 @@ jobs:
 
     steps:
       - name: 检出仓库代码
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 配置 Git 提交身份
         run: |
@@ -25,7 +31,7 @@ jobs:
           git config --global user.email "sumoumou84@gmail.com"
 
       - name: 配置 Python 环境
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
@@ -44,6 +50,7 @@ jobs:
           GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
           GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
           GDRIVE_SERVICE_ACCOUNT_KEY: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_KEY }}
+          FORCE_REBUILD: ${{ github.event.inputs.force_rebuild || 'false' }}
         run: |
           python agent_reach_editor.py
 
@@ -56,6 +63,10 @@ jobs:
           git config --global user.name "Simon Kankan Bot"
           git config --global user.email "sumoumou84@gmail.com"
           git add index.html news_data.json archive_history.json config/ collectors/ pipeline/ reports/ data/ assets/covers/ assets/bg_pool/ || true
-          git commit -m "chore: [Auto] 自动同步西门看看网每日晨报 [skip ci]" || echo "今日无变动"
+          if git diff --cached --quiet; then
+            echo "⏭️ 今日无实质内容变动，跳过提交与 GitHub Pages 重复构建"
+            exit 0
+          fi
+          git commit -m "chore: [Auto] 自动同步西门看看网每日晨报 [skip ci]"
           git pull --rebase origin main || true
           git push

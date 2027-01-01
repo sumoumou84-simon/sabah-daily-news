@@ -57,12 +57,41 @@ SPORTS_CATEGORY_KEYWORDS = [
 ]
 
 
+_LEADING_LIST_INDEX_RE = re.compile(
+    r'^(?:'
+    r'\[\d{1,2}\]|【\d{1,2}】|\(\d{1,2}\)|（\d{1,2}）|'
+    r'\d{1,2}(?:[\.\、\:：](?!\d)|[\)）]|\s+-\s+)'
+    r')\s*'
+)
+
+_CATEGORY_NAMES_PATTERN = r'(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合)'
+_EXPLICIT_INDEX_PATTERN = r'(?:\[\d{1,2}\]|【\d{1,2}】|\d{1,2}(?:[\.\、\:：](?!\d)|[\)）]))'
+_CATEGORY_PREFIX_RE = re.compile(
+    rf'^(?:'
+    rf'(?:\[{_CATEGORY_NAMES_PATTERN}\]|【{_CATEGORY_NAMES_PATTERN}】)\s*(?:{_EXPLICIT_INDEX_PATTERN})?|'
+    rf'{_CATEGORY_NAMES_PATTERN}\s*{_EXPLICIT_INDEX_PATTERN}'
+    rf')[\.\、\:：\s\-]*(.+)$'
+)
+
+
+def strip_leading_heading_prefix(text: str) -> str:
+    """剥离 Markdown 标题符号与显式列表序号前缀，但保留标题开头的年份/数量数字（如 2027 年、16 岁、3.5 亿）"""
+    t = (text or "").strip()
+    for _ in range(3):
+        prev = t
+        t = re.sub(r'^[#\s\-\*•]+', '', t).strip()
+        t = _LEADING_LIST_INDEX_RE.sub('', t).strip()
+        if t == prev:
+            break
+    return t
+
+
 def strip_title_brackets(title: str) -> str:
-    """剥离新闻标题首尾的方括号、中文括号、书名号及多余序号前缀"""
+    """剥离新闻标题首尾的方括号、中文括号、书名号及多余序号前缀，同时保留标题开头的年份/数字"""
     t = (title or "").strip()
     for _ in range(5):
-        t = re.sub(r'^(?:\[\d+\]|【\d+】|\(\d+\)|（\d+）|\d+[\.\、\:\s\-])\s*', '', t).strip()
-        t = re.sub(r'^[#\s\d\.\、\-\*]+', '', t).strip()
+        prev = t
+        t = strip_leading_heading_prefix(t)
         if (t.startswith("[") and t.endswith("]")) or \
            (t.startswith("【") and t.endswith("】")) or \
            (t.startswith("(") and t.endswith(")")) or \
@@ -71,6 +100,8 @@ def strip_title_brackets(title: str) -> str:
             t = t[1:-1].strip()
         t = re.sub(r'^[\[【\(（《\s]+', '', t)
         t = re.sub(r'[\]】\)）》\s]+$', '', t)
+        if t == prev:
+            break
     return t.strip()
 
 
@@ -442,6 +473,7 @@ class GDriveInputSnapshot:
     news_stories_count: int
     event_stories_count: int
     markdown_sha256: str
+    source_modified_time: Optional[str] = None
     news_stories: List[Dict[str, Any]] = field(default_factory=list)
     event_stories: List[Dict[str, Any]] = field(default_factory=list)
 
@@ -514,6 +546,7 @@ class GDriveMarkdownReader:
         self.sandakan_priority = gdrive_cfg.get("sandakan_priority", True)
         self.read_retry_attempts = int(gdrive_cfg.get("read_retry_attempts", 4))
         self.read_retry_delay_seconds = int(gdrive_cfg.get("read_retry_delay_seconds", 60))
+        self.last_source_modified_time: Optional[str] = None
 
     def get_today_myt_str(self) -> str:
         """Return current calendar date string (YYYY-MM-DD) in Asia/Kuala_Lumpur."""
@@ -695,6 +728,7 @@ class GDriveMarkdownReader:
                         with urllib.request.urlopen(dl_req, timeout=30) as dl_resp:
                             content = dl_resp.read().decode("utf-8")
                             if content and content.strip():
+                                self.last_source_modified_time = mod_time or None
                                 logger.info(f"[GDRIVE SUCCESS] Successfully downloaded authentic Markdown '{file_name}' (ID: {file_id})")
                                 return file_name, content, file_id
                     except Exception as dl_err:
@@ -709,6 +743,7 @@ class GDriveMarkdownReader:
                             with urllib.request.urlopen(exp_req, timeout=30) as exp_resp:
                                 exported_content = exp_resp.read().decode("utf-8")
                                 if exported_content and exported_content.strip():
+                                    self.last_source_modified_time = mod_time or None
                                     logger.info(f"[GDRIVE GDOC EXPORT SUCCESS] Exported Google Doc '{file_name}' as {export_mime}")
                                     out_fname = file_name if file_name.lower().endswith(".md") else f"{file_name}.md"
                                     return out_fname, exported_content, file_id
@@ -736,6 +771,7 @@ class GDriveMarkdownReader:
                         file_id = f_item.get("id")
                         file_name = f_item.get("name", "")
                         mime_type = f_item.get("mimeType", "")
+                        mod_time = f_item.get("modifiedTime", "")
 
                         if mime_type == "application/vnd.google-apps.document" or not file_name.lower().endswith(".md"):
                             continue
@@ -745,6 +781,7 @@ class GDriveMarkdownReader:
                         dl_req = urllib.request.Request(download_url, headers=headers, method="GET")
                         with urllib.request.urlopen(dl_req, timeout=30) as dl_resp:
                             content = dl_resp.read().decode("utf-8")
+                            self.last_source_modified_time = mod_time or None
                             return file_name, content, file_id
             except Exception as e:
                 logger.warning(f"[GDRIVE API SEARCH ERROR] Querying '{fname}': {e}")
@@ -777,6 +814,7 @@ class GDriveMarkdownReader:
                     for f_item in files:
                         file_id = f_item.get("id")
                         file_name = f_item.get("name", "")
+                        mod_time = f_item.get("modifiedTime", "")
                         logger.info(f"[GDRIVE GDOC FOUND] Located Google Doc '{file_name}' (ID: {file_id}). Attempting export...")
 
                         exported_content = None
@@ -793,6 +831,7 @@ class GDriveMarkdownReader:
                                 logger.warning(f"[GDRIVE GDOC EXPORT RETRY] Export '{file_name}' as {export_mime} failed: {exp_err}")
 
                         if exported_content and exported_content.strip():
+                            self.last_source_modified_time = mod_time or None
                             out_fname = file_name if file_name.lower().endswith(".md") else f"{file_name}.md"
                             return out_fname, exported_content, file_id
             except Exception as e:
@@ -809,6 +848,7 @@ class GDriveMarkdownReader:
         Used for offline development, local dry-runs, and emergency manual uploads.
         """
         # 1. Direct explicit override via environment variable
+        self.last_source_modified_time = None
         env_override = os.getenv("GDRIVE_LOCAL_FILE_OVERRIDE", "").strip()
         if env_override:
             if os.path.exists(env_override):
@@ -889,6 +929,7 @@ class GDriveMarkdownReader:
         Returns (filename, content, file_id) or None.
         """
         date_str = target_date or self.get_today_myt_str()
+        self.last_source_modified_time = None
         candidates = self.resolve_candidate_filenames(date_str)
 
         # 1. Local override check (offline priority if explicitly set)
@@ -1108,7 +1149,7 @@ class GDriveMarkdownReader:
                 if "通告类型" in tags or "详细内容" in tags:
                     title_lines = [l.strip() for l in pre_tag_text.splitlines() if l.strip() and not re.match(r'^#{1,2}\s+', l.strip())]
                     h_title = title_lines[-1] if title_lines else ""
-                    h_title_clean = re.sub(r'^[#\s\d\.\、\-\*]+', '', h_title).strip()
+                    h_title_clean = strip_leading_heading_prefix(h_title)
                     u_title = tags.get("通告标题") or h_title_clean or "市政公用事业通告"
                     raw_st = tags.get("状态", "LIVE 抢修中")
                     u_status = clean_status_tag(raw_st, "已确认")
@@ -1165,14 +1206,14 @@ class GDriveMarkdownReader:
                 if "正文" in tags:
                     title_lines = [l.strip() for l in pre_tag_text.splitlines() if l.strip() and not re.match(r'^#{1,2}\s+', l.strip())]
                     h_title = title_lines[-1] if title_lines else ""
-                    h_title_clean = re.sub(r'^[#\s\d\.\、\-\*]+', '', h_title).strip()
+                    h_title_clean = strip_leading_heading_prefix(h_title)
 
                     item_cat = current_cat
                     item_geo = current_geo
                     n_title = tags.get("标题") or tags.get("新闻标题") or h_title_clean or "重要新闻"
 
-                    # 识别板块前缀并剥离
-                    m_prefix = re.match(r'^(?:\[|【)?(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合)(?:\]|】)?\s*\[?\d+\]?[\.\、\:\s\-]*(.+)$', n_title)
+                    # 识别板块前缀并剥离（仅剥离显式板块标签/序号，避免误裁“沙巴/全国”正文首词或 2027 等年份）
+                    m_prefix = _CATEGORY_PREFIX_RE.match(n_title)
                     if m_prefix:
                         prefix_match = match_sec(n_title)
                         if prefix_match:
@@ -1182,7 +1223,6 @@ class GDriveMarkdownReader:
                         sec_match = match_sec(n_title)
                         if sec_match:
                             item_cat, item_geo = sec_match
-                            n_title = re.sub(r'^(?:\[|【)?(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合)(?:\]|】)?\s*\[?\d+\]?[\.\、\:\s\-]*', '', n_title).strip()
 
                     # 清除可能残留的序号前缀与首尾方括号
                     n_title = strip_title_brackets(n_title)
@@ -1244,9 +1284,9 @@ class GDriveMarkdownReader:
                     if "活动名称" in tags or "活动标题" in tags or "活动内容" in tags:
                         title_lines = [l.strip() for l in pre_tag_text.splitlines() if l.strip() and not re.match(r'^#{1,2}\s+', l.strip())]
                         h_title = title_lines[-1] if title_lines else ""
-                        h_title_clean = re.sub(r'^[#\s\d\.\、\-\*]+', '', h_title).strip()
+                        h_title_clean = strip_leading_heading_prefix(h_title)
                         e_name = tags.get("活动名称") or tags.get("活动标题") or h_title_clean or "社区活动"
-                        e_name = re.sub(r'^[#\s\d\.\、\-\*]+', '', e_name).strip()
+                        e_name = strip_leading_heading_prefix(e_name)
                         e_name = strip_title_brackets(e_name)
 
                         raw_date = tags.get("活动日期", default_date)
@@ -1315,7 +1355,7 @@ class GDriveMarkdownReader:
                 if "通告类型" in tags or "详细内容" in tags:
                     title_lines = [l.strip() for l in pre_tag_text.splitlines() if l.strip() and not re.match(r'^#{1,2}\s+', l.strip())]
                     h_title = title_lines[-1] if title_lines else ""
-                    h_title_clean = re.sub(r'^[#\s\d\.\、\-\*]+', '', h_title).strip()
+                    h_title_clean = strip_leading_heading_prefix(h_title)
                     u_title = tags.get("通告标题") or h_title_clean or "市政公用事业通告"
                     raw_st = tags.get("状态", "LIVE 抢修中")
                     u_status = clean_status_tag(raw_st, "已确认")
@@ -1331,13 +1371,14 @@ class GDriveMarkdownReader:
                 elif "正文" in tags:
                     title_lines = [l.strip() for l in pre_tag_text.splitlines() if l.strip() and not re.match(r'^#{1,2}\s+', l.strip())]
                     h_title = title_lines[-1] if title_lines else ""
-                    h_title_clean = re.sub(r'^[#\s\d\.\、\-\*]+', '', h_title).strip()
+                    h_title_clean = strip_leading_heading_prefix(h_title)
 
                     item_cat = current_cat
                     item_geo = current_geo
                     n_title = tags.get("标题") or tags.get("新闻标题") or h_title_clean or "重要新闻"
 
-                    m_prefix = re.match(r'^(?:\[|【)?(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合)(?:\]|】)?\s*\[?\d+\]?[\.\、\:\s\-]*(.+)$', n_title)
+                    # 识别板块前缀并剥离（仅剥离显式板块标签/序号，避免误裁“沙巴/全国”正文首词或 2027 等年份）
+                    m_prefix = _CATEGORY_PREFIX_RE.match(n_title)
                     if m_prefix:
                         prefix_match = match_sec(n_title)
                         if prefix_match:
@@ -1347,7 +1388,6 @@ class GDriveMarkdownReader:
                         sec_match = match_sec(n_title)
                         if sec_match:
                             item_cat, item_geo = sec_match
-                            n_title = re.sub(r'^(?:\[|【)?(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合)(?:\]|】)?\s*\[?\d+\]?[\.\、\:\s\-]*', '', n_title).strip()
 
                     # 清除可能残留的序号前缀与首尾方括号
                     n_title = strip_title_brackets(n_title)
@@ -1377,9 +1417,9 @@ class GDriveMarkdownReader:
                 elif "活动名称" in tags or "活动标题" in tags or "活动内容" in tags:
                     title_lines = [l.strip() for l in pre_tag_text.splitlines() if l.strip() and not re.match(r'^#{1,2}\s+', l.strip())]
                     h_title = title_lines[-1] if title_lines else ""
-                    h_title_clean = re.sub(r'^[#\s\d\.\、\-\*]+', '', h_title).strip()
+                    h_title_clean = strip_leading_heading_prefix(h_title)
                     e_name = tags.get("活动名称") or tags.get("活动标题") or h_title_clean or "社区活动"
-                    e_name = re.sub(r'^[#\s\d\.\、\-\*]+', '', e_name).strip()
+                    e_name = strip_leading_heading_prefix(e_name)
                     e_name = strip_title_brackets(e_name)
 
                     raw_date = tags.get("活动日期", default_date)
@@ -1680,7 +1720,14 @@ class GDriveMarkdownReader:
                 continue
 
             raw_title = header.lstrip("#").strip()
-            clean_title = re.sub(r'^(?:\[?\d+(?:\.\d+)*\]?[\.\、\:\s\-]+|第\s*\d+\s*[条篇]\s*[\:\.\s]*|活动\s*\d+[\:\：\.\s\-]*)', '', raw_title).strip()
+            clean_title = re.sub(
+                r'^(?:\[\d{1,2}\][\.\、\:：\s\-]*|'
+                r'\d{1,2}(?:[\.\、\:：](?!\d)|[\)）]|\s+-\s+)\s*|'
+                r'第\s*\d+\s*[条篇]\s*[\:\：\.\s]*|'
+                r'活动\s*\d+[\:\：\.\s\-]*)',
+                '',
+                raw_title
+            ).strip()
 
             title_in_body = None
             for bline in block_lines:
@@ -2163,6 +2210,42 @@ class GDriveMarkdownReader:
 
         return headlines, events
 
+    def load_existing_snapshot(self, target_date: str) -> Optional[Dict[str, Any]]:
+        """Load previously persisted snapshot JSON for target_date if present."""
+        json_path = os.path.join(self.snapshot_dir, f"snapshot_{target_date}.json")
+        if not os.path.isfile(json_path):
+            return None
+        try:
+            with open(json_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            return data if isinstance(data, dict) else None
+        except Exception as e:
+            logger.warning(f"[SNAPSHOT READ ERROR] Failed reading existing snapshot {json_path}: {e}")
+            return None
+
+    @staticmethod
+    def is_snapshot_unchanged(
+        existing_snapshot: Optional[Dict[str, Any]],
+        new_snapshot: GDriveInputSnapshot
+    ) -> bool:
+        """
+        Determine whether today's Google Drive source document is identical to the last persisted snapshot.
+        Matches target_date, source_file_id, markdown_sha256, and (when both present) source_modified_time.
+        """
+        if not existing_snapshot or not new_snapshot:
+            return False
+        if existing_snapshot.get("target_date") != new_snapshot.target_date:
+            return False
+        if not new_snapshot.source_file_id or existing_snapshot.get("source_file_id") != new_snapshot.source_file_id:
+            return False
+        if not new_snapshot.markdown_sha256 or existing_snapshot.get("markdown_sha256") != new_snapshot.markdown_sha256:
+            return False
+        prev_mod = existing_snapshot.get("source_modified_time")
+        curr_mod = new_snapshot.source_modified_time
+        if prev_mod and curr_mod and prev_mod != curr_mod:
+            return False
+        return True
+
     def save_snapshot(
         self,
         snapshot: GDriveInputSnapshot,
@@ -2186,13 +2269,14 @@ class GDriveMarkdownReader:
 
     def fetch_and_parse_today(
         self,
-        target_date: Optional[str] = None
+        target_date: Optional[str] = None,
+        persist_snapshot: bool = True
     ) -> Tuple[Optional[GDriveInputSnapshot], Optional[str]]:
         """
         Complete end-to-end ingestion:
         1. Reads today's Markdown from Google Drive (or local override/fallback).
         2. Parses into structured news stories and event forecasts.
-        3. Persists local traceable snapshot.
+        3. Persists local traceable snapshot (unless persist_snapshot=False).
         4. Returns (GDriveInputSnapshot, raw_markdown_text) or (None, None) on fail-closed.
         """
         date_str = target_date or self.get_today_myt_str()
@@ -2227,9 +2311,11 @@ class GDriveMarkdownReader:
             news_stories_count=len(news_items),
             event_stories_count=len(event_items),
             markdown_sha256=content_hash,
+            source_modified_time=self.last_source_modified_time,
             news_stories=[asdict(s) for s in news_items],
             event_stories=[asdict(s) for s in event_items]
         )
 
-        self.save_snapshot(snapshot, content)
+        if persist_snapshot:
+            self.save_snapshot(snapshot, content)
         return snapshot, content

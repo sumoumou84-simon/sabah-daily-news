@@ -61,6 +61,7 @@ logger = logging.getLogger("agent_reach_editor")
 
 CONFIG_FILE = os.path.join(BASE_DIR, "config", "news_config.json")
 NEWS_DATA_FILE = os.path.join(BASE_DIR, "news_data.json")
+INDEX_HTML_FILE = os.path.join(BASE_DIR, "index.html")
 ARCHIVE_POOL_FILE = os.path.join(BASE_DIR, "archive_history.json")
 EVENTS_ARCHIVE_FILE = os.path.join(BASE_DIR, "data", "events_archive.json")
 
@@ -68,6 +69,21 @@ MYT = timezone(timedelta(hours=8))
 
 def get_myt_now() -> datetime:
     return datetime.now(MYT)
+
+def has_valid_today_publication(today_iso: str, min_threshold: int = 10) -> tuple:
+    """检查今日新闻数据与首页是否已有效发布，防止上次构建中断时误跳过。"""
+    if not (os.path.isfile(NEWS_DATA_FILE) and os.path.isfile(INDEX_HTML_FILE)):
+        return False, 0
+    try:
+        with open(NEWS_DATA_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if data.get("date") != today_iso:
+            return False, 0
+        count = len(data.get("headlines", []))
+        return (count >= min_threshold), count
+    except Exception as e:
+        logger.warning(f"Error validating existing {NEWS_DATA_FILE}: {e}")
+        return False, 0
 
 def load_config() -> Dict[str, Any]:
     if os.path.exists(CONFIG_FILE):
@@ -234,7 +250,8 @@ def run_pipeline() -> bool:
     if use_gdrive:
         print("\n[+] 正在通过 Google Drive 读取 Meta AI 整理的当日 Markdown 新闻...")
         gdrive_reader = GDriveMarkdownReader(config)
-        snapshot, raw_content = gdrive_reader.fetch_and_parse_today(today_iso)
+        prev_snapshot = gdrive_reader.load_existing_snapshot(today_iso)
+        snapshot, raw_content = gdrive_reader.fetch_and_parse_today(today_iso, persist_snapshot=False)
 
         if not snapshot or not raw_content:
             logger.warning(
@@ -243,6 +260,19 @@ def run_pipeline() -> bool:
             )
             use_gdrive = False
         else:
+            min_threshold = config.get("system", {}).get("min_headlines_threshold", 10)
+            force_rebuild = os.getenv("FORCE_REBUILD", "").strip().lower() in ("1", "true", "yes")
+            already_published, existing_count = has_valid_today_publication(today_iso, min_threshold=min_threshold)
+
+            if (not force_rebuild) and already_published and gdrive_reader.is_snapshot_unchanged(prev_snapshot, snapshot):
+                print(
+                    f"⏭️ [IDEMPOTENT SKIP] 今日 ({today_iso}) Google Drive 源文档 "
+                    f"({snapshot.source_file_name}, sha256={snapshot.markdown_sha256[:8]}) 未发生变化，"
+                    f"且线上版本已有效发布 ({existing_count} 条要闻)，跳过重复提交与页面构建。"
+                )
+                return True
+
+            gdrive_reader.save_snapshot(snapshot, raw_content)
             parsed_stories = gdrive_reader.parse_markdown(raw_content, today_iso)
             total_collected = len(parsed_stories)
 
