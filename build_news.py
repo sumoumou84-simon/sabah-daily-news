@@ -617,7 +617,7 @@ def generate_index_html(skip_cover_generation: bool = False):
         events_count_badge = '<span class="hidden sm:inline-flex items-center px-2 py-[1px] rounded-full bg-white/10 text-white/70 text-[10px] font-bold shrink-0 mono"><span class="lang-zh">常态监测中</span><span class="lang-bm hidden">Pemantauan</span></span>'
     else:
         events_count_badge = f'<span class="hidden sm:inline-flex items-center px-2 py-[1px] rounded-full bg-[#FFD60A] text-black text-[10px] font-black shrink-0">{len(events_list)} <span class="lang-zh">项官方活动</span><span class="lang-bm hidden">aktiviti</span></span>'
-        for ev in events_list:
+        for ev_idx, ev in enumerate(events_list):
             countdown_days = ev.get('countdown_days', 0)
 
             raw_d = ev.get('full_date') or ev.get('date') or today_iso
@@ -729,12 +729,12 @@ def generate_index_html(skip_cover_generation: bool = False):
             ev_badge_color = ev.get('badgeColor', 'bg-[#14532d] text-[#86efac]')
 
             events_cards_html += f"""
-        <details class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-{ev_id}" ontoggle="updateEventCardHint(this)">
-            <summary class="flex items-center gap-2 sm:gap-3 list-none cursor-pointer select-none w-full">
+        <article class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-{ev_id}" onclick="openEventModal({ev_idx})">
+            <div class="flex items-center gap-2 sm:gap-3 select-none w-full">
                 <!-- 1. 左侧日期方块 -->
                 {date_box_html}
 
-                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，手机电脑不折行错位) -->
+                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，不原地撑开抽屉) -->
                 <div class="flex-1 min-w-0 pr-1">
                     <div class="text-[13px] sm:text-[13.5px] font-bold event-title transition-colors leading-snug truncate sm:whitespace-normal">
                         <span class="lang-zh">{ev_name_zh}</span>
@@ -751,55 +751,17 @@ def generate_index_html(skip_cover_generation: bool = False):
                     </div>
                 </div>
 
-                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 明显的展开/收起详情指示图标 -->
+                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 独立弹窗「详情」按钮 -->
                 <div class="shrink-0 flex items-center gap-1.5 sm:gap-2">
                     {new_tag_html}
                     {countdown_badge_html}
-                    <span class="inline-flex items-center gap-1 px-2 py-[2.5px] rounded-full bg-black/40 border border-white/10 group-hover:border-[#FFD60A]/40 text-[10.5px] font-bold transition-all text-white/90 group-hover:text-[#FFD60A] shrink-0">
-                        <span class="detail-btn-zh lang-zh">详情</span>
-                        <span class="detail-btn-bm lang-bm hidden">Butiran</span>
-                        <span class="arrow-ev text-[9px] transition-transform text-[#FFD60A]">▾</span>
-                    </span>
-                </div>
-            </summary>
-
-            <!-- 展开详情抽屉 (点击后平滑显示正文介绍、具体时间、参与/联络方式) -->
-            <div class="event-drawer mt-3 pt-3 border-t">
-                <p class="text-[12.5px] leading-[1.65] mb-2.5 event-desc">
-                    <span class="lang-zh">{ev_desc_zh}</span>
-                    <span class="lang-bm hidden">{ev_desc_bm}</span>
-                </p>
-                <div class="flex flex-col gap-1.5 text-[11px] p-2.5 rounded-[8px] event-time-box mb-2">
-                    <div class="flex items-start gap-1.5">
-                        <span class="text-[#FFD60A] shrink-0">📍</span>
-                        <span class="font-medium">
-                            <span class="lang-zh">活动地点：{location_zh}</span>
-                            <span class="lang-bm hidden">Lokasi: {location_bm}</span>
-                        </span>
-                    </div>
-                    <div class="flex items-center justify-between flex-wrap gap-2 pt-1 border-t border-white/5">
-                        <div class="flex items-center gap-1.5">
-                            <span class="text-[#FFD60A] shrink-0">⏰</span>
-                            <span>
-                                <span class="lang-zh">活动时间：{ev_time_zh}</span>
-                                <span class="lang-bm hidden">Masa: {ev_time_bm}</span>
-                            </span>
-                        </div>
-                        {tel_btn_html}
-                    </div>
-                </div>
-                <div class="mt-2 flex items-center justify-between text-[10px] event-meta">
-                    <div class="flex items-center gap-2">
-                        <span class="text-[#22c55e]">✓ <span class="lang-zh">主办/信源：{ev_source_zh}</span><span class="lang-bm hidden">Penganjur: {ev_source_bm}</span></span>
-                        <span class="px-2 py-[1px] rounded-full text-[9px] font-bold {ev_badge_color}">
-                            <span class="lang-zh">{ev_cat_zh}</span>
-                            <span class="lang-bm hidden">{ev_cat_bm}</span>
-                        </span>
-                    </div>
-                    <span class="mono">沙巴官方核准备案活动</span>
+                    <button type="button" onclick="event.stopPropagation(); openEventModal({ev_idx})" class="inline-flex items-center gap-0.5 px-2.5 py-1 rounded-md bg-[#FFD60A] text-black font-black text-[10px] sm:text-[11px] hover:bg-[#ffde33] active:scale-95 transition-all whitespace-nowrap shadow-sm shrink-0">
+                        <span class="detail-btn-zh lang-zh">详情 ➡</span>
+                        <span class="detail-btn-bm lang-bm hidden">Butiran ➡</span>
+                    </button>
                 </div>
             </div>
-        </details>
+        </article>
         """
 
     # 3.5 动态构建顶部【今日重点聚焦】跑马灯条内容（纯中文，动态提取前 6 条重点或各板块头条）
@@ -1759,14 +1721,14 @@ def generate_index_html(skip_cover_generation: bool = False):
             from {{ opacity: 0; transform: translateY(-4px); }}
             to {{ opacity: 1; transform: translateY(0); }}
         }}
-        /* 沉浸式独立全文阅读弹窗样式 (强制顶级层级与居中 Flex 浮出) */
-        #news-modal, #disclaimer-modal {{
+        /* 沉浸式独立全文阅读弹窗样式 (要闻 + 活动 + 免责声明统一居中 Flex 浮出) */
+        #news-modal, #event-modal, #disclaimer-modal {{
             z-index: 9999 !important;
         }}
-        #news-modal.hidden, #disclaimer-modal.hidden {{
+        #news-modal.hidden, #event-modal.hidden, #disclaimer-modal.hidden {{
             display: none !important;
         }}
-        #news-modal:not(.hidden), #disclaimer-modal:not(.hidden) {{
+        #news-modal:not(.hidden), #event-modal:not(.hidden), #disclaimer-modal:not(.hidden) {{
             display: flex !important;
         }}
 
@@ -2527,6 +2489,74 @@ def generate_index_html(skip_cover_generation: bool = False):
         </div>
     </div>
 
+    <!-- 独立活动详情弹窗 (与要闻弹窗同款设计、深浅双模与独立滚动) -->
+    <div id="event-modal" class="fixed inset-0 z-[9999] hidden flex items-center justify-center p-3 sm:p-5 bg-black/80 backdrop-blur-sm transition-opacity duration-200" onclick="handleEventModalBackdropClick(event)">
+        <div class="relative w-11/12 sm:w-full max-w-2xl max-h-[90vh] flex flex-col rounded-2xl shadow-2xl overflow-hidden border modal-content-box" onclick="event.stopPropagation()">
+            <!-- 弹窗顶部粘性栏：分类徽章、倒计时/日期、右上角 ✕ 关闭按钮 -->
+            <div class="sticky top-0 z-20 flex items-center justify-between px-4 sm:px-5 py-3 border-b modal-header-bar backdrop-blur-md">
+                <div class="flex items-center gap-2 flex-wrap" id="event-modal-tags">
+                    <!-- 动态注入活动分类、日期与倒计时标签 -->
+                </div>
+                <button onclick="closeEventModal()" class="w-8 h-8 rounded-full flex items-center justify-center text-[18px] font-bold transition hover:scale-110 modal-close-btn" title="关闭 (Esc)">
+                    ✕
+                </button>
+            </div>
+
+            <!-- 弹窗主体滚动区 -->
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 modal-body-scroll scrollbar-thin">
+                <!-- 活动大标题 -->
+                <h2 class="text-[17px] sm:text-[20px] font-black leading-[1.4] transition-colors modal-headline" id="event-modal-title"></h2>
+
+                <!-- 活动关键时间与地点信息卡 -->
+                <div class="modal-detail-box rounded-xl p-3.5 sm:p-4 space-y-2 text-[13px]" id="event-modal-meta-box">
+                    <!-- 动态注入日期/倒计时、时间、地点、联系电话 -->
+                </div>
+
+                <!-- 活动详尽介绍、亮点与参与指引 (支持多段换行展示) -->
+                <div class="modal-detail-box rounded-xl p-4 sm:p-5 space-y-3">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-4 rounded-full bg-[#FFD60A]"></span>
+                        <span class="text-[11.5px] font-black text-[#FFD60A] tracking-wider">
+                            <span class="lang-zh">活动详情 / 亮点与参与指引</span>
+                            <span class="lang-bm hidden">Butiran Aktiviti / Sorotan & Penyertaan</span>
+                        </span>
+                    </div>
+
+                    <div class="text-[13.5px] sm:text-[14.5px] leading-[1.9] font-normal modal-body-text space-y-2.5" id="event-modal-body"></div>
+                </div>
+
+                <!-- 官方双核实通报与主办/信源胶囊 -->
+                <div class="rounded-xl p-4 border modal-verify-box space-y-2.5">
+                    <div class="flex items-start gap-2 text-[12px] leading-[1.6]">
+                        <span class="shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold bg-[#FFD60A] text-black">✓</span>
+                        <div>
+                            <span class="font-bold text-[#FFD60A]">
+                                <span class="lang-zh">官方双核实通报：</span>
+                                <span class="lang-bm hidden">Pengesahan Rasmi:</span>
+                            </span>
+                            <span class="opacity-90 italic">
+                                <span class="lang-zh">活动资讯已由山打根本地官方渠道与主办单位通告交叉复核，实际安排以主办方最新公告为准。</span>
+                                <span class="lang-bm hidden">Maklumat aktiviti disemak silang daripada saluran rasmi tempatan Sandakan dan penganjur.</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 items-center pt-2 border-t border-white/10" id="event-modal-sources">
+                        <!-- 主办/信源胶囊 -->
+                    </div>
+                </div>
+
+                <!-- 正文最底部醒目的黄色大按钮：↑ 收起并返回列表 -->
+                <div class="pt-2 pb-1 flex justify-center">
+                    <button onclick="closeEventModal()" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-[#FFD60A] hover:bg-[#ffde33] text-black font-black text-[13.5px] tracking-wide shadow-[0_4px_16px_rgba(255,214,10,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                        <span>↑</span>
+                        <span class="lang-zh">收起并返回列表</span>
+                        <span class="lang-bm hidden">Tutup & Kembali ke Senarai</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     </main>
 
     <!-- 交互控制脚本（模式切换 + 语系切换 + 分类过滤 + 7天归档池） -->
@@ -2537,6 +2567,9 @@ def generate_index_html(skip_cover_generation: bool = False):
         window.ARCHIVE_DATA = ARCHIVE_POOL;
         const CURRENT_HEADLINES = {json.dumps(headlines, ensure_ascii=False)};
         window.CURRENT_HEADLINES = CURRENT_HEADLINES;
+        const CURRENT_EVENTS = {json.dumps(events_list, ensure_ascii=False)};
+        window.CURRENT_EVENTS = CURRENT_EVENTS;
+        const TODAY_ISO_LABEL = "{today_iso}";
         let activeCategory = 'all';
 
         // 需求: 『☀️ 日间 / 🌙 夜间』模式秒级切换与 localStorage 记忆
@@ -3251,6 +3284,191 @@ html += `
             }}
         }}
 
+        // 活动详情独立弹窗 (与要闻弹窗交互体验保持一致)
+        function splitEventSourceAndExtra(rawSource) {{
+            const s = String(rawSource || '').trim();
+            if (!s) return {{ cleanSource: '官方发布', extraParagraphs: [] }};
+            const parts = s.split(/(?=【(?:活动目的与亮点|参与与咨询方式|来源|状态)】)/);
+            const cleanSource = (parts[0] || '').trim() || '官方发布';
+            const extraParagraphs = [];
+            for (let i = 1; i < parts.length; i++) {{
+                const seg = parts[i].trim();
+                if (!seg) continue;
+                const cleanSeg = seg
+                    .replace(/^【活动目的与亮点】[：:]?\\s*/, '活动亮点：')
+                    .replace(/^【参与与咨询方式】[：:]?\\s*/, '参与与咨询：')
+                    .replace(/^【来源】[：:]?\\s*/, '信息来源：')
+                    .replace(/^【状态】[：:]?\\s*/, '核实状态：');
+                extraParagraphs.push(cleanSeg);
+            }}
+            return {{ cleanSource, extraParagraphs }};
+        }}
+
+        function openEventModal(index) {{
+            const list = window.CURRENT_EVENTS || [];
+            const ev = list[index];
+            if (!ev) return;
+
+            const isBm = isMalayLanguage();
+            const zhCls = isBm ? 'hidden' : '';
+            const bmCls = isBm ? '' : 'hidden';
+
+            const nameZh = ev.name || '社区活动';
+            const nameBm = ev.nameBM || nameZh;
+            const catZh = ev.category || '官方活动';
+            const catBm = ev.categoryBM || 'Aktiviti Rasmi';
+            const locZh = ev.location || '山打根社区中心';
+            const locBm = ev.locationBM || locZh;
+            const timeZh = ev.time || '全天';
+            const timeBm = ev.timeBM || timeZh;
+            const telVal = String(ev.tel || '').trim();
+
+            const startDate = String(ev.full_date || ev.date || '').slice(0, 10);
+            const endDate = String(ev.end_date || startDate).slice(0, 10);
+            const isCrossDay = Boolean(startDate && endDate && endDate > startDate);
+            const dateDisplay = ev.raw_date_str || (isCrossDay ? `${{startDate}} 至 ${{endDate}}` : (startDate || `${{ev.month || ''}}/${{ev.day || ''}}`));
+
+            const cDays = Number(ev.countdown_days || 0);
+            let countdownZh = '今天举行', countdownBm = 'Hari Ini', countdownCls = 'bg-[#22c55e] text-black';
+            if (cDays === 0) {{
+                if (isCrossDay) {{
+                    countdownZh = '进行中';
+                    countdownBm = 'Sedang Berlangsung';
+                }}
+            }} else if (cDays === 1) {{
+                countdownZh = '还有 1 天';
+                countdownBm = '1 hari lagi';
+                countdownCls = 'bg-[#FFD60A] text-black';
+            }} else {{
+                countdownZh = `还有 ${{cDays}} 天`;
+                countdownBm = `${{cDays}} hari lagi`;
+                countdownCls = 'bg-[#FFD60A] text-black';
+            }}
+
+            const isNewToday = (ev.first_seen_date === TODAY_ISO_LABEL);
+            const newPillHtml = isNewToday
+                ? `<span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] font-bold bg-[#14532d] border border-[#22c55e]/40 text-[#4ade80]">🆕 <span class="lang-zh ${{zhCls}}">今日新收</span><span class="lang-bm ${{bmCls}}">Baru</span></span>`
+                : '';
+
+            // 1. 顶部标签栏
+            const tagsEl = document.getElementById('event-modal-tags');
+            if (tagsEl) {{
+                tagsEl.innerHTML = `
+                    <span class="px-2.5 py-[2px] rounded-[6px] bg-[#FFD60A] text-black text-[10.5px] font-black tracking-wide">
+                        <span class="lang-zh ${{zhCls}}">${{escapeHtmlText(catZh)}}</span>
+                        <span class="lang-bm ${{bmCls}}">${{escapeHtmlText(catBm)}}</span>
+                    </span>
+                    <span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] font-black ${{countdownCls}} mono">
+                        <span class="lang-zh ${{zhCls}}">${{countdownZh}}</span>
+                        <span class="lang-bm ${{bmCls}}">${{countdownBm}}</span>
+                    </span>
+                    ${{newPillHtml}}
+                `;
+            }}
+
+            // 2. 活动标题
+            const titleEl = document.getElementById('event-modal-title');
+            if (titleEl) {{
+                titleEl.innerHTML = `
+                    <span class="lang-zh ${{zhCls}}">${{escapeHtmlText(nameZh)}}</span>
+                    <span class="lang-bm ${{bmCls}}">${{escapeHtmlText(nameBm)}}</span>
+                `;
+            }}
+
+            // 3. 关键信息栏（日期、倒计时、时间、地点、电话）
+            const metaEl = document.getElementById('event-modal-meta-box');
+            if (metaEl) {{
+                const telRow = telVal
+                    ? `<div class="flex items-center gap-2 pt-1.5 border-t border-white/10">
+                            <span class="text-[#FFD60A] shrink-0">📞</span>
+                            <span class="font-bold opacity-80 shrink-0"><span class="lang-zh ${{zhCls}}">咨询热线：</span><span class="lang-bm ${{bmCls}}">Hubungi:</span></span>
+                            <a href="tel:${{escapeHtmlText(telVal.split('/')[0].trim())}}" class="inline-flex items-center gap-1 px-2.5 py-[2px] rounded-full bg-[#FFD60A] text-black font-black text-[11px] hover:bg-[#ffde33] transition">${{escapeHtmlText(telVal)}}</a>
+                       </div>`
+                    : '';
+                metaEl.innerHTML = `
+                    <div class="flex items-start gap-2">
+                        <span class="text-[#FFD60A] shrink-0">📅</span>
+                        <div class="flex-1">
+                            <span class="font-bold opacity-80"><span class="lang-zh ${{zhCls}}">活动日期：</span><span class="lang-bm ${{bmCls}}">Tarikh:</span></span>
+                            <span class="mono font-bold">${{escapeHtmlText(dateDisplay)}}</span>
+                            <span class="ml-2 inline-flex items-center px-2 py-[1px] rounded-full text-[10px] font-black ${{countdownCls}} mono">
+                                <span class="lang-zh ${{zhCls}}">${{countdownZh}}</span>
+                                <span class="lang-bm ${{bmCls}}">${{countdownBm}}</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2 pt-1.5 border-t border-white/10">
+                        <span class="text-[#FFD60A] shrink-0">⏰</span>
+                        <div class="flex-1">
+                            <span class="font-bold opacity-80"><span class="lang-zh ${{zhCls}}">活动时间：</span><span class="lang-bm ${{bmCls}}">Masa:</span></span>
+                            <span class="lang-zh ${{zhCls}}">${{escapeHtmlText(timeZh)}}</span>
+                            <span class="lang-bm ${{bmCls}}">${{escapeHtmlText(timeBm)}}</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2 pt-1.5 border-t border-white/10">
+                        <span class="text-[#FFD60A] shrink-0">📍</span>
+                        <div class="flex-1">
+                            <span class="font-bold opacity-80"><span class="lang-zh ${{zhCls}}">活动地点：</span><span class="lang-bm ${{bmCls}}">Lokasi:</span></span>
+                            <span class="lang-zh ${{zhCls}} font-medium">${{escapeHtmlText(locZh)}}</span>
+                            <span class="lang-bm ${{bmCls}} font-medium">${{escapeHtmlText(locBm)}}</span>
+                        </div>
+                    </div>
+                    ${{telRow}}
+                `;
+            }}
+
+            // 4. 正文分段与亮点/参与方式
+            const parsedSrcZh = splitEventSourceAndExtra(ev.source || '官方发布');
+            const parsedSrcBm = splitEventSourceAndExtra(ev.sourceBM || ev.source || 'Hebahan Rasmi');
+            const fullDescZh = [ev.desc || '', ...parsedSrcZh.extraParagraphs].filter(Boolean).join('\\n\\n');
+            const fullDescBm = [ev.descBM || ev.desc || '', ...parsedSrcBm.extraParagraphs].filter(Boolean).join('\\n\\n');
+
+            const bodyEl = document.getElementById('event-modal-body');
+            if (bodyEl) {{
+                bodyEl.innerHTML = `
+                    <div class="lang-zh space-y-2.5 ${{zhCls}}">${{formatModalDetailHtml(fullDescZh, true)}}</div>
+                    <div class="lang-bm space-y-2.5 ${{bmCls}}">${{formatModalDetailHtml(fullDescBm, true)}}</div>
+                `;
+            }}
+
+            // 5. 主办/信源与官方备案胶囊
+            const srcEl = document.getElementById('event-modal-sources');
+            if (srcEl) {{
+                const displaySrc = isBm ? parsedSrcBm.cleanSource : parsedSrcZh.cleanSource;
+                srcEl.innerHTML = `
+                    <span class="px-2.5 py-[3px] rounded-full bg-[#FFD60A]/10 border border-[#FFD60A]/30 text-[10.5px] text-[#FFD60A] mono font-bold">
+                        <span class="lang-zh ${{zhCls}}">主办/信源：</span><span class="lang-bm ${{bmCls}}">Penganjur: </span>${{escapeHtmlText(displaySrc)}}
+                    </span>
+                    <span class="px-2.5 py-[3px] rounded-full bg-[#14532d] border border-[#166534] text-[10px] text-[#4ade80] font-bold">
+                        ✓ <span class="lang-zh ${{zhCls}}">沙巴官方核准备案活动</span><span class="lang-bm ${{bmCls}}">Aktiviti Disahkan Rasmi</span>
+                    </span>
+                `;
+            }}
+
+            // 6. 显示弹窗并锁定背景滚动
+            const modal = document.getElementById('event-modal');
+            if (modal) {{
+                modal.classList.remove('hidden');
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }}
+        }}
+
+        function closeEventModal() {{
+            const modal = document.getElementById('event-modal');
+            if (modal) {{
+                modal.classList.add('hidden');
+                modal.style.display = 'none';
+                document.body.style.overflow = '';
+            }}
+        }}
+
+        function handleEventModalBackdropClick(event) {{
+            if (event.target.id === 'event-modal') {{
+                closeEventModal();
+            }}
+        }}
+
         // 免责声明弹窗交互控制
         function openDisclaimerModal() {{
             const modal = document.getElementById('disclaimer-modal');
@@ -3280,6 +3498,7 @@ html += `
         window.addEventListener('keydown', (e) => {{
             if (e.key === 'Escape') {{
                 closeNewsModal();
+                closeEventModal();
                 closeDisclaimerModal();
             }}
         }});
@@ -3288,6 +3507,9 @@ html += `
         window.openNewsModal = openNewsModal;
         window.closeNewsModal = closeNewsModal;
         window.handleModalBackdropClick = handleModalBackdropClick;
+        window.openEventModal = openEventModal;
+        window.closeEventModal = closeEventModal;
+        window.handleEventModalBackdropClick = handleEventModalBackdropClick;
         window.openDisclaimerModal = openDisclaimerModal;
         window.closeDisclaimerModal = closeDisclaimerModal;
         window.handleDisclaimerBackdropClick = handleDisclaimerBackdropClick;
@@ -3371,6 +3593,9 @@ html += `
                 }});
                 if (!res.ok) return;
                 const data = await res.json();
+                if (data && Array.isArray(data.events)) {{
+                    window.CURRENT_EVENTS = data.events;
+                }}
                 if (data && Array.isArray(data.headlines) && data.headlines.length > 0) {{
                     window.CURRENT_HEADLINES = data.headlines;
                     if (data.archive) {{

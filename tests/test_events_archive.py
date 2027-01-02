@@ -15,7 +15,9 @@ from pipeline.gdrive_reader import (
     normalize_event_core_title,
     compute_event_similarity,
     is_same_event_record,
-    is_sandakan_event
+    is_sandakan_event,
+    is_blocked_event,
+    GDriveMarkdownReader,
 )
 import build_news
 
@@ -307,6 +309,61 @@ class TestEventsArchiveLifecycle(unittest.TestCase):
         self.assertNotIn("第八届沙巴社区旅游展", names)
         self.assertNotIn("Adau Janang Gayuh", names)
 
+    def test_07_blocked_fake_event_kopi_walk_permanently_removed(self):
+        """测试假活动 KOPI WALK 2027 - SANDAKAN 在黑名单、归档同步与 Markdown 解析全链路被彻底拦截"""
+        fake_ev = {
+            "name": "KOPI WALK 2027 - SANDAKAN",
+            "full_date": "2027-01-10",
+            "end_date": "2027-01-10",
+            "location": "Taman Tun Abdul Razak，山打根",
+            "desc": "5km Fun Walk 社区健走活动",
+            "source": "Pulse Events Enterprise",
+            "first_seen_date": "2026-12-21",
+        }
+        legit_ev = {
+            "name": "HARBOUR POP UP 2027",
+            "full_date": "2026-12-31",
+            "end_date": "2027-01-03",
+            "location": "Harbour Mall Sandakan 地面层 Concourse",
+            "desc": "跨年快闪市集",
+            "source": "MOMOYO Threads 海报",
+            "first_seen_date": "2027-01-02",
+        }
+        self.assertTrue(is_blocked_event(fake_ev))
+        self.assertFalse(is_sandakan_event(fake_ev))
+        self.assertFalse(is_blocked_event(legit_ev))
+
+        # 即使归档库里已有旧的 KOPI WALK 记录且 incoming 也再次出现，sync_events_archive 必须彻底剔除
+        with open(self.archive_file, "w", encoding="utf-8") as f:
+            json.dump([fake_ev, legit_ev], f, ensure_ascii=False)
+        res = sync_events_archive([fake_ev, legit_ev], "2027-01-02", archive_file=self.archive_file)
+        names = [e["name"] for e in res]
+        self.assertEqual(names, ["HARBOUR POP UP 2027"])
+        self.assertNotIn("KOPI WALK 2027 - SANDAKAN", names)
+
+        # Markdown 解析阶段也直接拦截，不会复活
+        reader = GDriveMarkdownReader()
+        raw_md = (
+            "西门看看网每日新闻_2027-01-02\n"
+            "第一部分 民生通告\n"
+            "留空。\n"
+            "第二部分 重点新闻\n"
+            "[沙巴山打根][1] 山打根新闻测试\n"
+            "【正文】测试正文内容。 【来源】Daily Express 【状态】已确认\n"
+            "第三部分 未来活动通告\n"
+            "活动 1\n"
+            "【活动名称】KOPI WALK 2027 - SANDAKAN 【活动日期】2027-01-10 【活动时间】6:00 AM 【活动地点】Taman Tun Abdul Razak，山打根 【活动内容】5km Fun Walk 【主办单位】Pulse Events Enterprise\n"
+            "活动 2\n"
+            "【活动名称】HARBOUR POP UP 2027 【活动日期】2026-12-31 至 2027-01-03 【活动时间】暂未公布 【活动地点】Harbour Mall Sandakan 【活动内容】跨年快闪市集 【主办单位】暂未公布 【活动目的与亮点】汇聚本地创意摊位 【参与与咨询方式】免费入场 【来源】MOMOYO Threads 海报\n"
+        )
+        stories = reader.parse_markdown(raw_md, "2027-01-02")
+        ev_stories = [s for s in stories if s.is_event]
+        self.assertEqual(len(ev_stories), 1)
+        self.assertEqual(ev_stories[0].title, "HARBOUR POP UP 2027")
+        self.assertIn("活动亮点：汇聚本地创意摊位", ev_stories[0].body)
+        self.assertIn("参与与咨询：免费入场", ev_stories[0].body)
+        self.assertEqual(ev_stories[0].sources, ["MOMOYO Threads 海报"])
+
 
 
 class TestFrontendHeaderAndCardSeparation(unittest.TestCase):
@@ -320,21 +377,28 @@ class TestFrontendHeaderAndCardSeparation(unittest.TestCase):
                     cls.orig_archive = json.load(f)
             except Exception:
                 pass
+        today_iso = build_news.get_myt_datetime().strftime("%Y-%m-%d")
+        future_date = (build_news.get_myt_datetime() + timedelta(days=7)).strftime("%Y-%m-%d")
+        cls.orig_news = None
+        if os.path.exists("news_data.json"):
+            with open("news_data.json", "r", encoding="utf-8") as f:
+                cls.orig_news = f.read()
         sample_ev = [{
             "id": 1,
             "name": "沙巴生态旅游展",
             "nameBM": "Pameran Eko-Pelancongan Sabah",
-            "full_date": "2026-11-28",
+            "full_date": future_date,
+            "end_date": future_date,
             "location": "山打根海港城",
             "time": "10:00 AM - 05:00 PM",
             "desc": "汇聚沙巴生态与文化展位。",
             "source": "沙巴旅游局",
             "sourceBM": "Lembaga Pelancongan Sabah",
-            "first_seen_date": "2026-11-21"
+            "first_seen_date": today_iso
         }]
         with open(cls.archive_file, "w", encoding="utf-8") as f:
             json.dump(sample_ev, f, ensure_ascii=False)
-        build_news.generate_index_html()
+        build_news.generate_index_html(skip_cover_generation=True)
         with open("index.html", "r", encoding="utf-8") as f:
             cls.html = f.read()
 
@@ -342,7 +406,10 @@ class TestFrontendHeaderAndCardSeparation(unittest.TestCase):
     def tearDownClass(cls):
         with open(cls.archive_file, "w", encoding="utf-8") as f:
             json.dump(cls.orig_archive, f, ensure_ascii=False)
-        build_news.generate_index_html()
+        if cls.orig_news is not None:
+            with open("news_data.json", "w", encoding="utf-8") as f:
+                f.write(cls.orig_news)
+        build_news.generate_index_html(skip_cover_generation=True)
 
     def test_01_top_navbar_cleaned(self):
         """测试顶部导航栏旧黄色中文按钮已彻底清除，保留精简3大控件"""
@@ -361,32 +428,35 @@ class TestFrontendHeaderAndCardSeparation(unittest.TestCase):
         self.assertIn('hidden md:inline-flex items-center gap-1 px-2 py-[1px] rounded-full border text-[10px] mono sub-meta-text shrink-0', self.html)
 
     def test_03_card_collapsed_vs_expanded_separation(self):
-        """测试卡片折叠态只显示日期+完整标题+角标/倒计时徽章，地点移入展开抽屉"""
-        # 折叠态没有 event-subtitle
+        """测试活动卡片保持精简不撑开抽屉，完整地点/时间/主办/双核实通过独立弹窗展示"""
         self.assertNotIn("class=\"event-subtitle", self.html)
-        # 展开抽屉包含地点、时间、主办方
-        self.assertIn("活动地点：", self.html)
+        self.assertNotIn("class=\"event-drawer", self.html)
+        self.assertIn('id="event-modal"', self.html)
+        self.assertIn("活动日期：", self.html)
         self.assertIn("活动时间：", self.html)
+        self.assertIn("活动地点：", self.html)
         self.assertIn("主办/信源：", self.html)
+        self.assertIn("官方双核实通报：", self.html)
 
     def test_04_events_grid_container_items_start(self):
-        """测试电脑端网格容器带有 items-start，杜绝卡片展开时折叠卡片被强行拉伸留白"""
+        """测试电脑端网格容器带有 items-start，卡片紧凑对齐"""
         self.assertIn('id="events-grid-container"', self.html)
         self.assertIn('grid grid-cols-1 md:grid-cols-2 gap-2 items-start', self.html)
 
-    def test_05_event_card_collapsible_details_summary(self):
-        """测试活动卡片采用 details/summary 默认折叠，摘要行包含标题+日期+地点与详情指示器"""
-        self.assertIn("<details class=\"event-card", self.html)
-        self.assertIn("<summary", self.html)
+    def test_05_event_card_modal_trigger(self):
+        """测试活动卡片改为点击弹窗（不再使用原生 details 抽屉），摘要行含标题+日期+地点与详情按钮"""
+        self.assertNotIn("<details class=\"event-card", self.html)
+        self.assertIn("<article class=\"event-card", self.html)
+        self.assertIn("onclick=\"openEventModal(0)\"", self.html)
         self.assertIn("detail-btn-zh", self.html)
-        self.assertIn("arrow-ev", self.html)
-        # 摘要行必须包含地点图标与名称
+        self.assertIn("function openEventModal(", self.html)
+        self.assertIn("function closeEventModal(", self.html)
+        self.assertIn("window.CURRENT_EVENTS = CURRENT_EVENTS;", self.html)
         self.assertIn("📍", self.html)
         self.assertIn("山打根海港城", self.html)
 
     def test_06_event_card_empty_state_fallback(self):
         """测试活动库为空时的优雅兜底提示卡片"""
-        # 重新生成一份空归档的 HTML
         with open("data/events_archive.json", "w", encoding="utf-8") as f:
             json.dump([], f)
         if os.path.exists("news_data.json"):
@@ -395,21 +465,24 @@ class TestFrontendHeaderAndCardSeparation(unittest.TestCase):
             nd["events"] = []
             with open("news_data.json", "w", encoding="utf-8") as f:
                 json.dump(nd, f, ensure_ascii=False)
-        build_news.generate_index_html()
+        build_news.generate_index_html(skip_cover_generation=True)
         with open("index.html", "r", encoding="utf-8") as f:
             empty_html = f.read()
         self.assertIn("近期暂无新增活动通告", empty_html)
         self.assertIn("常态监测中", empty_html)
 
     def test_07_cross_day_ongoing_event_date_box_display(self):
-        """测试跨天进行中活动（如 11/20-11/22 在 11/21）：黄色日期方块改为显示『进行中』与日期范围，不只显示已过去的 11/20"""
-        today_iso = build_news.get_myt_datetime().strftime("%Y-%m-%d")
+        """测试跨天进行中活动：黄色日期方块改为显示『进行中』与日期范围"""
+        now_dt = build_news.get_myt_datetime()
+        today_iso = now_dt.strftime("%Y-%m-%d")
+        start_dt = now_dt - timedelta(days=1)
+        end_dt = now_dt + timedelta(days=1)
         cross_day_ev = [{
             "id": 1,
             "name": "菲律宾驻沙巴领事外展服务",
             "nameBM": "Perkhidmatan Outreach Konsular Filipina",
-            "full_date": "2026-11-20",
-            "end_date": "2026-11-22",
+            "full_date": start_dt.strftime("%Y-%m-%d"),
+            "end_date": end_dt.strftime("%Y-%m-%d"),
             "location": "山打根 Livingston Hotel",
             "time": "以主办单位公布为准",
             "desc": "为在沙巴的菲律宾公民提供领事服务。",
@@ -425,17 +498,19 @@ class TestFrontendHeaderAndCardSeparation(unittest.TestCase):
             nd["events"] = cross_day_ev
             with open("news_data.json", "w", encoding="utf-8") as f:
                 json.dump(nd, f, ensure_ascii=False)
-        build_news.generate_index_html()
+        build_news.generate_index_html(skip_cover_generation=True)
         with open("index.html", "r", encoding="utf-8") as f:
             html = f.read()
 
-        # 1. 验证左侧日期方块包含「进行中」与「20-22」
+        expected_range = (
+            f"{start_dt.day:02d}-{end_dt.day:02d}"
+            if start_dt.month == end_dt.month
+            else f"{start_dt.month}/{start_dt.day}-{end_dt.month}/{end_dt.day}"
+        )
         self.assertIn('<span class="lang-zh">进行中</span>', html)
-        self.assertIn('20-22', html)
-        # 2. 验证右侧倒计时胶囊也是「进行中」
+        self.assertIn(expected_range, html)
         self.assertIn('<span class="lang-zh">进行中</span><span class="lang-bm hidden">Sedang Berlangsung</span>', html)
-        # 3. 验证日期摘要为范围
-        self.assertIn('11/20 - 11/22', html)
+        self.assertIn(f"{start_dt.strftime('%m/%d')} - {end_dt.strftime('%m/%d')}", html)
 
 
 if __name__ == "__main__":

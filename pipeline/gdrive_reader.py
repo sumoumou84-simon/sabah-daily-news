@@ -282,14 +282,36 @@ def is_same_event_record(ev1: Dict[str, Any], ev2: Dict[str, Any]) -> bool:
     return False
 
 
+# 虚假/已证实不实活动永久黑名单（全小写子串匹配，阻断解析、直通转换与归档合并复活）
+BLOCKED_EVENT_KEYWORDS = [
+    "kopi walk 2027 - sandakan",
+    "kopi walk 2027",
+    "kopi walk",
+    "pulse events enterprise",
+]
+
+
+def is_blocked_event(item: Dict[str, Any]) -> bool:
+    """判定活动是否命中永久黑名单（虚假/不实活动），防止同步或归档合并时再次复活。"""
+    name = (item.get("name") or item.get("title") or "").lower()
+    desc = (item.get("desc") or item.get("body") or "").lower()
+    source = (item.get("source") or item.get("organizer") or "").lower()
+    location = (item.get("location") or "").lower()
+    combined = f"{name} {desc} {source} {location}"
+    return any(kw in combined for kw in BLOCKED_EVENT_KEYWORDS)
+
+
 def is_sandakan_event(item: Dict[str, Any]) -> bool:
     """
-    地区过滤：严格仅保留山打根地区活动，剔除亚庇、保佛、兵南邦、斗湖等非山打根记录。
-    判断规则：
+    地区与黑名单过滤：
+    0. 命中永久黑名单的虚假/不实活动（如 KOPI WALK 2027 - SANDAKAN）一律坚决剔除；
     1. 若地点明确包含非山打根城市（如 亚庇、保佛、兵南邦 等）且未在山打根举行，则坚决剔除；
     2. 若全文包含外地城市标签且地点未明确指明山打根，坚决剔除；
     3. 保留明确山打根地标或通用合法活动。
     """
+    if is_blocked_event(item):
+        return False
+
     name = (item.get("name") or "").lower()
     location = (item.get("location") or "").lower()
     desc = (item.get("desc") or "").lower()
@@ -345,9 +367,9 @@ def sync_events_archive(
         except Exception as e:
             logger.warning(f"Failed to read {archive_file}: {e}")
 
-    # 严格地区过滤：只保留山打根活动，彻底剔除亚庇、保佛、兵南邦等外地记录
-    archive_events = [e for e in archive_events if is_sandakan_event(e)]
-    incoming_events = [e for e in incoming_events if is_sandakan_event(e)]
+    # 严格黑名单与地区过滤：剔除已拉黑的假活动，且只保留山打根活动
+    archive_events = [e for e in archive_events if not is_blocked_event(e) and is_sandakan_event(e)]
+    incoming_events = [e for e in incoming_events if not is_blocked_event(e) and is_sandakan_event(e)]
 
     # 归档库自身内部去重合并（按“起始日期 + 地标/核心词重叠或标题相似度 >= 0.50”合并冗余条目，保留最早的 first_seen_date）
     deduped_archive: List[Dict[str, Any]] = []
@@ -1061,7 +1083,7 @@ class GDriveMarkdownReader:
         Removes all BM bilingual splitting and URL extraction.
         """
         text = self.clean_escapes(markdown_text)
-        tag_re = re.compile(r'(?:^|\s+|[-*•]?\s*)\*{0,2}【(通告类型|通告标题|详细内容|发布机构|正文|来源|状态|活动名称|活动日期|活动时间|活动地点|活动内容|主办单位|标题|新闻标题)】\*{0,2}[：:]?\s*')
+        tag_re = re.compile(r'(?:^|\s+|[-*•]?\s*)\*{0,2}【(通告类型|通告标题|详细内容|发布机构|正文|来源|状态|活动名称|活动日期|活动时间|活动地点|活动内容|主办单位|活动目的与亮点|参与与咨询方式|标题|新闻标题)】\*{0,2}[：:]?\s*')
 
         self.parsed_utilities = []
         news_items = []
@@ -1330,10 +1352,20 @@ class GDriveMarkdownReader:
                         clean_organizer = re.split(r'[\r\n]+', raw_organizer)[0].strip()
                         clean_organizer = re.split(r'(?:\[\d+\]|\d+[\.、])', clean_organizer)[0].strip()
                         clean_organizer = re.sub(r'[\s\-\—\–\|]+$', '', clean_organizer).strip()
-                        if not clean_organizer:
+                        raw_ev_src = tags.get("来源", "").strip()
+                        if (not clean_organizer or clean_organizer == "暂未公布") and raw_ev_src:
+                            clean_organizer = raw_ev_src
+                        elif not clean_organizer:
                             clean_organizer = "官方通告"
 
-                        ev_desc = tags.get("活动内容", "")
+                        desc_parts = [tags.get("活动内容", "").strip()]
+                        highlights = tags.get("活动目的与亮点", "").strip()
+                        participation = tags.get("参与与咨询方式", "").strip()
+                        if highlights:
+                            desc_parts.append(f"活动亮点：{highlights}")
+                        if participation:
+                            desc_parts.append(f"参与与咨询：{participation}")
+                        ev_desc = "\n\n".join(p for p in desc_parts if p)
                         full_ev_text = f"{e_name} {ev_desc} {tags.get('活动地点', '')}"
                         m_tel = re.search(r'(?:电话|热线|联络|咨询|Tel|WhatsApp|Hubungi)?\s*[:：]?\s*(\+?60[\s\-]?\d{1,2}[\s\-]?\d{6,8}|0\d{1,2}[\s\-]?\d{6,8})', full_ev_text, re.IGNORECASE)
                         ev_tel = m_tel.group(1).strip() if m_tel else ""
@@ -1475,10 +1507,20 @@ class GDriveMarkdownReader:
                     clean_organizer = re.split(r'[\r\n]+', raw_organizer)[0].strip()
                     clean_organizer = re.split(r'(?:\[\d+\]|\d+[\.、])', clean_organizer)[0].strip()
                     clean_organizer = re.sub(r'[\s\-\—\–\|]+$', '', clean_organizer).strip()
-                    if not clean_organizer:
+                    raw_ev_src = tags.get("来源", "").strip()
+                    if (not clean_organizer or clean_organizer == "暂未公布") and raw_ev_src:
+                        clean_organizer = raw_ev_src
+                    elif not clean_organizer:
                         clean_organizer = "官方通告"
 
-                    ev_desc = tags.get("活动内容", "")
+                    desc_parts = [tags.get("活动内容", "").strip()]
+                    highlights = tags.get("活动目的与亮点", "").strip()
+                    participation = tags.get("参与与咨询方式", "").strip()
+                    if highlights:
+                        desc_parts.append(f"活动亮点：{highlights}")
+                    if participation:
+                        desc_parts.append(f"参与与咨询：{participation}")
+                    ev_desc = "\n\n".join(p for p in desc_parts if p)
                     full_ev_text = f"{e_name} {ev_desc} {tags.get('活动地点', '')}"
                     m_tel = re.search(r'(?:电话|热线|联络|咨询|Tel|WhatsApp|Hubungi)?\s*[:：]?\s*(\+?60[\s\-]?\d{1,2}[\s\-]?\d{6,8}|0\d{1,2}[\s\-]?\d{6,8})', full_ev_text, re.IGNORECASE)
                     ev_tel = m_tel.group(1).strip() if m_tel else ""
@@ -2087,8 +2129,16 @@ class GDriveMarkdownReader:
             loc_str = meta.get("location", "Sandakan Community Centre")
             tel_str = meta.get("tel", "089-272161")
 
+            if is_blocked_event({
+                "name": ev.title,
+                "desc": ev.body,
+                "location": loc_str,
+                "source": ", ".join(ev.sources) if ev.sources else ""
+            }):
+                continue
+
             item = {
-                "id": idx,
+                "id": len(formatted_events) + 1,
                 "month": month_s,
                 "day": day_s,
                 "full_date": ev_date_str,

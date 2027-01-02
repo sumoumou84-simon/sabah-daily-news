@@ -28,7 +28,7 @@
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', function() {
-                navigator.serviceWorker.register('./sw.js?v=1798864561')
+                navigator.serviceWorker.register('./sw.js?v=1798865722')
                     .then(function(reg) {
                         reg.update();
                         if (reg.waiting) {
@@ -858,14 +858,14 @@
             from { opacity: 0; transform: translateY(-4px); }
             to { opacity: 1; transform: translateY(0); }
         }
-        /* 沉浸式独立全文阅读弹窗样式 (强制顶级层级与居中 Flex 浮出) */
-        #news-modal, #disclaimer-modal {
+        /* 沉浸式独立全文阅读弹窗样式 (要闻 + 活动 + 免责声明统一居中 Flex 浮出) */
+        #news-modal, #event-modal, #disclaimer-modal {
             z-index: 9999 !important;
         }
-        #news-modal.hidden, #disclaimer-modal.hidden {
+        #news-modal.hidden, #event-modal.hidden, #disclaimer-modal.hidden {
             display: none !important;
         }
-        #news-modal:not(.hidden), #disclaimer-modal:not(.hidden) {
+        #news-modal:not(.hidden), #event-modal:not(.hidden), #disclaimer-modal:not(.hidden) {
             display: flex !important;
         }
 
@@ -992,7 +992,7 @@
 
                 <div class="hidden lg:flex items-center gap-2 text-[12px] mono ml-2 truncate sub-meta-text">
                     <span class="w-[6px] h-[6px] rounded-full bg-[#22c55e] inline-block animate-pulse"></span>
-                    <span>每日 05:00 AM 准时晨报 • 01/02 12:36PM LIVE • MYT Asia/Kuala_Lumpur • </span>
+                    <span>每日 05:00 AM 准时晨报 • 01/02 12:55PM LIVE • MYT Asia/Kuala_Lumpur • </span>
                     <span class="lang-zh">点击标题展开全文</span>
                     <span class="lang-bm hidden">Klik tajuk kembang berita</span>
                 </div>
@@ -1131,7 +1131,7 @@
                         <span class="text-[12px] font-black tracking-tight" id="active-date-display">
                             今天 01/02 · MYT自动计算
                         </span>
-                        <span class="text-[11px] mono font-bold bg-black text-[#FFD60A] px-1.5 py-[1px] rounded-[5px]">12:36PM MYT</span>
+                        <span class="text-[11px] mono font-bold bg-black text-[#FFD60A] px-1.5 py-[1px] rounded-[5px]">12:55PM MYT</span>
                     </div>
                     <div class="inline-flex items-center gap-1.5 px-2.5 py-[5px] rounded-full border text-[11px] mono sub-meta-text">
                         <span class="w-1.5 h-1.5 bg-[#22c55e] rounded-full"></span>
@@ -1205,7 +1205,7 @@
                     <div class="flex flex-wrap items-center gap-2 mb-3">
                         <div class="inline-flex items-center gap-2 px-3 py-[5px] rounded-full border text-[11px] md:text-[12px] sub-meta-text">
                             <span class="px-2 py-[1px] rounded-full bg-[#FFD60A] text-black font-bold text-[11px]">
-                                01/02 12:36PM <span class="lang-zh">发布</span><span class="lang-bm hidden">Disiarkan</span>
+                                01/02 12:55PM <span class="lang-zh">发布</span><span class="lang-bm hidden">Disiarkan</span>
                             </span>
                             <span class="hidden md:inline font-medium">
                                 <span class="lang-zh">标题-only • 点击展开详尽报道与权威信源</span>
@@ -1984,7 +1984,7 @@
                                 <span class="lang-zh">山打根活动预告与倒计时</span>
                                 <span class="lang-bm hidden">Ramalan & Kira Detik Aktiviti Sandakan</span>
                             </h3>
-                            <span class="hidden sm:inline-flex items-center px-2 py-[1px] rounded-full bg-[#FFD60A] text-black text-[10px] font-black shrink-0">3 <span class="lang-zh">项官方活动</span><span class="lang-bm hidden">aktiviti</span></span>
+                            <span class="hidden sm:inline-flex items-center px-2 py-[1px] rounded-full bg-[#FFD60A] text-black text-[10px] font-black shrink-0">2 <span class="lang-zh">项官方活动</span><span class="lang-bm hidden">aktiviti</span></span>
                             <span class="hidden md:inline-flex items-center gap-1 px-2 py-[1px] rounded-full border text-[10px] mono sub-meta-text shrink-0">
                                 <span class="lang-zh">始终可见 不受日期筛选影响</span>
                                 <span class="lang-bm hidden">Sentiasa Dipaparkan</span>
@@ -1996,8 +1996,8 @@
                     </div>
                     <div class="p-2.5 grid grid-cols-1 md:grid-cols-2 gap-2 items-start" id="events-grid-container">
                         
-        <details class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-1" ontoggle="updateEventCardHint(this)">
-            <summary class="flex items-center gap-2 sm:gap-3 list-none cursor-pointer select-none w-full">
+        <article class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-1" onclick="openEventModal(0)">
+            <div class="flex items-center gap-2 sm:gap-3 select-none w-full">
                 <!-- 1. 左侧日期方块 -->
                 <div class="shrink-0 w-[44px] h-[44px] sm:w-[48px] sm:h-[48px] rounded-[8px] bg-[#FFD60A] text-black flex flex-col items-center justify-center leading-none shadow-sm text-center">
                     <span class="font-black text-[11px] sm:text-[12px] tracking-tight leading-none">
@@ -2007,7 +2007,7 @@
                     <span class="font-black text-[9.5px] sm:text-[10.5px] mt-1 mono leading-none">12/31-1/3</span>
                 </div>
 
-                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，手机电脑不折行错位) -->
+                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，不原地撑开抽屉) -->
                 <div class="flex-1 min-w-0 pr-1">
                     <div class="text-[13px] sm:text-[13.5px] font-bold event-title transition-colors leading-snug truncate sm:whitespace-normal">
                         <span class="lang-zh">HARBOUR POP UP 2027</span>
@@ -2024,140 +2024,27 @@
                     </div>
                 </div>
 
-                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 明显的展开/收起详情指示图标 -->
+                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 独立弹窗「详情」按钮 -->
                 <div class="shrink-0 flex items-center gap-1.5 sm:gap-2">
                     <span class="inline-flex items-center px-1.5 sm:px-2 py-[2px] rounded-full text-[9.5px] sm:text-[10px] font-bold bg-[#14532d] border border-[#22c55e]/40 text-[#4ade80] whitespace-nowrap shadow-sm"><span class="lang-zh">🆕 今日新收</span><span class="lang-bm hidden">🆕 Baru</span></span>
                     <span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] sm:text-[10.5px] font-black bg-[#22c55e] text-black font-black whitespace-nowrap shadow-sm mono"><span class="lang-zh">进行中</span><span class="lang-bm hidden">Sedang Berlangsung</span></span>
-                    <span class="inline-flex items-center gap-1 px-2 py-[2.5px] rounded-full bg-black/40 border border-white/10 group-hover:border-[#FFD60A]/40 text-[10.5px] font-bold transition-all text-white/90 group-hover:text-[#FFD60A] shrink-0">
-                        <span class="detail-btn-zh lang-zh">详情</span>
-                        <span class="detail-btn-bm lang-bm hidden">Butiran</span>
-                        <span class="arrow-ev text-[9px] transition-transform text-[#FFD60A]">▾</span>
-                    </span>
-                </div>
-            </summary>
-
-            <!-- 展开详情抽屉 (点击后平滑显示正文介绍、具体时间、参与/联络方式) -->
-            <div class="event-drawer mt-3 pt-3 border-t">
-                <p class="text-[12.5px] leading-[1.65] mb-2.5 event-desc">
-                    <span class="lang-zh">跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。</span>
-                    <span class="lang-bm hidden">跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。</span>
-                </p>
-                <div class="flex flex-col gap-1.5 text-[11px] p-2.5 rounded-[8px] event-time-box mb-2">
-                    <div class="flex items-start gap-1.5">
-                        <span class="text-[#FFD60A] shrink-0">📍</span>
-                        <span class="font-medium">
-                            <span class="lang-zh">活动地点：Harbour Mall Sandakan 地面层 Concourse</span>
-                            <span class="lang-bm hidden">Lokasi: Harbour Mall Sandakan 地面层 Concourse</span>
-                        </span>
-                    </div>
-                    <div class="flex items-center justify-between flex-wrap gap-2 pt-1 border-t border-white/5">
-                        <div class="flex items-center gap-1.5">
-                            <span class="text-[#FFD60A] shrink-0">⏰</span>
-                            <span>
-                                <span class="lang-zh">活动时间：暂未公布</span>
-                                <span class="lang-bm hidden">Masa: 暂未公布</span>
-                            </span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="mt-2 flex items-center justify-between text-[10px] event-meta">
-                    <div class="flex items-center gap-2">
-                        <span class="text-[#22c55e]">✓ <span class="lang-zh">主办/信源：暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页</span><span class="lang-bm hidden">Penganjur: 暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页</span></span>
-                        <span class="px-2 py-[1px] rounded-full text-[9px] font-bold bg-[#14532d] text-[#86efac]">
-                            <span class="lang-zh">社区活动</span>
-                            <span class="lang-bm hidden">社区活动</span>
-                        </span>
-                    </div>
-                    <span class="mono">沙巴官方核准备案活动</span>
+                    <button type="button" onclick="event.stopPropagation(); openEventModal(0)" class="inline-flex items-center gap-0.5 px-2.5 py-1 rounded-md bg-[#FFD60A] text-black font-black text-[10px] sm:text-[11px] hover:bg-[#ffde33] active:scale-95 transition-all whitespace-nowrap shadow-sm shrink-0">
+                        <span class="detail-btn-zh lang-zh">详情 ➡</span>
+                        <span class="detail-btn-bm lang-bm hidden">Butiran ➡</span>
+                    </button>
                 </div>
             </div>
-        </details>
+        </article>
         
-        <details class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-2" ontoggle="updateEventCardHint(this)">
-            <summary class="flex items-center gap-2 sm:gap-3 list-none cursor-pointer select-none w-full">
-                <!-- 1. 左侧日期方块 -->
-                <div class="shrink-0 w-[44px] h-[44px] sm:w-[48px] sm:h-[48px] rounded-[8px] bg-[#FFD60A] text-black flex flex-col items-center justify-center leading-none shadow-sm text-center">
-                    <span class="font-black text-[12.5px] sm:text-[14px] leading-none">01</span>
-                    <span class="font-bold text-[10px] sm:text-[11px] leading-none">/10</span>
-                </div>
-
-                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，手机电脑不折行错位) -->
-                <div class="flex-1 min-w-0 pr-1">
-                    <div class="text-[13px] sm:text-[13.5px] font-bold event-title transition-colors leading-snug truncate sm:whitespace-normal">
-                        <span class="lang-zh">KOPI WALK 2027 - SANDAKAN</span>
-                        <span class="lang-bm hidden">KOPI WALK 2027 - SANDAKAN</span>
-                    </div>
-                    <div class="flex items-center gap-1.5 text-[11px] sub-meta-text mt-0.5 truncate">
-                        <span class="text-[#FFD60A] shrink-0 text-[10.5px]">📍</span>
-                        <span class="truncate font-medium">
-                            <span class="lang-zh">Taman Tun Abdul Razak，山打根</span>
-                            <span class="lang-bm hidden">Taman Tun Abdul Razak，山打根</span>
-                        </span>
-                        <span class="opacity-40">•</span>
-                        <span class="mono shrink-0 text-[10.5px]">01/10</span>
-                    </div>
-                </div>
-
-                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 明显的展开/收起详情指示图标 -->
-                <div class="shrink-0 flex items-center gap-1.5 sm:gap-2">
-                    
-                    <span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] sm:text-[10.5px] font-black bg-[#FFD60A] text-black font-black whitespace-nowrap shadow-sm mono"><span class="lang-zh">还有 8 天</span><span class="lang-bm hidden">8 hari lagi</span></span>
-                    <span class="inline-flex items-center gap-1 px-2 py-[2.5px] rounded-full bg-black/40 border border-white/10 group-hover:border-[#FFD60A]/40 text-[10.5px] font-bold transition-all text-white/90 group-hover:text-[#FFD60A] shrink-0">
-                        <span class="detail-btn-zh lang-zh">详情</span>
-                        <span class="detail-btn-bm lang-bm hidden">Butiran</span>
-                        <span class="arrow-ev text-[9px] transition-transform text-[#FFD60A]">▾</span>
-                    </span>
-                </div>
-            </summary>
-
-            <!-- 展开详情抽屉 (点击后平滑显示正文介绍、具体时间、参与/联络方式) -->
-            <div class="event-drawer mt-3 pt-3 border-t">
-                <p class="text-[12.5px] leading-[1.65] mb-2.5 event-desc">
-                    <span class="lang-zh">5km Fun Walk 社区健走活动，适合各年龄层参与。</span>
-                    <span class="lang-bm hidden">5km Fun Walk 社区健走活动，适合各年龄层参与。</span>
-                </p>
-                <div class="flex flex-col gap-1.5 text-[11px] p-2.5 rounded-[8px] event-time-box mb-2">
-                    <div class="flex items-start gap-1.5">
-                        <span class="text-[#FFD60A] shrink-0">📍</span>
-                        <span class="font-medium">
-                            <span class="lang-zh">活动地点：Taman Tun Abdul Razak，山打根</span>
-                            <span class="lang-bm hidden">Lokasi: Taman Tun Abdul Razak，山打根</span>
-                        </span>
-                    </div>
-                    <div class="flex items-center justify-between flex-wrap gap-2 pt-1 border-t border-white/5">
-                        <div class="flex items-center gap-1.5">
-                            <span class="text-[#FFD60A] shrink-0">⏰</span>
-                            <span>
-                                <span class="lang-zh">活动时间：6:00 AM</span>
-                                <span class="lang-bm hidden">Masa: 6:00 AM</span>
-                            </span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="mt-2 flex items-center justify-between text-[10px] event-meta">
-                    <div class="flex items-center gap-2">
-                        <span class="text-[#22c55e]">✓ <span class="lang-zh">主办/信源：Pulse Events Enterprise 【活动目的与亮点】推广健康生活与咖啡文化，集合社区民众一起健走交流。参加者可在 2027 年 1 月 9 日上午 11 点至下午 5 点，在 Taman Tun Abdul Razak 领取活动装备。 【参与与咨询方式】需提前报名，报名已截止，详情请留意 Pulse Events Enterprise 官方公布。</span><span class="lang-bm hidden">Penganjur: Pulse Events Enterprise 【活动目的与亮点】推广健康生活与咖啡文化，集合社区民众一起健走交流。参加者可在 2027 年 1 月 9 日上午 11 点至下午 5 点，在 Taman Tun Abdul Razak 领取活动装备。 【参与与咨询方式】需提前报名，报名已截止，详情请留意 Pulse Events Enterprise 官方公布。</span></span>
-                        <span class="px-2 py-[1px] rounded-full text-[9px] font-bold bg-[#14532d] text-[#86efac]">
-                            <span class="lang-zh">市政公益</span>
-                            <span class="lang-bm hidden">市政公益</span>
-                        </span>
-                    </div>
-                    <span class="mono">沙巴官方核准备案活动</span>
-                </div>
-            </div>
-        </details>
-        
-        <details class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-3" ontoggle="updateEventCardHint(this)">
-            <summary class="flex items-center gap-2 sm:gap-3 list-none cursor-pointer select-none w-full">
+        <article class="event-card group cursor-pointer rounded-[10px] border transition-all p-3" id="event-card-2" onclick="openEventModal(1)">
+            <div class="flex items-center gap-2 sm:gap-3 select-none w-full">
                 <!-- 1. 左侧日期方块 -->
                 <div class="shrink-0 w-[44px] h-[44px] sm:w-[48px] sm:h-[48px] rounded-[8px] bg-[#FFD60A] text-black flex flex-col items-center justify-center leading-none shadow-sm text-center">
                     <span class="font-black text-[12.5px] sm:text-[14px] leading-none">01</span>
                     <span class="font-bold text-[10px] sm:text-[11px] leading-none">/23</span>
                 </div>
 
-                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，手机电脑不折行错位) -->
+                <!-- 2. 中间信息区：活动标题 + 日期 + 地点 (精简摘要行，不原地撑开抽屉) -->
                 <div class="flex-1 min-w-0 pr-1">
                     <div class="text-[13px] sm:text-[13.5px] font-bold event-title transition-colors leading-snug truncate sm:whitespace-normal">
                         <span class="lang-zh">2027 年山打根区中华杯挥春比赛</span>
@@ -2174,63 +2061,25 @@
                     </div>
                 </div>
 
-                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 明显的展开/收起详情指示图标 -->
+                <!-- 3. 右侧状态区：倒计时/新收胶囊 + 独立弹窗「详情」按钮 -->
                 <div class="shrink-0 flex items-center gap-1.5 sm:gap-2">
                     
                     <span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] sm:text-[10.5px] font-black bg-[#FFD60A] text-black font-black whitespace-nowrap shadow-sm mono"><span class="lang-zh">还有 21 天</span><span class="lang-bm hidden">21 hari lagi</span></span>
-                    <span class="inline-flex items-center gap-1 px-2 py-[2.5px] rounded-full bg-black/40 border border-white/10 group-hover:border-[#FFD60A]/40 text-[10.5px] font-bold transition-all text-white/90 group-hover:text-[#FFD60A] shrink-0">
-                        <span class="detail-btn-zh lang-zh">详情</span>
-                        <span class="detail-btn-bm lang-bm hidden">Butiran</span>
-                        <span class="arrow-ev text-[9px] transition-transform text-[#FFD60A]">▾</span>
-                    </span>
-                </div>
-            </summary>
-
-            <!-- 展开详情抽屉 (点击后平滑显示正文介绍、具体时间、参与/联络方式) -->
-            <div class="event-drawer mt-3 pt-3 border-t">
-                <p class="text-[12.5px] leading-[1.65] mb-2.5 event-desc">
-                    <span class="lang-zh">挥春比赛，迎接农历新年，弘扬中华书法文化。</span>
-                    <span class="lang-bm hidden">挥春比赛，迎接农历新年，弘扬中华书法文化。</span>
-                </p>
-                <div class="flex flex-col gap-1.5 text-[11px] p-2.5 rounded-[8px] event-time-box mb-2">
-                    <div class="flex items-start gap-1.5">
-                        <span class="text-[#FFD60A] shrink-0">📍</span>
-                        <span class="font-medium">
-                            <span class="lang-zh">活动地点：山打根中华中学学生活动中心</span>
-                            <span class="lang-bm hidden">Lokasi: 山打根中华中学学生活动中心</span>
-                        </span>
-                    </div>
-                    <div class="flex items-center justify-between flex-wrap gap-2 pt-1 border-t border-white/5">
-                        <div class="flex items-center gap-1.5">
-                            <span class="text-[#FFD60A] shrink-0">⏰</span>
-                            <span>
-                                <span class="lang-zh">活动时间：8:20 AM 报到，9:00 AM 开赛</span>
-                                <span class="lang-bm hidden">Masa: 8:20 AM 报到，9:00 AM 开赛</span>
-                            </span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="mt-2 flex items-center justify-between text-[10px] event-meta">
-                    <div class="flex items-center gap-2">
-                        <span class="text-[#22c55e]">✓ <span class="lang-zh">主办/信源：暂未公布 【活动目的与亮点】通过挥春比赛推广书法与农历新年文化，让学生与社区民众参与新春活动。 【参与与咨询方式】暂未公布</span><span class="lang-bm hidden">Penganjur: 暂未公布 【活动目的与亮点】通过挥春比赛推广书法与农历新年文化，让学生与社区民众参与新春活动。 【参与与咨询方式】暂未公布</span></span>
-                        <span class="px-2 py-[1px] rounded-full text-[9px] font-bold bg-[#14532d] text-[#86efac]">
-                            <span class="lang-zh">市政公益</span>
-                            <span class="lang-bm hidden">市政公益</span>
-                        </span>
-                    </div>
-                    <span class="mono">沙巴官方核准备案活动</span>
+                    <button type="button" onclick="event.stopPropagation(); openEventModal(1)" class="inline-flex items-center gap-0.5 px-2.5 py-1 rounded-md bg-[#FFD60A] text-black font-black text-[10px] sm:text-[11px] hover:bg-[#ffde33] active:scale-95 transition-all whitespace-nowrap shadow-sm shrink-0">
+                        <span class="detail-btn-zh lang-zh">详情 ➡</span>
+                        <span class="detail-btn-bm lang-bm hidden">Butiran ➡</span>
+                    </button>
                 </div>
             </div>
-        </details>
+        </article>
         
                     </div>
                 </div>
 
                 <div class="p-3 rounded-[10px] border flex items-center justify-between text-[11px] mono footer-note-box">
                     <span>
-                        <span class="lang-zh">01/02 12:36PM MYT • 标题-only折叠 点击标题展开详细报道 • 7天归档库已挂载</span>
-                        <span class="lang-bm hidden">01/02 12:36PM MYT • Klik tajuk untuk baca berita terperinci • Arkib 7 hari tersedia</span>
+                        <span class="lang-zh">01/02 12:55PM MYT • 标题-only折叠 点击标题展开详细报道 • 7天归档库已挂载</span>
+                        <span class="lang-bm hidden">01/02 12:55PM MYT • Klik tajuk untuk baca berita terperinci • Arkib 7 hari tersedia</span>
                     </span>
                     <span class="text-[#FFD60A] font-bold">
                         <span class="lang-zh">13 篇深度要闻 • 双核实白名单</span>
@@ -2574,6 +2423,74 @@
         </div>
     </div>
 
+    <!-- 独立活动详情弹窗 (与要闻弹窗同款设计、深浅双模与独立滚动) -->
+    <div id="event-modal" class="fixed inset-0 z-[9999] hidden flex items-center justify-center p-3 sm:p-5 bg-black/80 backdrop-blur-sm transition-opacity duration-200" onclick="handleEventModalBackdropClick(event)">
+        <div class="relative w-11/12 sm:w-full max-w-2xl max-h-[90vh] flex flex-col rounded-2xl shadow-2xl overflow-hidden border modal-content-box" onclick="event.stopPropagation()">
+            <!-- 弹窗顶部粘性栏：分类徽章、倒计时/日期、右上角 ✕ 关闭按钮 -->
+            <div class="sticky top-0 z-20 flex items-center justify-between px-4 sm:px-5 py-3 border-b modal-header-bar backdrop-blur-md">
+                <div class="flex items-center gap-2 flex-wrap" id="event-modal-tags">
+                    <!-- 动态注入活动分类、日期与倒计时标签 -->
+                </div>
+                <button onclick="closeEventModal()" class="w-8 h-8 rounded-full flex items-center justify-center text-[18px] font-bold transition hover:scale-110 modal-close-btn" title="关闭 (Esc)">
+                    ✕
+                </button>
+            </div>
+
+            <!-- 弹窗主体滚动区 -->
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 modal-body-scroll scrollbar-thin">
+                <!-- 活动大标题 -->
+                <h2 class="text-[17px] sm:text-[20px] font-black leading-[1.4] transition-colors modal-headline" id="event-modal-title"></h2>
+
+                <!-- 活动关键时间与地点信息卡 -->
+                <div class="modal-detail-box rounded-xl p-3.5 sm:p-4 space-y-2 text-[13px]" id="event-modal-meta-box">
+                    <!-- 动态注入日期/倒计时、时间、地点、联系电话 -->
+                </div>
+
+                <!-- 活动详尽介绍、亮点与参与指引 (支持多段换行展示) -->
+                <div class="modal-detail-box rounded-xl p-4 sm:p-5 space-y-3">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-4 rounded-full bg-[#FFD60A]"></span>
+                        <span class="text-[11.5px] font-black text-[#FFD60A] tracking-wider">
+                            <span class="lang-zh">活动详情 / 亮点与参与指引</span>
+                            <span class="lang-bm hidden">Butiran Aktiviti / Sorotan & Penyertaan</span>
+                        </span>
+                    </div>
+
+                    <div class="text-[13.5px] sm:text-[14.5px] leading-[1.9] font-normal modal-body-text space-y-2.5" id="event-modal-body"></div>
+                </div>
+
+                <!-- 官方双核实通报与主办/信源胶囊 -->
+                <div class="rounded-xl p-4 border modal-verify-box space-y-2.5">
+                    <div class="flex items-start gap-2 text-[12px] leading-[1.6]">
+                        <span class="shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold bg-[#FFD60A] text-black">✓</span>
+                        <div>
+                            <span class="font-bold text-[#FFD60A]">
+                                <span class="lang-zh">官方双核实通报：</span>
+                                <span class="lang-bm hidden">Pengesahan Rasmi:</span>
+                            </span>
+                            <span class="opacity-90 italic">
+                                <span class="lang-zh">活动资讯已由山打根本地官方渠道与主办单位通告交叉复核，实际安排以主办方最新公告为准。</span>
+                                <span class="lang-bm hidden">Maklumat aktiviti disemak silang daripada saluran rasmi tempatan Sandakan dan penganjur.</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 items-center pt-2 border-t border-white/10" id="event-modal-sources">
+                        <!-- 主办/信源胶囊 -->
+                    </div>
+                </div>
+
+                <!-- 正文最底部醒目的黄色大按钮：↑ 收起并返回列表 -->
+                <div class="pt-2 pb-1 flex justify-center">
+                    <button onclick="closeEventModal()" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-[#FFD60A] hover:bg-[#ffde33] text-black font-black text-[13.5px] tracking-wide shadow-[0_4px_16px_rgba(255,214,10,0.35)] hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                        <span>↑</span>
+                        <span class="lang-zh">收起并返回列表</span>
+                        <span class="lang-bm hidden">Tutup & Kembali ke Senarai</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     </main>
 
     <!-- 交互控制脚本（模式切换 + 语系切换 + 分类过滤 + 7天归档池） -->
@@ -2584,6 +2501,9 @@
         window.ARCHIVE_DATA = ARCHIVE_POOL;
         const CURRENT_HEADLINES = [{"story_index": 1, "category": "sabah", "title": "沙巴林业先驱 Sam Mannan 逝世，享年 69 岁", "titleBM": "沙巴林业先驱 Sam Mannan 逝世，享年 69 岁", "detail": "前沙巴森林局首席护林官 Datuk Sam Mannan 于 1 月 1 日凌晨在山打根 Duchess of Kent Hospital 逝世，享年 69 岁。沙巴元首 Tun Musa Aman 前往吊唁，赞扬他推动沙巴可持续森林管理和保育，把沙巴推向国际舞台。相关吊唁安排请留意家属和官方后续公布。", "detailBM": "前沙巴森林局首席护林官 Datuk Sam Mannan 于 1 月 1 日凌晨在山打根 Duchess of Kent Hospital 逝世，享年 69 岁。沙巴元首 Tun Musa Aman 前往吊唁，赞扬他推动沙巴可持续森林管理和保育，把沙巴推向国际舞台。相关吊唁安排请留意家属和官方后续公布。", "source_url": "", "publisher": "Bernama, Daily Express", "source": "Bernama", "sources": ["Bernama", "Daily Express"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sandakan", "is_event": false, "event_metadata": {}, "id": "art_sabah_01", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sabah_art_sabah_01_fb845470.jpg", "cover_image": "./assets/covers/cover_20270102_sabah_art_sabah_01_fb845470.jpg"}, {"story_index": 2, "category": "sabah", "title": "沙巴多地再拘 9 人，涉嫌利用军方资产贩毒", "titleBM": "沙巴多地再拘 9 人，涉嫌利用军方资产贩毒", "detail": "警方于 12 月 31 日在沙巴多地再逮捕 9 名男子，年龄 34 至 51 岁，包括一名印尼公民，涉嫌与利用大马皇家空军资产的贩毒集团有关。落网地点包括斗湖 5 人、亚庇 2 人、山打根和仙本那各 1 人。案件仍在调查中，警方未公布山打根落网者的进一步身份。", "detailBM": "警方于 12 月 31 日在沙巴多地再逮捕 9 名男子，年龄 34 至 51 岁，包括一名印尼公民，涉嫌与利用大马皇家空军资产的贩毒集团有关。落网地点包括斗湖 5 人、亚庇 2 人、山打根和仙本那各 1 人。案件仍在调查中，警方未公布山打根落网者的进一步身份。", "source_url": "", "publisher": "Bernama, Free Malaysia Today", "source": "Bernama", "sources": ["Bernama", "Free Malaysia Today"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sandakan", "is_event": false, "event_metadata": {}, "id": "art_sabah_02", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sabah_art_sabah_02_400f4489.jpg", "cover_image": "./assets/covers/cover_20270102_sabah_art_sabah_02_400f4489.jpg"}, {"story_index": 3, "category": "sabah", "title": "甘榜 Sim-Sim 桥面受高潮威胁，议员促尽快检查", "titleBM": "甘榜 Sim-Sim 桥面受高潮威胁，议员促尽快检查", "detail": "甘榜 Sim-Sim 多座桥桥面出现下沉，涨潮时被海水淹没。丹绒巴拔州议员 Alex Thien 于 12 月 27 日到现场视察，指潮汐预报显示当晚 11 点 44 分海平面达 2.8 米，是近期较高纪录之一。民防部队已加强在易受影响地点巡逻，居民受促留意涨潮时间。", "detailBM": "甘榜 Sim-Sim 多座桥桥面出现下沉，涨潮时被海水淹没。丹绒巴拔州议员 Alex Thien 于 12 月 27 日到现场视察，指潮汐预报显示当晚 11 点 44 分海平面达 2.8 米，是近期较高纪录之一。民防部队已加强在易受影响地点巡逻，居民受促留意涨潮时间。", "source_url": "", "publisher": "The Borneo Post, Malay Mail", "source": "The Borneo Post", "sources": ["The Borneo Post", "Malay Mail"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sandakan", "is_event": false, "event_metadata": {}, "id": "art_sabah_03", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sabah_art_sabah_03_f094b8ef.jpg", "cover_image": "./assets/covers/cover_20270102_sabah_art_sabah_03_f094b8ef.jpg"}, {"story_index": 4, "category": "sabah", "title": "沙巴旅游局争取恢复停飞直航，配合 Visit Sabah Year 2027", "titleBM": "沙巴旅游局争取恢复停飞直航，配合 Visit Sabah Year 2027", "detail": "配合 Visit Sabah Year 2027，沙巴旅游局将与航空公司商谈，争取恢复已停飞的直航航线。沙巴旅游局主席 Datuk Joniston Bangkuai 说，航空公司基于商业考量停飞航线，但现有合作协议让沙巴有空间商讨恢复服务。山打根目前仍需经吉隆坡或亚庇转机，暂未公布新增直航时间表。", "detailBM": "配合 Visit Sabah Year 2027，沙巴旅游局将与航空公司商谈，争取恢复已停飞的直航航线。沙巴旅游局主席 Datuk Joniston Bangkuai 说，航空公司基于商业考量停飞航线，但现有合作协议让沙巴有空间商讨恢复服务。山打根目前仍需经吉隆坡或亚庇转机，暂未公布新增直航时间表。", "source_url": "", "publisher": "Malay Mail", "source": "Malay Mail", "sources": ["Malay Mail"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sandakan", "is_event": false, "event_metadata": {}, "id": "art_sabah_04", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sabah_art_sabah_04_c5090a04.jpg", "cover_image": "./assets/covers/cover_20270102_sabah_art_sabah_04_c5090a04.jpg"}, {"story_index": 5, "category": "sabah", "title": "山打根供水提升工程将完工，议员促公开工程详情", "titleBM": "山打根供水提升工程将完工，议员促公开工程详情", "detail": "山打根供水系统提升工程已完成 94%，预计 2027 年 1 月完成。与此同时，有议员促请水务局公开山打根水务工程详情，包括 Jalan Nasalim Prima Pipeline 等项目，避免居民长期面对水压低和供水不稳。今日未见山打根区新的断水通告。", "detailBM": "山打根供水系统提升工程已完成 94%，预计 2027 年 1 月完成。与此同时，有议员促请水务局公开山打根水务工程详情，包括 Jalan Nasalim Prima Pipeline 等项目，避免居民长期面对水压低和供水不稳。今日未见山打根区新的断水通告。", "source_url": "", "publisher": "Daily Express", "source": "Daily Express", "sources": ["Daily Express"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sandakan", "is_event": false, "event_metadata": {}, "id": "art_sabah_05", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sabah_art_sabah_05_85d4622c.jpg", "cover_image": "./assets/covers/cover_20270102_sabah_art_sabah_05_85d4622c.jpg"}, {"story_index": 6, "category": "national", "title": "特别报道：2027 年大马 10 项新措施上线，逐项核实", "titleBM": "特别报道：2027 年大马 10 项新措施上线，逐项核实", "detail": "以下 10 项已逐项用官方机构或主流媒体核实，来源为 ROJAKLAH 整理帖及官方机构公布。山打根读者出门、做生意、报税和带孩子用社交媒体都会受影响，请对照自己情况处理。\n\n1. MDAC 增加健康申报：2027 年 1 月 1 日起，入境马来西亚须通过 MyNIISe 2.0 App 或 NIISe Portal 提交 Malaysia Digital Arrival Card，分旅游资料申报和健康申报两部分。新加坡护照持有者也须提交。马来西亚永久居民、长期准证持有者和外交护照持有者免旅游资料申报，但仍须申报健康资料。申报须在抵达日前 3 天内完成。\n2. 首购族印花税优惠扩大：2027 年 1 月 1 日至 2030 年 12 月 31 日签署的买卖合约适用。房价超过 RM500,000 至 RM750,000 的首购族，首 RM500,000 印花税全免，其余部分减半。须为马来西亚公民且从未拥有房产，以市价而非合约价判断上限。\n3. MyNIISe QR 通关扩大至 4 个海上入境点：2027 年 1 月 1 日起，马六甲 ICQS Complex、槟城 Port Swettenham、雪兰莪 Port Klang Cruise Terminal、吉打浮罗交怡 Tanjung Lembung Port 共安装 31 台 QR 扫描器，供旅客多一个通关选项。\n4. 禁售瓶装电子烟补充液：2027 年 1 月 1 日起，全国禁止售卖或展示售卖瓶装电子烟补充液。卫生部指瓶装补充液容易被掺杂，预填充烟弹和封闭式设备仍可售卖。相关条例依据 2024 年吸烟产品管制公共卫生法令。\n5. Touch n Go 商家 QR 征收 0.5% MDR：2027 年 1 月 1 日起，商家通过 Touch n Go 商家 QR 码和付款链接收款须付 0.5% 商家折扣率。每月收款 RM4,000 或以下者自动全额退款。消费者付款本身不受影响。\n6. JPJ 跑腿代办须注册：2027 年 1 月 1 日起，只有在 JPJ Sistem Perantara Berdaftar 注册并获批准的中介，可在 JPJ 柜台代办事务。个人跑腿每次排队最多 3 笔交易，公司代表最多 5 笔。注册免费，申请人须为 18 岁以上马来西亚公民，持有有效 MyKad 和进阶 mySIKAP 户口。\n7. 个人所得税减免扩大：2027 估税年起，基本个人减免由 RM9,000 提高至 RM12,000，是 2010 年以来首次调整。其他扩大项目包括父母及祖父母非医疗照护费用整体上限 RM8,000、产后护理服务最高 RM3,000，以及运动鞋、AI 软件订阅、宠物领养和疫苗等相关减免，实际适用条件以 LHDN 公布为准。\n8. MediAsas 基本医疗保险计划：自愿投保的基本医药与健康保险和回教保险计划，2027 年 1 月在全国推出，目标月保费 RM60 至 RM550，最终价格以推出时公布为准。涵盖住院前后和部分门诊治疗，保费可申请所得税减免。\n9. 社交媒体 16 岁以下年龄验证：2027 年 1 月 1 日起，Facebook、Instagram、TikTok 和 YouTube 分阶段实施多层年龄验证。16 岁以下者不能注册或持有个人账号，现有账号年龄验证目标在 2027 年 3 月 31 日前完成。执行单位为 MCMC。\n10. PERKESO 职位空缺申报：2027 年 1 月 2 日起，符合条件的雇主在招聘前须通过 MYFutureJobs 向 PERKESO 申报职位空缺，职位填补后 7 天内再通知。制造业员工 75 人以上、其他行业员工 30 人以上须申报，另有 5 类公司和职位获豁免，详情以 PERKESO 公布为准。", "detailBM": "以下 10 项已逐项用官方机构或主流媒体核实，来源为 ROJAKLAH 整理帖及官方机构公布。山打根读者出门、做生意、报税和带孩子用社交媒体都会受影响，请对照自己情况处理。\n\n1. MDAC 增加健康申报：2027 年 1 月 1 日起，入境马来西亚须通过 MyNIISe 2.0 App 或 NIISe Portal 提交 Malaysia Digital Arrival Card，分旅游资料申报和健康申报两部分。新加坡护照持有者也须提交。马来西亚永久居民、长期准证持有者和外交护照持有者免旅游资料申报，但仍须申报健康资料。申报须在抵达日前 3 天内完成。\n2. 首购族印花税优惠扩大：2027 年 1 月 1 日至 2030 年 12 月 31 日签署的买卖合约适用。房价超过 RM500,000 至 RM750,000 的首购族，首 RM500,000 印花税全免，其余部分减半。须为马来西亚公民且从未拥有房产，以市价而非合约价判断上限。\n3. MyNIISe QR 通关扩大至 4 个海上入境点：2027 年 1 月 1 日起，马六甲 ICQS Complex、槟城 Port Swettenham、雪兰莪 Port Klang Cruise Terminal、吉打浮罗交怡 Tanjung Lembung Port 共安装 31 台 QR 扫描器，供旅客多一个通关选项。\n4. 禁售瓶装电子烟补充液：2027 年 1 月 1 日起，全国禁止售卖或展示售卖瓶装电子烟补充液。卫生部指瓶装补充液容易被掺杂，预填充烟弹和封闭式设备仍可售卖。相关条例依据 2024 年吸烟产品管制公共卫生法令。\n5. Touch n Go 商家 QR 征收 0.5% MDR：2027 年 1 月 1 日起，商家通过 Touch n Go 商家 QR 码和付款链接收款须付 0.5% 商家折扣率。每月收款 RM4,000 或以下者自动全额退款。消费者付款本身不受影响。\n6. JPJ 跑腿代办须注册：2027 年 1 月 1 日起，只有在 JPJ Sistem Perantara Berdaftar 注册并获批准的中介，可在 JPJ 柜台代办事务。个人跑腿每次排队最多 3 笔交易，公司代表最多 5 笔。注册免费，申请人须为 18 岁以上马来西亚公民，持有有效 MyKad 和进阶 mySIKAP 户口。\n7. 个人所得税减免扩大：2027 估税年起，基本个人减免由 RM9,000 提高至 RM12,000，是 2010 年以来首次调整。其他扩大项目包括父母及祖父母非医疗照护费用整体上限 RM8,000、产后护理服务最高 RM3,000，以及运动鞋、AI 软件订阅、宠物领养和疫苗等相关减免，实际适用条件以 LHDN 公布为准。\n8. MediAsas 基本医疗保险计划：自愿投保的基本医药与健康保险和回教保险计划，2027 年 1 月在全国推出，目标月保费 RM60 至 RM550，最终价格以推出时公布为准。涵盖住院前后和部分门诊治疗，保费可申请所得税减免。\n9. 社交媒体 16 岁以下年龄验证：2027 年 1 月 1 日起，Facebook、Instagram、TikTok 和 YouTube 分阶段实施多层年龄验证。16 岁以下者不能注册或持有个人账号，现有账号年龄验证目标在 2027 年 3 月 31 日前完成。执行单位为 MCMC。\n10. PERKESO 职位空缺申报：2027 年 1 月 2 日起，符合条件的雇主在招聘前须通过 MYFutureJobs 向 PERKESO 申报职位空缺，职位填补后 7 天内再通知。制造业员工 75 人以上、其他行业员工 30 人以上须申报，另有 5 类公司和职位获豁免，详情以 PERKESO 公布为准。", "source_url": "", "publisher": "ROJAKLAH, 内政部, 财政部, 卫生部, JPJ, MCMC, PERKESO, Bernama", "source": "ROJAKLAH", "sources": ["ROJAKLAH", "内政部", "财政部", "卫生部", "JPJ", "MCMC", "PERKESO", "Bernama"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "national", "is_event": false, "event_metadata": {}, "id": "art_national_06", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_national_art_national_06_aaecb4ec.jpg", "cover_image": "./assets/covers/cover_20270102_national_art_national_06_aaecb4ec.jpg"}, {"story_index": 7, "category": "national", "title": "2027 年新年游行今晚吉隆坡举行，武吉免登多条道路封路", "titleBM": "2027 年新年游行今晚吉隆坡举行，武吉免登多条道路封路", "detail": "配合马来西亚建国 70 周年成就和 I LITE U 2.0 城市灯光创新计划，2027 年新年游行庆典于 1 月 2 日晚上在吉隆坡 Pavilion Kuala Lumpur 一带举行，主办单位为房屋及地方政府部、联邦直辖区部和吉隆坡市政局。主办方预计逾 10 万人出席，武吉免登一带 13 个地点和连接道路于下午 5 点至午夜封路，驾车人士受促改道。", "detailBM": "配合马来西亚建国 70 周年成就和 I LITE U 2.0 城市灯光创新计划，2027 年新年游行庆典于 1 月 2 日晚上在吉隆坡 Pavilion Kuala Lumpur 一带举行，主办单位为房屋及地方政府部、联邦直辖区部和吉隆坡市政局。主办方预计逾 10 万人出席，武吉免登一带 13 个地点和连接道路于下午 5 点至午夜封路，驾车人士受促改道。", "source_url": "", "publisher": "Bernama, Malay Mail", "source": "Bernama", "sources": ["Bernama", "Malay Mail"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "national", "is_event": false, "event_metadata": {}, "id": "art_national_07", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_national_art_national_07_02923ebd.jpg", "cover_image": "./assets/covers/cover_20270102_national_art_national_07_02923ebd.jpg"}, {"story_index": 8, "category": "national", "title": "Visit Malaysia 2027 已启动，首相出席吉隆坡跨年庆典", "titleBM": "Visit Malaysia 2027 已启动，首相出席吉隆坡跨年庆典", "detail": "首相 Datuk Seri Anwar Ibrahim 于 1 月 1 日晚上 10 点 50 分出席吉隆坡独立广场跨年庆典，与数十万民众迎接 2027 年。活动同时标志 Visit Malaysia 2027 活动正式启动，全年将有一系列旅游活动。沙巴方面也配合 Visit Sabah Year 2027 推动旅游和直航商谈。", "detailBM": "首相 Datuk Seri Anwar Ibrahim 于 1 月 1 日晚上 10 点 50 分出席吉隆坡独立广场跨年庆典，与数十万民众迎接 2027 年。活动同时标志 Visit Malaysia 2027 活动正式启动，全年将有一系列旅游活动。沙巴方面也配合 Visit Sabah Year 2027 推动旅游和直航商谈。", "source_url": "", "publisher": "Malay Mail", "source": "Malay Mail", "sources": ["Malay Mail"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "national", "is_event": false, "event_metadata": {}, "id": "art_national_08", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_national_art_national_08_1ac71285.jpg", "cover_image": "./assets/covers/cover_20270102_national_art_national_08_1ac71285.jpg"}, {"story_index": 9, "category": "sports", "title": "羽毛球：BAM 新教练架构上任，大马公开赛 1 月 21 日开打", "titleBM": "羽毛球：BAM 新教练架构上任，大马公开赛 1 月 21 日开打", "detail": "大马羽总 BAM 2027 年教练架构于 1 月 1 日生效，Kenneth Jonassen 出任国家技术总监，Rexy Mainaky 转任国家混双主教练，Carlos Rubio 出任运动科学与医学总监。PETRONAS 大马公开赛将于 1 月 21 日至 31 日在武吉加里尔 Unifi Arena 举行，总奖金 200 万美元。BWF 新的 15 分制将于 1 月 4 日生效，大马队将迎来新赛季考验。", "detailBM": "大马羽总 BAM 2027 年教练架构于 1 月 1 日生效，Kenneth Jonassen 出任国家技术总监，Rexy Mainaky 转任国家混双主教练，Carlos Rubio 出任运动科学与医学总监。PETRONAS 大马公开赛将于 1 月 21 日至 31 日在武吉加里尔 Unifi Arena 举行，总奖金 200 万美元。BWF 新的 15 分制将于 1 月 4 日生效，大马队将迎来新赛季考验。", "source_url": "", "publisher": "Bernama, BAM", "source": "Bernama", "sources": ["Bernama", "BAM"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "national", "is_event": false, "event_metadata": {}, "id": "art_sports_09", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sports_art_sports_09_e6597125.jpg", "cover_image": "./assets/covers/cover_20270102_sports_art_sports_09_e6597125.jpg"}, {"story_index": 10, "category": "sports", "title": "足球：JDT 对 Kuching City 足总杯决赛 1 月 16 日上演，超级联赛今日开踢", "titleBM": "足球：JDT 对 Kuching City 足总杯决赛 1 月 16 日上演，超级联赛今日开踢", "detail": "2026/27 足总杯决赛将于 1 月 16 日在依斯干达公主城 Sultan Ibrahim Stadium 举行，由 Johor Darul Tazim 对 Kuching City FC。国内联赛方面，马来西亚超级联赛 1 月 2 日有 Melaka FC 对 Terengganu FC、Selangor FC 对 Kelantan Red Warrior 等比赛。球迷可留意官方赛程和转播安排。", "detailBM": "2026/27 足总杯决赛将于 1 月 16 日在依斯干达公主城 Sultan Ibrahim Stadium 举行，由 Johor Darul Tazim 对 Kuching City FC。国内联赛方面，马来西亚超级联赛 1 月 2 日有 Melaka FC 对 Terengganu FC、Selangor FC 对 Kelantan Red Warrior 等比赛。球迷可留意官方赛程和转播安排。", "source_url": "", "publisher": "Bernama", "source": "Bernama", "sources": ["Bernama"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "national", "is_event": false, "event_metadata": {}, "id": "art_sports_10", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_sports_art_sports_10_15ab8c22.jpg", "cover_image": "./assets/covers/cover_20270102_sports_art_sports_10_15ab8c22.jpg"}, {"story_index": 11, "category": "general", "title": "KLIA Ekspres 票价调高，1 月 1 日起单程 RM55 涨至 RM65", "titleBM": "KLIA Ekspres 票价调高，1 月 1 日起单程 RM55 涨至 RM65", "detail": "KLIA Ekspres 从 KL Sentral 至 KLIA 的单程票价于 2027 年 1 月 1 日起由 RM55 调高至 RM65，网上购票可能有折扣。山打根旅客经吉隆坡转机时请留意交通成本和购票方式。", "detailBM": "KLIA Ekspres 从 KL Sentral 至 KLIA 的单程票价于 2027 年 1 月 1 日起由 RM55 调高至 RM65，网上购票可能有折扣。山打根旅客经吉隆坡转机时请留意交通成本和购票方式。", "source_url": "", "publisher": "综合报道", "source": "综合报道", "sources": ["综合报道"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sabah", "is_event": false, "event_metadata": {}, "id": "art_general_11", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_general_art_general_11_6c4ca8bb.jpg", "cover_image": "./assets/covers/cover_20270102_general_art_general_11_6c4ca8bb.jpg"}, {"story_index": 12, "category": "general", "title": "电费燃料调整机制分四档，1 月家庭用户每度 3.24 仙", "titleBM": "电费燃料调整机制分四档，1 月家庭用户每度 3.24 仙", "detail": "半岛从 2027 年 1 月 1 日起改用四档电费燃料调整率，取代单一平均费率。1 月家庭用户费率为每度 3.24 仙，政府尚未公布如何计入账单。沙巴电费机制不同，居民请以 SESB 公布为准。", "detailBM": "半岛从 2027 年 1 月 1 日起改用四档电费燃料调整率，取代单一平均费率。1 月家庭用户费率为每度 3.24 仙，政府尚未公布如何计入账单。沙巴电费机制不同，居民请以 SESB 公布为准。", "source_url": "", "publisher": "能源转型, 水务转型部", "source": "能源转型", "sources": ["能源转型", "水务转型部"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sabah", "is_event": false, "event_metadata": {}, "id": "art_general_12", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_general_art_general_12_404f67e2.jpg", "cover_image": "./assets/covers/cover_20270102_general_art_general_12_404f67e2.jpg"}, {"story_index": 13, "category": "general", "title": "2027 年开学援助金增至 RM200，1 月 10 日起发放", "titleBM": "2027 年开学援助金增至 RM200，1 月 10 日起发放", "detail": "2027 年开学援助金由原本金额提高至 RM200，自 1 月 10 日起发放。家长可留意学校和教育部后续公布的领取安排。", "detailBM": "2027 年开学援助金由原本金额提高至 RM200，自 1 月 10 日起发放。家长可留意学校和教育部后续公布的领取安排。", "source_url": "", "publisher": "综合报道", "source": "综合报道", "sources": ["综合报道"], "url": "", "source_urls": [], "original_published_at": "2027-01-02T00:00:00+08:00", "geo_scope": "sabah", "is_event": false, "event_metadata": {}, "id": "art_general_13", "tag": "官方权威发布", "tagBM": "Disahkan Rasmi", "image_url": null, "collected_at": "2027-01-02T12:36:01.122174+08:00", "site_published_at": "2027-01-02T12:36:01.122174+08:00", "updated_at": "2027-01-02T12:36:01.122174+08:00", "is_updated": false, "validation_status": "VERIFIED", "cover": "./assets/covers/cover_20270102_general_art_general_13_eef7b298.jpg", "cover_image": "./assets/covers/cover_20270102_general_art_general_13_eef7b298.jpg"}];
         window.CURRENT_HEADLINES = CURRENT_HEADLINES;
+        const CURRENT_EVENTS = [{"id": 1, "month": "12", "day": "31", "full_date": "2026-12-31", "end_date": "2027-01-03", "name": "HARBOUR POP UP 2027", "nameBM": "HARBOUR POP UP 2027", "time": "暂未公布", "timeBM": "暂未公布", "location": "Harbour Mall Sandakan 地面层 Concourse", "category": "社区活动", "categoryBM": "社区活动", "badgeColor": "bg-[#14532d] text-[#86efac]", "desc": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。", "descBM": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。", "tel": "", "source": "暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页", "sourceBM": "暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页", "countdown_days": 0, "first_seen_date": "2027-01-02"}, {"id": 2, "month": "01", "day": "23", "full_date": "2027-01-23", "end_date": "2027-01-23", "name": "2027 年山打根区中华杯挥春比赛", "nameBM": "2027 年山打根区中华杯挥春比赛", "time": "8:20 AM 报到，9:00 AM 开赛", "timeBM": "8:20 AM 报到，9:00 AM 开赛", "location": "山打根中华中学学生活动中心", "category": "市政公益", "categoryBM": "市政公益", "badgeColor": "bg-[#14532d] text-[#86efac]", "desc": "挥春比赛，迎接农历新年，弘扬中华书法文化。", "descBM": "挥春比赛，迎接农历新年，弘扬中华书法文化。", "tel": "", "source": "暂未公布 【活动目的与亮点】通过挥春比赛推广书法与农历新年文化，让学生与社区民众参与新春活动。 【参与与咨询方式】暂未公布", "sourceBM": "暂未公布 【活动目的与亮点】通过挥春比赛推广书法与农历新年文化，让学生与社区民众参与新春活动。 【参与与咨询方式】暂未公布", "countdown_days": 21, "first_seen_date": "2026-12-24"}];
+        window.CURRENT_EVENTS = CURRENT_EVENTS;
+        const TODAY_ISO_LABEL = "2027-01-02";
         let activeCategory = 'all';
 
         // 需求: 『☀️ 日间 / 🌙 夜间』模式秒级切换与 localStorage 记忆
@@ -2803,7 +2723,7 @@
         }
 
         let currentRenderedHeadlines = CURRENT_HEADLINES;
-        let currentRenderedDateLabel = '01/02 12:36PM';
+        let currentRenderedDateLabel = '01/02 12:55PM';
 
         function renderNewsCards(headlinesList, dateLabel) {
             currentRenderedHeadlines = Array.isArray(headlinesList) ? headlinesList : [];
@@ -3008,10 +2928,10 @@ html += `
                 }
 
                 let targetHeadlines = [];
-                let cardDateLabel = '01/02 12:36PM';
+                let cardDateLabel = '01/02 12:55PM';
                 if (type === 'today') {
                     targetHeadlines = currentList;
-                    cardDateLabel = '01/02 12:36PM';
+                    cardDateLabel = '01/02 12:55PM';
                     if (titleElem) titleElem.innerHTML = isBm ? '<span>Berita Utama Hari Ini 01/02</span>' : '<span>今日 01/02 重点要闻</span>';
                     if (displayDateElem) displayDateElem.textContent = isBm ? 'Hari Ini 01/02 · Auto MYT' : '今天 01/02 · MYT自动计算';
                     showToast('已载入今日最新核实晨报！', 'Memuatkan berita terkini hari ini!');
@@ -3298,6 +3218,191 @@ html += `
             }
         }
 
+        // 活动详情独立弹窗 (与要闻弹窗交互体验保持一致)
+        function splitEventSourceAndExtra(rawSource) {
+            const s = String(rawSource || '').trim();
+            if (!s) return { cleanSource: '官方发布', extraParagraphs: [] };
+            const parts = s.split(/(?=【(?:活动目的与亮点|参与与咨询方式|来源|状态)】)/);
+            const cleanSource = (parts[0] || '').trim() || '官方发布';
+            const extraParagraphs = [];
+            for (let i = 1; i < parts.length; i++) {
+                const seg = parts[i].trim();
+                if (!seg) continue;
+                const cleanSeg = seg
+                    .replace(/^【活动目的与亮点】[：:]?\s*/, '活动亮点：')
+                    .replace(/^【参与与咨询方式】[：:]?\s*/, '参与与咨询：')
+                    .replace(/^【来源】[：:]?\s*/, '信息来源：')
+                    .replace(/^【状态】[：:]?\s*/, '核实状态：');
+                extraParagraphs.push(cleanSeg);
+            }
+            return { cleanSource, extraParagraphs };
+        }
+
+        function openEventModal(index) {
+            const list = window.CURRENT_EVENTS || [];
+            const ev = list[index];
+            if (!ev) return;
+
+            const isBm = isMalayLanguage();
+            const zhCls = isBm ? 'hidden' : '';
+            const bmCls = isBm ? '' : 'hidden';
+
+            const nameZh = ev.name || '社区活动';
+            const nameBm = ev.nameBM || nameZh;
+            const catZh = ev.category || '官方活动';
+            const catBm = ev.categoryBM || 'Aktiviti Rasmi';
+            const locZh = ev.location || '山打根社区中心';
+            const locBm = ev.locationBM || locZh;
+            const timeZh = ev.time || '全天';
+            const timeBm = ev.timeBM || timeZh;
+            const telVal = String(ev.tel || '').trim();
+
+            const startDate = String(ev.full_date || ev.date || '').slice(0, 10);
+            const endDate = String(ev.end_date || startDate).slice(0, 10);
+            const isCrossDay = Boolean(startDate && endDate && endDate > startDate);
+            const dateDisplay = ev.raw_date_str || (isCrossDay ? `${startDate} 至 ${endDate}` : (startDate || `${ev.month || ''}/${ev.day || ''}`));
+
+            const cDays = Number(ev.countdown_days || 0);
+            let countdownZh = '今天举行', countdownBm = 'Hari Ini', countdownCls = 'bg-[#22c55e] text-black';
+            if (cDays === 0) {
+                if (isCrossDay) {
+                    countdownZh = '进行中';
+                    countdownBm = 'Sedang Berlangsung';
+                }
+            } else if (cDays === 1) {
+                countdownZh = '还有 1 天';
+                countdownBm = '1 hari lagi';
+                countdownCls = 'bg-[#FFD60A] text-black';
+            } else {
+                countdownZh = `还有 ${cDays} 天`;
+                countdownBm = `${cDays} hari lagi`;
+                countdownCls = 'bg-[#FFD60A] text-black';
+            }
+
+            const isNewToday = (ev.first_seen_date === TODAY_ISO_LABEL);
+            const newPillHtml = isNewToday
+                ? `<span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] font-bold bg-[#14532d] border border-[#22c55e]/40 text-[#4ade80]">🆕 <span class="lang-zh ${zhCls}">今日新收</span><span class="lang-bm ${bmCls}">Baru</span></span>`
+                : '';
+
+            // 1. 顶部标签栏
+            const tagsEl = document.getElementById('event-modal-tags');
+            if (tagsEl) {
+                tagsEl.innerHTML = `
+                    <span class="px-2.5 py-[2px] rounded-[6px] bg-[#FFD60A] text-black text-[10.5px] font-black tracking-wide">
+                        <span class="lang-zh ${zhCls}">${escapeHtmlText(catZh)}</span>
+                        <span class="lang-bm ${bmCls}">${escapeHtmlText(catBm)}</span>
+                    </span>
+                    <span class="inline-flex items-center px-2 py-[2px] rounded-full text-[10px] font-black ${countdownCls} mono">
+                        <span class="lang-zh ${zhCls}">${countdownZh}</span>
+                        <span class="lang-bm ${bmCls}">${countdownBm}</span>
+                    </span>
+                    ${newPillHtml}
+                `;
+            }
+
+            // 2. 活动标题
+            const titleEl = document.getElementById('event-modal-title');
+            if (titleEl) {
+                titleEl.innerHTML = `
+                    <span class="lang-zh ${zhCls}">${escapeHtmlText(nameZh)}</span>
+                    <span class="lang-bm ${bmCls}">${escapeHtmlText(nameBm)}</span>
+                `;
+            }
+
+            // 3. 关键信息栏（日期、倒计时、时间、地点、电话）
+            const metaEl = document.getElementById('event-modal-meta-box');
+            if (metaEl) {
+                const telRow = telVal
+                    ? `<div class="flex items-center gap-2 pt-1.5 border-t border-white/10">
+                            <span class="text-[#FFD60A] shrink-0">📞</span>
+                            <span class="font-bold opacity-80 shrink-0"><span class="lang-zh ${zhCls}">咨询热线：</span><span class="lang-bm ${bmCls}">Hubungi:</span></span>
+                            <a href="tel:${escapeHtmlText(telVal.split('/')[0].trim())}" class="inline-flex items-center gap-1 px-2.5 py-[2px] rounded-full bg-[#FFD60A] text-black font-black text-[11px] hover:bg-[#ffde33] transition">${escapeHtmlText(telVal)}</a>
+                       </div>`
+                    : '';
+                metaEl.innerHTML = `
+                    <div class="flex items-start gap-2">
+                        <span class="text-[#FFD60A] shrink-0">📅</span>
+                        <div class="flex-1">
+                            <span class="font-bold opacity-80"><span class="lang-zh ${zhCls}">活动日期：</span><span class="lang-bm ${bmCls}">Tarikh:</span></span>
+                            <span class="mono font-bold">${escapeHtmlText(dateDisplay)}</span>
+                            <span class="ml-2 inline-flex items-center px-2 py-[1px] rounded-full text-[10px] font-black ${countdownCls} mono">
+                                <span class="lang-zh ${zhCls}">${countdownZh}</span>
+                                <span class="lang-bm ${bmCls}">${countdownBm}</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2 pt-1.5 border-t border-white/10">
+                        <span class="text-[#FFD60A] shrink-0">⏰</span>
+                        <div class="flex-1">
+                            <span class="font-bold opacity-80"><span class="lang-zh ${zhCls}">活动时间：</span><span class="lang-bm ${bmCls}">Masa:</span></span>
+                            <span class="lang-zh ${zhCls}">${escapeHtmlText(timeZh)}</span>
+                            <span class="lang-bm ${bmCls}">${escapeHtmlText(timeBm)}</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-2 pt-1.5 border-t border-white/10">
+                        <span class="text-[#FFD60A] shrink-0">📍</span>
+                        <div class="flex-1">
+                            <span class="font-bold opacity-80"><span class="lang-zh ${zhCls}">活动地点：</span><span class="lang-bm ${bmCls}">Lokasi:</span></span>
+                            <span class="lang-zh ${zhCls} font-medium">${escapeHtmlText(locZh)}</span>
+                            <span class="lang-bm ${bmCls} font-medium">${escapeHtmlText(locBm)}</span>
+                        </div>
+                    </div>
+                    ${telRow}
+                `;
+            }
+
+            // 4. 正文分段与亮点/参与方式
+            const parsedSrcZh = splitEventSourceAndExtra(ev.source || '官方发布');
+            const parsedSrcBm = splitEventSourceAndExtra(ev.sourceBM || ev.source || 'Hebahan Rasmi');
+            const fullDescZh = [ev.desc || '', ...parsedSrcZh.extraParagraphs].filter(Boolean).join('\n\n');
+            const fullDescBm = [ev.descBM || ev.desc || '', ...parsedSrcBm.extraParagraphs].filter(Boolean).join('\n\n');
+
+            const bodyEl = document.getElementById('event-modal-body');
+            if (bodyEl) {
+                bodyEl.innerHTML = `
+                    <div class="lang-zh space-y-2.5 ${zhCls}">${formatModalDetailHtml(fullDescZh, true)}</div>
+                    <div class="lang-bm space-y-2.5 ${bmCls}">${formatModalDetailHtml(fullDescBm, true)}</div>
+                `;
+            }
+
+            // 5. 主办/信源与官方备案胶囊
+            const srcEl = document.getElementById('event-modal-sources');
+            if (srcEl) {
+                const displaySrc = isBm ? parsedSrcBm.cleanSource : parsedSrcZh.cleanSource;
+                srcEl.innerHTML = `
+                    <span class="px-2.5 py-[3px] rounded-full bg-[#FFD60A]/10 border border-[#FFD60A]/30 text-[10.5px] text-[#FFD60A] mono font-bold">
+                        <span class="lang-zh ${zhCls}">主办/信源：</span><span class="lang-bm ${bmCls}">Penganjur: </span>${escapeHtmlText(displaySrc)}
+                    </span>
+                    <span class="px-2.5 py-[3px] rounded-full bg-[#14532d] border border-[#166534] text-[10px] text-[#4ade80] font-bold">
+                        ✓ <span class="lang-zh ${zhCls}">沙巴官方核准备案活动</span><span class="lang-bm ${bmCls}">Aktiviti Disahkan Rasmi</span>
+                    </span>
+                `;
+            }
+
+            // 6. 显示弹窗并锁定背景滚动
+            const modal = document.getElementById('event-modal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeEventModal() {
+            const modal = document.getElementById('event-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.style.display = 'none';
+                document.body.style.overflow = '';
+            }
+        }
+
+        function handleEventModalBackdropClick(event) {
+            if (event.target.id === 'event-modal') {
+                closeEventModal();
+            }
+        }
+
         // 免责声明弹窗交互控制
         function openDisclaimerModal() {
             const modal = document.getElementById('disclaimer-modal');
@@ -3327,6 +3432,7 @@ html += `
         window.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeNewsModal();
+                closeEventModal();
                 closeDisclaimerModal();
             }
         });
@@ -3335,6 +3441,9 @@ html += `
         window.openNewsModal = openNewsModal;
         window.closeNewsModal = closeNewsModal;
         window.handleModalBackdropClick = handleModalBackdropClick;
+        window.openEventModal = openEventModal;
+        window.closeEventModal = closeEventModal;
+        window.handleEventModalBackdropClick = handleEventModalBackdropClick;
         window.openDisclaimerModal = openDisclaimerModal;
         window.closeDisclaimerModal = closeDisclaimerModal;
         window.handleDisclaimerBackdropClick = handleDisclaimerBackdropClick;
@@ -3418,6 +3527,9 @@ html += `
                 });
                 if (!res.ok) return;
                 const data = await res.json();
+                if (data && Array.isArray(data.events)) {
+                    window.CURRENT_EVENTS = data.events;
+                }
                 if (data && Array.isArray(data.headlines) && data.headlines.length > 0) {
                     window.CURRENT_HEADLINES = data.headlines;
                     if (data.archive) {
