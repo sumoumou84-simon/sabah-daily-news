@@ -3,7 +3,7 @@
   "target_date": "2027-01-02",
   "source_file_name": "西门看看网每日新闻_2027-01-02.md",
   "source_file_id": "1p-yHJbuemXV6jEdQMIznQ-_Hoimq62R4gTYn5m34rrs",
-  "read_timestamp": "2027-01-02T12:36:01.118130+08:00",
+  "read_timestamp": "2027-01-02T12:56:15.238113+08:00",
   "total_stories_found": 14,
   "news_stories_count": 13,
   "event_stories_count": 1,
@@ -249,11 +249,11 @@
     {
       "index": 14,
       "title": "HARBOUR POP UP 2027",
-      "body": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。",
+      "body": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。\n\n活动亮点：集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。\n\n参与与咨询：免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页",
       "category": "event",
       "geo_scope": "sabah",
       "sources": [
-        "暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页"
+        "MOMOYO Threads 海报"
       ],
       "source_urls": [],
       "date": "2026-12-31",
@@ -261,14 +261,14 @@
       "event_metadata": {
         "time": "暂未公布",
         "location": "Harbour Mall Sandakan 地面层 Concourse",
-        "organizer": "暂未公布 【活动目的与亮点】集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。 【参与与咨询方式】免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页",
+        "organizer": "MOMOYO Threads 海报",
         "tel": "",
         "end_date": "2027-01-03",
         "raw_date_str": "2026-12-31 至 2027-01-03"
       },
       "raw_header": "### HARBOUR POP UP 2027",
       "title_bm": "HARBOUR POP UP 2027",
-      "body_bm": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。"
+      "body_bm": "跨年快闪市集，现场有本地商家摊位，适合一家大小逛街和迎接新年。\n\n活动亮点：集合本地创意和零售商家，提供跨年期间的购物和市集体验。参与商家包括 Anytime、3D Creativity by Rikiki House、MOMOYO、Twinkle Pop、narcolec EST2020。\n\n参与与咨询：免费入场，详情请留意 Harbour Mall Sandakan 及参与商家官方专页"
     }
   ]
 }
