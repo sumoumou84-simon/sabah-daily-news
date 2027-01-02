@@ -311,5 +311,58 @@ class TestVersion13MarkdownParser(unittest.TestCase):
         self.assertEqual(headlines[0]["title"], "2027 年多项新措施今日生效")
         self.assertEqual(web_events[0]["name"], "2027 年山打根区中华杯挥春比赛")
 
+    def test_multiline_numbered_list_inside_body_preserved_20270102(self):
+        """Verify multiline numbered lists (1. ~ 10.) inside 【正文】 are not truncated and keep 【来源】."""
+        snap_path = os.path.join(BASE_DIR, "reports", "gdrive_snapshots", "snapshot_2027-01-02.md")
+        self.assertTrue(os.path.isfile(snap_path), f"Expected snapshot file at {snap_path}")
+        with open(snap_path, "r", encoding="utf-8") as f:
+            raw_md = f.read()
+
+        stories = self.reader.parse_markdown(raw_md, "2027-01-02")
+        news = [s for s in stories if not s.is_event]
+        self.assertEqual(len(news), 13)
+
+        special = next((s for s in news if "2027 年大马 10 项新措施上线" in s.title), None)
+        self.assertIsNotNone(special, "Special 10-measure report must be parsed")
+        for marker in [
+            "1. MDAC 增加健康申报",
+            "2. 首购族印花税优惠扩大",
+            "3. MyNIISe QR 通关扩大",
+            "4. 禁售瓶装电子烟补充液",
+            "5. Touch n Go 商家 QR",
+            "6. JPJ 跑腿代办须注册",
+            "7. 个人所得税减免扩大",
+            "8. MediAsas 基本医疗保险计划",
+            "9. 社交媒体 16 岁以下年龄验证",
+            "10. PERKESO 职位空缺申报",
+        ]:
+            self.assertIn(marker, special.body, f"Missing item in body: {marker}")
+
+        self.assertIn("ROJAKLAH", special.sources)
+        self.assertIn("PERKESO", special.sources)
+        self.assertIn("Bernama", special.sources)
+        self.assertNotEqual(special.sources, ["权威信源"])
+
+        # Also verify pure numbered-heading format (1. Title / 2. Title) containing 1. ~ 10. inside 【正文】
+        numbered_doc = (
+            "西门看看网每日新闻_2027-01-02\n"
+            "第一部分 民生通告\n"
+            "本期留空。\n"
+            "第二部分 重点新闻\n"
+            "1. 特别报道：10 项新政全览\n"
+            "【正文】以下逐项说明：\n\n"
+            "1. 第一项措施详情。\n"
+            "2. 第二项措施详情。\n"
+            "10. 第十项措施详情。 【来源】Bernama 【状态】已核实\n"
+            "2. 第二篇普通要闻标题\n"
+            "【正文】第二篇要闻正文内容完整。 【来源】Malay Mail 【状态】已核实\n"
+        )
+        num_stories = self.reader.parse_markdown(numbered_doc, "2027-01-02")
+        self.assertEqual(len(num_stories), 2)
+        self.assertIn("1. 第一项措施详情", num_stories[0].body)
+        self.assertIn("10. 第十项措施详情", num_stories[0].body)
+        self.assertEqual(num_stories[0].sources, ["Bernama"])
+        self.assertEqual(num_stories[1].title, "第二篇普通要闻标题")
+
 if __name__ == "__main__":
     unittest.main()

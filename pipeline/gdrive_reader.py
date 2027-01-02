@@ -60,12 +60,12 @@ SPORTS_CATEGORY_KEYWORDS = [
 _LEADING_LIST_INDEX_RE = re.compile(
     r'^(?:'
     r'\[\d{1,2}\]|【\d{1,2}】|\(\d{1,2}\)|（\d{1,2}）|'
-    r'\d{1,2}(?:[\.\、\:：](?!\d)|[\)）]|\s+-\s+)'
+    r'\d{1,2}(?:[\.\:：](?!\d)|[、\)）]|\s+-\s+)'
     r')\s*'
 )
 
 _CATEGORY_NAMES_PATTERN = r'(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合)'
-_EXPLICIT_INDEX_PATTERN = r'(?:\[\d{1,2}\]|【\d{1,2}】|\d{1,2}(?:[\.\、\:：](?!\d)|[\)）]))'
+_EXPLICIT_INDEX_PATTERN = r'(?:\[\d{1,2}\]|【\d{1,2}】|\d{1,2}(?:[\.\:：](?!\d)|[、\)）]))'
 _CATEGORY_PREFIX_RE = re.compile(
     rf'^(?:'
     rf'(?:\[{_CATEGORY_NAMES_PATTERN}\]|【{_CATEGORY_NAMES_PATTERN}】)\s*(?:{_EXPLICIT_INDEX_PATTERN})?|'
@@ -1161,19 +1161,53 @@ class GDriveMarkdownReader:
                         "status": u_status
                     })
 
+        def _filter_body_list_starts(segment: str, starts: List[re.Match]) -> List[re.Match]:
+            """过滤掉位于【正文】内部的编号列表项（如 1. ... / 2. ... / 10. ...），避免误切长报道正文。"""
+            if len(starts) <= 1:
+                return starts
+            filtered = [starts[0]]
+            for idx in range(1, len(starts)):
+                m = starts[idx]
+                prev_start = filtered[-1].start()
+                next_start = starts[idx + 1].start() if idx + 1 < len(starts) else len(segment)
+                prev_chunk = segment[prev_start:m.start()]
+                curr_chunk = segment[m.start():next_start]
+                line_head = m.group(0).lstrip()
+                if re.match(r'^\d{1,2}[\.\、]\s+', line_head):
+                    if ("【正文】" in prev_chunk) and ("【正文】" not in curr_chunk) and ("【新闻标题】" not in curr_chunk) and ("【标题】" not in curr_chunk):
+                        continue
+                filtered.append(m)
+            return filtered
+
+        def _normalize_multiline_body(raw_body: str) -> str:
+            if not raw_body:
+                return ""
+            normalized = raw_body.replace("\r\n", "\n").replace("\r", "\n")
+            normalized = re.sub(r'\n{3,}', '\n\n', normalized)
+            return normalized.strip()
+
         # ----------------- Part 2: 重点新闻解析 -----------------
         if part2_text:
+            explicit_news_header_re = re.compile(
+                r'(?:^|\n)(?:'
+                r'\[(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)\]\s*(?:\[\d{1,2}\])?[^\n]*|'
+                r'【(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)】\s*(?:【\d{1,2}】|\[\d{1,2}\])?[^\n]*|'
+                r'[-*•]?\s*\*{0,2}【(?:新闻标题|标题)】[^\n]*'
+                r')'
+            )
             if re.search(r'(?:^|\n)#{1,4}\s+', part2_text):
                 n_starts = list(re.finditer(r'(?:^|\n)#{1,4}\s+', part2_text))
+            elif explicit_news_header_re.search(part2_text):
+                n_starts = list(explicit_news_header_re.finditer(part2_text))
             else:
                 n_starts = list(re.finditer(
                     r'(?:^|\n)(?:'
-                    r'\[?(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)\]?\s*\[?\d+\]?[\.\、\:\s\-]*.*|'
-                    r'(?:\d{1,2}[\.\、]\s+.*)|'
-                    r'[-*•]?\s*\*{0,2}【(?:新闻标题|标题)】.*'
+                    r'(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)\s*\[\d{1,2}\][^\n]*|'
+                    r'\d{1,2}[\.\、]\s+[^\n]*'
                     r')',
                     part2_text
                 ))
+                n_starts = _filter_body_list_starts(part2_text, n_starts)
             n_blocks = []
             if n_starts:
                 for i, m in enumerate(n_starts):
@@ -1241,7 +1275,7 @@ class GDriveMarkdownReader:
 
                     news_items.append({
                         "title": n_title,
-                        "body": tags.get("正文", ""),
+                        "body": _normalize_multiline_body(tags.get("正文", "")),
                         "sources": clean_sources,
                         "status": n_status,
                         "category": item_cat,
@@ -1320,15 +1354,27 @@ class GDriveMarkdownReader:
 
         # ----------------- 降级分支：如果未检测到第一/第二部分大章节标识 -----------------
         if not part1_text and not part2_text:
-            blocks = re.split(
-                r'\n(?='
-                r'#{1,4}\s+|'
-                r'\[?(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)\]?\s*\[?\d+\]?|'
-                r'(?:\d{1,2}[\.\、]\s+)|'
-                r'[-*•]?\s*\*{0,2}【(?:通告类型|活动名称|新闻标题|标题)】'
+            fb_starts = list(re.finditer(
+                r'(?:^|\n)(?:'
+                r'#{1,4}\s+[^\n]*|'
+                r'\[(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)\]\s*(?:\[\d{1,2}\])?[^\n]*|'
+                r'【(?:沙巴山打根|沙巴|全国新闻|全国|体育新闻|体育|综合新闻|综合|民生|要闻|国际)】\s*(?:【\d{1,2}】|\[\d{1,2}\])?[^\n]*|'
+                r'\d{1,2}[\.\、]\s+[^\n]*|'
+                r'[-*•]?\s*\*{0,2}【(?:通告类型|活动名称|新闻标题|标题)】[^\n]*'
                 r')',
                 text
-            )
+            ))
+            fb_starts = _filter_body_list_starts(text, fb_starts)
+            if fb_starts:
+                blocks = []
+                for i, m in enumerate(fb_starts):
+                    s_idx = m.start()
+                    e_idx = fb_starts[i+1].start() if i + 1 < len(fb_starts) else len(text)
+                    b_seg = text[s_idx:e_idx].strip()
+                    if b_seg:
+                        blocks.append(b_seg)
+            else:
+                blocks = [b.strip() for b in text.split("\n\n") if b.strip()]
             for b in blocks:
                 b_clean = b.strip()
                 if not b_clean:
@@ -1406,7 +1452,7 @@ class GDriveMarkdownReader:
 
                     news_items.append({
                         "title": n_title,
-                        "body": tags.get("正文", ""),
+                        "body": _normalize_multiline_body(tags.get("正文", "")),
                         "sources": clean_sources,
                         "status": n_status,
                         "category": item_cat,
@@ -1722,7 +1768,7 @@ class GDriveMarkdownReader:
             raw_title = header.lstrip("#").strip()
             clean_title = re.sub(
                 r'^(?:\[\d{1,2}\][\.\、\:：\s\-]*|'
-                r'\d{1,2}(?:[\.\、\:：](?!\d)|[\)）]|\s+-\s+)\s*|'
+                r'\d{1,2}(?:[\.\:：](?!\d)|[、\)）]|\s+-\s+)\s*|'
                 r'第\s*\d+\s*[条篇]\s*[\:\：\.\s]*|'
                 r'活动\s*\d+[\:\：\.\s\-]*)',
                 '',

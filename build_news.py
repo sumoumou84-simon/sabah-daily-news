@@ -1073,6 +1073,8 @@ def generate_index_html():
         }}
         .theme-dark .modal-body-text {{
             color: #E2E8F0 !important;
+            white-space: pre-line;
+            word-break: break-word;
         }}
         .theme-dark .modal-verify-box {{
             background-color: #162032 !important;
@@ -1366,6 +1368,8 @@ def generate_index_html():
         }}
         .theme-light .modal-body-text {{
             color: #334155 !important;
+            white-space: pre-line;
+            word-break: break-word;
         }}
         .theme-light .modal-verify-box {{
             background-color: #F1F5F9 !important;
@@ -2487,7 +2491,7 @@ def generate_index_html():
                         </span>
                     </div>
 
-                    <p class="text-[13.5px] sm:text-[14.5px] leading-[2] font-normal modal-body-text" id="modal-body"></p>
+                    <div class="text-[13.5px] sm:text-[14.5px] leading-[1.9] font-normal modal-body-text space-y-2.5" id="modal-body"></div>
                 </div>
 
                 <!-- 官方双核实通报细节与信源链接 -->
@@ -3050,6 +3054,31 @@ html += `
             }}
         }}
 
+        function escapeHtmlText(str) {{
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }}
+
+        function formatModalDetailHtml(rawText, withLeadDot) {{
+            const normalized = String(rawText || '').replace(/\\r\\n/g, '\\n').replace(/\\r/g, '\\n').trim();
+            if (!normalized) return '';
+            const dotHtml = withLeadDot ? '<span class="inline-block w-2 h-2 rounded-full bg-[#FFD60A] mr-2 mb-[2px]"></span>' : '';
+            const lines = normalized.split(/\\n+/).map(l => l.trim()).filter(Boolean);
+            if (lines.length <= 1) {{
+                return `<p class="leading-[2]">${{dotHtml}}${{escapeHtmlText(normalized)}}</p>`;
+            }}
+            return lines.map((line, idx) => {{
+                const prefix = idx === 0 ? dotHtml : '';
+                const safeLine = escapeHtmlText(line);
+                const isNumbered = /^\\d{{1,2}}[\\.、]\\s+/.test(line);
+                const cls = isNumbered ? 'leading-[1.85] pl-1' : 'leading-[1.95]';
+                return `<p class="${{cls}}">${{prefix}}${{safeLine}}</p>`;
+            }}).join('');
+        }}
+
         // 核心重构：沉浸式独立全文阅读弹窗 (Modal)
         function openNewsModal(index) {{
             const item = currentRenderedHeadlines[index];
@@ -3170,13 +3199,12 @@ html += `
                 }}
             }}
 
-            // 4. 设置深度全文内容
+            // 4. 设置深度全文内容（完整保留多行分段与编号列表换行展示）
             const modalBody = document.getElementById('modal-body');
             if (modalBody) {{
                 modalBody.innerHTML = `
-                    <span class="inline-block w-2 h-2 rounded-full bg-[#FFD60A] mr-2 mb-[2px]"></span>
-                    <span class="lang-zh ${{zhCls}}">${{cleanDetail}}</span>
-                    <span class="lang-bm ${{bmCls}}">${{detailBm}}</span>
+                    <div class="lang-zh space-y-2.5 ${{zhCls}}">${{formatModalDetailHtml(cleanDetail, true)}}</div>
+                    <div class="lang-bm space-y-2.5 ${{bmCls}}">${{formatModalDetailHtml(detailBm, true)}}</div>
                 `;
             }}
 
