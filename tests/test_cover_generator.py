@@ -312,5 +312,102 @@ class TestCoverGenerator(unittest.TestCase):
         badge = determine_cover_badge("sabah", "大象的存在引发沙巴特鲁皮德区的安全担忧")
         self.assertEqual(badge, "沙巴 · 特鲁必")
 
+    def test_08_strict_topic_guardrails_and_20270102_regression(self):
+        """回归验证 2027-01-02 错配痛点：讣告禁舞台、涨潮桥面禁会议室、快铁禁盾牌、电费禁野餐、政策禁医护与投票箱"""
+        from pipeline.cover_generator import determine_cover_badge
+
+        gen = CoverGenerator()
+
+        # 1. 讣告正文含“国际舞台”：绝不能配舞台演唱会，应配雨林/庄重自然意象
+        bg_obit = gen.select_background(
+            "sabah",
+            "沙巴林业先驱 Sam Mannan 逝世，享年 69 岁",
+            "赞扬他推动沙巴可持续森林管理和保育，把沙巴推向国际舞台。"
+        )
+        self.assertNotIn("stage", bg_obit.name.lower())
+        self.assertNotIn("singing", bg_obit.name.lower())
+        self.assertTrue(
+            any(k in bg_obit.name.lower() for k in ["rainforest", "borneo", "governmental", "administrative"]),
+            f"讣告底图不够庄重: {bg_obit.name}"
+        )
+
+        # 2. 甘榜 Sim-Sim 桥面涨潮（标题含“议员促”）：绝不能配政务会议室，应配水上屋/涨潮/洪水
+        bg_tide = gen.select_background(
+            "sabah",
+            "甘榜 Sim-Sim 桥面受高潮威胁，议员促尽快检查",
+            "甘榜 Sim-Sim 多座桥桥面出现下沉，涨潮时被海水淹没。"
+        )
+        self.assertNotIn("meeting", bg_tide.name.lower())
+        self.assertNotIn("roundtable", bg_tide.name.lower())
+        self.assertTrue(
+            any(k in bg_tide.name.lower() for k in ["image_20261109_210226", "image_20261109_210247", "rainstorm"]),
+            f"涨潮桥面未匹配水村/涨潮/洪水底图: {bg_tide.name}"
+        )
+
+        # 3. KLIA Ekspres 票价调高：绝不能配金色数字盾牌，应配列车/机场快铁
+        bg_rail = gen.select_background(
+            "general",
+            "KLIA Ekspres 票价调高，1 月 1 日起单程 RM55 涨至 RM65",
+            "KLIA Ekspres 从 KL Sentral 至 KLIA 的单程票价调高。"
+        )
+        self.assertNotIn("digital_shield", bg_rail.name.lower())
+        self.assertIn("train_and_airplane", bg_rail.name.lower(), f"快铁新闻未匹配列车底图: {bg_rail.name}")
+
+        # 4. 电费燃料调整（标题含“家庭用户”）：绝不能配家庭野餐，应配电网电塔
+        bg_elec = gen.select_background(
+            "general",
+            "电费燃料调整机制分四档，1 月家庭用户每度 3.24 仙",
+            "半岛从 2027 年 1 月 1 日起改用四档电费燃料调整率，沙巴居民以 SESB 公布为准。"
+        )
+        self.assertNotIn("family", bg_elec.name.lower())
+        self.assertTrue(
+            any(k in bg_elec.name.lower() for k in ["power_transmission", "power_towers", "utility_workers"]),
+            f"电费新闻未匹配电力电网底图: {bg_elec.name}"
+        )
+
+        # 5. 全国 10 项新措施长报道（正文提及雪兰莪与卫生部）：绝不能配医院医生或投票箱，徽章应为“全国要闻”
+        long_policy_detail = (
+            "以下 10 项已逐项核实。\n"
+            "3. MyNIISe QR 通关扩大至雪兰莪 Port Klang。\n"
+            "4. 卫生部禁售瓶装电子烟补充液。\n"
+            "8. MediAsas 基本医疗保险计划。"
+        )
+        bg_policy = gen.select_background(
+            "national",
+            "特别报道：2027 年大马 10 项新措施上线，逐项核实",
+            long_policy_detail
+        )
+        self.assertNotIn("medical_staff", bg_policy.name.lower())
+        self.assertNotIn("ballot", bg_policy.name.lower())
+        self.assertTrue(
+            any(k in bg_policy.name.lower() for k in ["governmental_pillars", "administrative_center", "stock_market", "handshake"]),
+            f"国家新措施未匹配政务/政策建筑底图: {bg_policy.name}"
+        )
+        self.assertEqual(
+            determine_cover_badge("national", "特别报道：2027 年大马 10 项新措施上线，逐项核实", long_policy_detail),
+            "全国要闻"
+        )
+
+        # 6. 开学援助金：应优先匹配校园教室学生
+        bg_school = gen.select_background(
+            "general",
+            "2027 年开学援助金增至 RM200，1 月 10 日起发放",
+            "家长可留意学校和教育部后续公布的领取安排。"
+        )
+        self.assertIn("students_raising_hands", bg_school.name.lower())
+
+        # 7. 未命中任何主题规则时的兜底：绝不能按字母序落入投票箱、数字盾牌或演唱会舞台
+        gen_fb = CoverGenerator()
+        bg_generic_nat = gen_fb.select_background("national", "某项尚未分类的全国常规通告", "")
+        self.assertFalse(
+            any(bad in bg_generic_nat.name.lower() for bad in ["ballot", "stage_singing", "digital_shield", "medical_staff"]),
+            f"全国中性兜底误落入强特征图: {bg_generic_nat.name}"
+        )
+        bg_generic_gen = gen_fb.select_background("general", "某项尚未分类的综合常规简讯", "")
+        self.assertFalse(
+            any(bad in bg_generic_gen.name.lower() for bad in ["ballot", "stage_singing", "digital_shield", "medical_staff"]),
+            f"综合中性兜底误落入强特征图: {bg_generic_gen.name}"
+        )
+
 if __name__ == "__main__":
     unittest.main()

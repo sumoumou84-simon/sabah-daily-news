@@ -65,7 +65,7 @@ def extract_tags_and_sources(title, detail):
 
     return clean_title, verified_tag, sources, clean_detail
 
-def generate_index_html():
+def generate_index_html(skip_cover_generation: bool = False):
     """
     前端渲染引擎 3.0：
     1. 實裝『☀️ 日间 / 🌙 夜间』模式一键切换功能（带 localStorage 状态记忆与秒级平滑切换）
@@ -128,16 +128,17 @@ def generate_index_html():
                 alias_map[short_k] = v
     archive_pool.update(alias_map)
 
-    # 0.9 为重点要闻生成专属杂志风封面
-    try:
-        from pipeline.cover_generator import generate_covers_for_headlines
-        if headlines:
-            headlines = generate_covers_for_headlines(headlines, date_str=myt_now.strftime("%Y.%m.%d · MYT"))
-            data["headlines"] = headlines
-            archive_pool[today_iso] = headlines
-            archive_pool[today_mmdd] = headlines
-    except Exception as e:
-        print(f"⚠️ 封面生成器调用提示/降级: {e}")
+    # 0.9 为重点要闻生成专属杂志风封面（若上游 agent_reach_editor 已完成当次生成，则跳过重复合成）
+    if not skip_cover_generation:
+        try:
+            from pipeline.cover_generator import generate_covers_for_headlines
+            if headlines:
+                headlines = generate_covers_for_headlines(headlines, date_str=myt_now.strftime("%Y.%m.%d · MYT"))
+                data["headlines"] = headlines
+                archive_pool[today_iso] = headlines
+                archive_pool[today_mmdd] = headlines
+        except Exception as e:
+            print(f"⚠️ 封面生成器调用提示/降级: {e}")
 
     # 1.0 持久化活动归档与智能角标置顶 (data/events_archive.json)
     events_list = sync_events_archive(raw_events, today_iso, archive_file=EVENTS_ARCHIVE_FILE)

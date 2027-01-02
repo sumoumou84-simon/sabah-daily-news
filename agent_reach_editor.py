@@ -461,7 +461,7 @@ def run_pipeline() -> bool:
     try:
         import build_news
         print("\n[+] 正在自动调用 build_news.py 重新编译 index.html...")
-        build_news.generate_index_html()
+        build_news.generate_index_html(skip_cover_generation=True)
         print("🎉 自动化采编与页面构建流程全线顺利告竣！")
     except Exception as e:
         print(f"[-] ⚠️ 调用 build_news 失败: {e}")

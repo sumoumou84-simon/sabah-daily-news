@@ -42,62 +42,240 @@ CATEGORY_BADGE_MAP = {
 def determine_cover_badge(category: str, title: str, detail: str = "") -> str:
     """
     动态读取该条新闻的实际分类或标题地名：
-    - 沙巴本地新闻：根据具体地名显示（如“沙巴 · 山打根”、“沙巴 · 亚庇”、“沙巴 · 斗湖”、“沙巴 · 丹南”等），未指定城市显示“沙巴要闻”；
-    - 全国新闻：如果是雪州显示“雪兰莪 · 全国”，森州显示“森美兰 · 全国”，其他显示“全国要闻”；
-    - 体育新闻：显示“体育焦点”；
-    - 综合新闻：手机/科技显示“科技数码”，水灾/民生显示“大马综合”，其他显示“大马综合”。
+    - 仅根据标题（沙巴板块在标题无地名时才回退扫描正文前 180 字）判断地区胶囊，
+      避免全国综合长报道中顺带提及某州（如“雪兰莪”）时误盖地方徽章。
     """
-    text = f"{title} {detail}".lower()
+    title_l = (title or "").lower()
+    detail_head_l = (detail or "")[:180].lower()
 
-    if category == "sports" or any(k in text for k in [
+    if category == "sports" or any(k in title_l for k in [
         "足球", "u16", "u17", "u18", "u19", "u20", "u23", "青年队", "迎战",
-        "羽球", "羽毛球", "大师赛", "公开赛", "男双", "女双", "混双", "男单", "女单"
+        "羽球", "羽毛球", "大师赛", "公开赛", "男双", "女双", "混双", "男单", "女单", "足总杯", "超级联赛"
     ]):
         return "体育焦点"
     elif category == "national":
-        if "雪州" in text or "雪兰莪" in text:
+        if "雪州" in title_l or "雪兰莪" in title_l:
             return "雪兰莪 · 全国"
-        elif "森州" in text or "森美兰" in text:
+        elif "森州" in title_l or "森美兰" in title_l:
             return "森美兰 · 全国"
-        elif "吉隆坡" in text:
+        elif "吉隆坡" in title_l or "武吉免登" in title_l:
             return "吉隆坡 · 全国"
-        elif "槟城" in text:
+        elif "槟城" in title_l:
             return "槟城 · 全国"
-        elif "柔佛" in text:
+        elif "柔佛" in title_l:
             return "柔佛 · 全国"
-        elif "砂拉越" in text:
+        elif "砂拉越" in title_l:
             return "砂拉越 · 全国"
         return "全国要闻"
     elif category == "general":
-        if any(k in text for k in ["小米", "手机", "数码", "科技", "5g", "芯片", "ai", "智能"]):
+        if any(k in title_l for k in ["小米", "手机", "数码", "科技", "5g", "芯片", "人工智能", "数码产品"]):
             return "科技数码"
-        elif "雪州" in text or "雪兰莪" in text or "水灾" in text:
-            return "大马综合"
         return "大马综合"
     elif category == "sabah":
-        if any(k in text for k in ["山打根", "巴刹", "mps"]):
-            return "沙巴 · 山打根"
-        elif any(k in text for k in ["亚庇", "哥打京那巴鲁", "kk"]):
-            return "沙巴 · 亚庇"
-        elif "斗湖" in text:
-            return "沙巴 · 斗湖"
-        elif "丹南" in text or "rundum" in text:
-            return "沙巴 · 丹南"
-        elif "根地咬" in text:
-            return "沙巴 · 根地咬"
-        elif "仙本那" in text:
-            return "沙巴 · 仙本那"
-        elif "拿笃" in text:
-            return "沙巴 · 拿笃"
-        elif any(k in text for k in ["特鲁必", "特鲁皮德", "telupid"]):
-            return "沙巴 · 特鲁必"
+        for scope_text in (title_l, detail_head_l):
+            if any(k in scope_text for k in ["山打根", "巴刹", "mps", "sim-sim", "森森"]):
+                return "沙巴 · 山打根"
+            elif any(k in scope_text for k in ["亚庇", "哥打京那巴鲁"]):
+                return "沙巴 · 亚庇"
+            elif "斗湖" in scope_text:
+                return "沙巴 · 斗湖"
+            elif "丹南" in scope_text or "rundum" in scope_text:
+                return "沙巴 · 丹南"
+            elif "根地咬" in scope_text:
+                return "沙巴 · 根地咬"
+            elif "仙本那" in scope_text:
+                return "沙巴 · 仙本那"
+            elif "拿笃" in scope_text:
+                return "沙巴 · 拿笃"
+            elif any(k in scope_text for k in ["特鲁必", "特鲁皮德", "telupid"]):
+                return "沙巴 · 特鲁必"
         return "沙巴要闻"
     return "大马综合"
+
+
+# 干扰词/比喻词清洗：在提取配图关键词前先剥离，杜绝误触发舞台、野餐、会议室等场景
+MATCHING_NOISE_PHRASES = [
+    "国际舞台", "世界舞台", "历史舞台", "政治舞台", "经济舞台", "登上舞台", "推向国际舞台",
+    "特别报道", "逐项核实", "深度报道", "综合报道", "快讯",
+    "家庭用户", "居民家庭", "每户家庭",
+    "议员促请", "议员促", "州议员呼吁", "州议员促", "议员呼吁", "受促",
+]
+
+
+def sanitize_text_for_matching(text: str) -> str:
+    """剥离中括号标签、报道套话与比喻性干扰词，降低关键词误触发率"""
+    t = (text or "").lower()
+    t = re.sub(r'\[[^\]]{1,12}\]', ' ', t)
+    for phrase in MATCHING_NOISE_PHRASES:
+        t = t.replace(phrase.lower(), ' ')
+    t = re.sub(r'\s+', ' ', t).strip()
+    return t
+
+
+# 严格主题禁配黑名单：高敏/强特征主题绝不允许落入不相关或冒犯性画面
+FORBIDDEN_SCENE_GUARDRAILS = [
+    {
+        "topic": "讣告与哀悼",
+        "triggers": ["逝世", "去世", "离世", "病逝", "享年", "吊唁", "哀悼", "讣告", "追悼", "丧礼", "遇难", "身亡", "殉职"],
+        "forbidden_patterns": [
+            "stage_singing", "concert", "ballot", "family_in_community_park",
+            "lanterns", "night_market", "soccer", "badminton", "sprinters",
+            "digital_shield", "stock_market", "oil_palm", "local_pasar", "taxis", "officers_inspecting_bus"
+        ],
+    },
+    {
+        "topic": "水灾涨潮与桥面安全",
+        "triggers": ["涨潮", "高潮", "海水淹没", "桥面", "下沉", "水灾", "洪灾", "豪雨", "暴雨", "季候风", "淹水", "水位", "疏散中心", "闪电水灾"],
+        "forbidden_patterns": [
+            "government_council", "roundtable", "handshake", "stage_singing",
+            "ballot", "family_in_community_park", "digital_shield", "stock_market", "medical_staff"
+        ],
+    },
+    {
+        "topic": "电力电费与电网",
+        "triggers": ["电费", "电价", "每度", "燃料调整", "电表", "用电", "停电", "断电", "电网", "电供", "变电站", "电缆", "电塔", "sesb", "tnb", "能源转型"],
+        "forbidden_patterns": [
+            "family_in_community_park", "stage_singing", "ballot", "digital_shield",
+            "local_pasar", "medical_staff", "government_council"
+        ],
+    },
+    {
+        "topic": "供水水务工程",
+        "triggers": ["供水", "水务", "水压", "断水", "制水", "输水管", "储水箱", "水管", "水质", "水槽车", "水务局", "jans", "jabatan air"],
+        "forbidden_patterns": [
+            "government_council", "roundtable", "family_in_community_park",
+            "stage_singing", "ballot", "digital_shield", "medical_staff"
+        ],
+    },
+    {
+        "topic": "铁路快铁与公共交通票价",
+        "triggers": ["klia ekspres", "ekspres", "铁道", "高铁", "列车", "火车", "快铁", "轻快铁", "捷运", "lrt", "mrt", "ktm", "erl", "机场快线", "票价调高", "单程票价"],
+        "forbidden_patterns": [
+            "digital_shield", "ballot", "stage_singing", "family_in_community_park", "medical_staff"
+        ],
+    },
+    {
+        "topic": "国家政策新措施与预算",
+        "triggers": ["新措施", "新政", "财政预算", "预算案", "印花税", "所得税", "税率", "法令生效", "新规"],
+        "forbidden_patterns": [
+            "ballot", "medical_staff", "stage_singing", "family_in_community_park", "local_pasar"
+        ],
+    },
+]
+
+# 通用安全兜底白名单（仅当未命中任何主题规则时使用，严禁随机/按字母序落到投票箱、演唱会、数字盾牌、车祸等强特征画面）
+NEUTRAL_FALLBACK_PATTERNS: Dict[str, List[str]] = {
+    "sabah": [
+        "sabah_state_administrative",
+        "administrative_center_with_econo",
+        "borneo_rainforest_twilight",
+        "rainforest_at_twilight",
+        "drivers_conversing_at_transport_hub",
+    ],
+    "national": [
+        "governmental_pillars_and_modern",
+        "administrative_center_with_econo",
+        "handshake_in_corporate_boardroom",
+        "stock_market_financial_chart",
+    ],
+    "general": [
+        "administrative_center_with_econo",
+        "governmental_pillars_and_modern",
+        "handshake_in_corporate_boardroom",
+        "taxis_lined_up_at_hub",
+        "drivers_conversing_at_transport_hub",
+    ],
+    "sports": [
+        "soccer_match_stadium",
+        "badminton_athlete",
+        "sprinters_bursting",
+    ],
+}
 
 # 全局高优先级标题语义关键词映射规则 (命中时跨全库 assets/bg_pool/** 4 个子文件夹优先检索与抽取)
 GLOBAL_KEYWORD_RULES = [
     # ------------------------------------------------------------------
-    # 优先级 7.0: 金融股市与宏观财经（最高优先级，彻底隔离股市大盘与菜市场巴刹）
+    # 优先级 8.0: 讣告/悼念（绝对最高优先级，庄重自然/纪念建筑意象，绝不配舞台/庆典）
+    # ------------------------------------------------------------------
+    {
+        "name": "讣告悼念纪念",
+        "keywords": [
+            "逝世", "去世", "离世", "病逝", "享年", "吊唁", "哀悼", "讣告",
+            "追悼", "丧礼", "默哀", "悼念"
+        ],
+        "patterns": [
+            "borneo_rainforest_twilight",
+            "rainforest_at_twilight",
+            "governmental_pillars_and_modern",
+            "sabah_state_administrative",
+            "administrative_center_with_econo",
+        ],
+        "priority": 8.0,
+    },
+
+    # ------------------------------------------------------------------
+    # 优先级 7.5: 强视觉专属民生基础设施（电费电网、供水水务、铁路快铁、涨潮木桥/水灾）
+    # ------------------------------------------------------------------
+    {
+        "name": "电费电价与电力电网",
+        "keywords": [
+            "电费", "电价", "每度", "燃料调整", "电表", "用电", "电网", "变电站",
+            "电供", "电力", "断电", "停电", "sesb", "tnb", "能源转型", "电缆",
+            "海底电缆", "东盟电网", "电塔"
+        ],
+        "patterns": [
+            "power_transmission_towers",
+            "power_towers_and_water_infrastru",
+            "utility_workers_maintaining_powe",
+            "utility_workers_managing_power_l",
+            "utility_workers_repairing_power_",
+        ],
+        "priority": 7.5,
+    },
+    {
+        "name": "供水系统与水务工程",
+        "keywords": [
+            "供水", "水务", "水压", "断水", "制水", "输水管", "储水箱", "水管",
+            "水质", "水槽车", "水务局", "jans", "jabatan air", "水务工程"
+        ],
+        "patterns": [
+            "image_20261109_210740",
+            "image_20261109_210654",
+            "power_towers_and_water_infrastru",
+        ],
+        "priority": 7.5,
+    },
+    {
+        "name": "铁路机场快铁与轨道票价",
+        "keywords": [
+            "klia ekspres", "ekspres", "机场快线", "快铁", "轻快铁", "捷运",
+            "铁道", "高铁", "列车", "火车", "lrt", "mrt", "ktm", "erl",
+            "票价调高", "单程票价", "kl sentral"
+        ],
+        "patterns": [
+            "train_and_airplane_crossing_skyline",
+            "train_and_airplane_streaking_sky",
+        ],
+        "priority": 7.5,
+    },
+    {
+        "name": "涨潮水村桥面与海水淹没",
+        "keywords": [
+            "涨潮", "高潮", "潮汐", "海水淹没", "桥面", "甘榜", "sim-sim", "森森",
+            "水上屋", "木桥", "下沉", "海平面", "沿海低洼"
+        ],
+        "patterns": [
+            "image_20261109_210226",
+            "image_20261109_210247",
+            "rainstorm_in_coastal_town",
+            "tropical_rainstorm_in_coastal_town",
+            "image_20261109_210433",
+        ],
+        "priority": 7.5,
+    },
+
+    # ------------------------------------------------------------------
+    # 优先级 7.0: 金融股市、宏观政策新措施与财政税收
     # ------------------------------------------------------------------
     {
         "name": "金融股市大盘经济",
@@ -117,19 +295,33 @@ GLOBAL_KEYWORD_RULES = [
         ],
         "priority": 7.0,
     },
+    {
+        "name": "国家新措施政策预算与税费",
+        "keywords": [
+            "新措施", "新政", "财政预算", "预算案", "印花税", "所得税", "税率",
+            "税收", "财政", "公账会", "拨款", "州收入", "国库", "储备金",
+            "突破30亿", "收入突破", "超出原定目标", "经贸", "经济增长"
+        ],
+        "patterns": [
+            "governmental_pillars_and_modern",
+            "administrative_center_with_econo",
+            "stock_market_financial_chart",
+            "handshake_in_corporate_boardroom",
+        ],
+        "priority": 6.8,
+    },
 
     # ------------------------------------------------------------------
-    # 优先级 6.0: 专项高频场景精准隔离（足球、羽球、政务会议、巴刹市集、文化舞台）
+    # 优先级 6.0: 专项高频场景精准隔离（足球、羽球、开学教育、航空直航、政务会议、巴刹、歌唱演出）
     # ------------------------------------------------------------------
-    # 0.01 足球赛事与国家队比赛 (最高优先级：U16/关岛/亚少杯/足球/马来虎/胜关岛/进球 -> Soccer_match_stadium / Soccer_youth / Football_match)
     {
         "name": "足球赛事运动",
         "keywords": [
             "足球", "u16", "u17", "u18", "u19", "u20", "u23", "青年队", "迎战", "关岛", "大胜", "亚少杯", "亚青赛",
             "亚洲杯", "世界杯", "世预赛", "超级联赛", "联赛", "进球", "球赛", "胜关岛",
-            "国足", "马来虎", "射门", "点球", "角球", "足总", "足协", "超级联赛",
+            "国足", "马来虎", "射门", "点球", "角球", "足总", "足总杯", "足协",
             "足球赛", "绿茵", "球星", "前锋", "后卫", "门将", "英超", "欧冠",
-            "西甲", "德甲", "意甲", "法甲", "sabah fc"
+            "西甲", "德甲", "意甲", "法甲", "sabah fc", "jdt", "kuching city"
         ],
         "patterns": [
             "soccer_match_stadium_green_pitch",
@@ -139,28 +331,43 @@ GLOBAL_KEYWORD_RULES = [
             "soccer_player_executing_volley_kick",
             "soccer_player"
         ],
-        "priority": 6.0,
+        "priority": 6.5,
     },
-    # 0.02 羽球大师赛与世界锦标赛 (最高优先级：羽球/羽毛球/跳杀/大师赛/公开赛/男双/混双/男单/李梓嘉 -> Badminton_athlete / Jumping_smash)
     {
         "name": "羽球赛事运动",
         "keywords": [
-            "羽球", "羽毛球", "钦庆", "世界排名", "跃升", "连夺两冠", "大师赛", "公开赛",
+            "羽球", "羽毛球", "bam", "bwf", "钦庆", "世界排名", "跃升", "连夺两冠", "大师赛", "公开赛",
             "总决赛", "赖沛君", "许邦荣", "男双", "混双", "女双", "男单", "女单",
             "双打", "单打", "李梓嘉", "谢定峰", "苏伟译", "跳杀", "汤杯", "尤杯",
-            "苏迪曼杯", "全英赛", "世锦赛", "大马混双", "大马男双", "大马女双"
+            "苏迪曼杯", "全英赛", "世锦赛", "大马混双", "大马男双", "大马女双", "羽总"
         ],
         "patterns": ["badminton_athlete", "athlete_performing_jumping_smash"],
-        "priority": 6.0,
+        "priority": 6.5,
     },
-    # 0.03 政务会议与官方商讨 (最高优先级：开会/商讨/会晤/对话/州议员/市议会/局长 -> Government_council / Official_state_assembly / Roundtable)
+    {
+        "name": "学校教育与开学援助",
+        "keywords": [
+            "开学", "开学援助金", "学校", "学生", "教师", "华校", "独中",
+            "教育部", "spm", "校舍", "校园", "升学"
+        ],
+        "patterns": ["students_raising_hands_in_classroom"],
+        "priority": 6.2,
+    },
+    {
+        "name": "机场航空与直航航线",
+        "keywords": [
+            "直航", "直飞", "航线", "航空", "航班", "机票", "亚航", "airasia",
+            "机场", "客机", "民航", "搭客大厦", "跑道", "机舱", "停机坪"
+        ],
+        "patterns": ["airplane_taxiing_at_airport_term", "airplane_taxiing_on_airport_runway", "airplane_taxiing"],
+        "priority": 6.2,
+    },
     {
         "name": "政务会议官方商讨",
         "keywords": [
-            "开会", "商讨", "工作会议", "协调会", "会晤", "对话", "州议员", "市议会",
-            "议员", "局长", "部门会议", "圆桌会议", "座谈会", "官访", "汇报会",
-            "政务会议", "联席会议", "闭门会议", "内阁会议", "双边会谈", "交涉",
-            "接见", "拜会", "常月会议", "例常会议", "市长"
+            "开会", "工作会议", "协调会", "会晤", "对话会", "圆桌会议", "座谈会",
+            "官访", "汇报会", "政务会议", "联席会议", "闭门会议", "内阁会议",
+            "双边会谈", "拜会", "常月会议", "例常会议", "防灾会议", "召开会议"
         ],
         "patterns": [
             "government_council_roundtable_meeting",
@@ -172,7 +379,6 @@ GLOBAL_KEYWORD_RULES = [
         ],
         "priority": 6.0,
     },
-    # 0.04 巴刹集市与民生小贩 (最高优先级：巴刹/pasar/小贩/金凤市场/中央巴刹/早市/菜市场/湿巴刹，严格剔除泛化词“市场”)
     {
         "name": "巴刹集市社区小贩",
         "keywords": [
@@ -190,14 +396,11 @@ GLOBAL_KEYWORD_RULES = [
         ],
         "priority": 6.0,
     },
-    # 0.05 歌唱比赛与舞台庆典 (最高优先级：歌唱赛/比赛/选拔/舞台/晚会/演出/庆典/文化节/评审 -> Cultural_singing_contest / Stage_vocal / Musical_stage)
     {
-        "name": "歌唱比赛舞台庆典",
+        "name": "歌唱演出舞台文艺",
         "keywords": [
-            "歌唱赛", "歌唱", "比赛", "选拔", "金杯赛", "舞台", "晚会", "演出",
-            "庆典", "文化节", "评审", "音乐会", "汇演", "文艺", "歌手", "才艺",
-            "舞蹈", "合唱", "朗诵", "青年会", "客家青年", "颁奖礼", "晚宴",
-            "周年庆", "联欢会", "戏剧", "文娱"
+            "歌唱赛", "歌唱", "歌唱选拔", "金杯赛", "演唱会", "歌手", "音乐会",
+            "汇演", "文艺晚会", "合唱", "声乐", "才艺赛", "乐队演出"
         ],
         "patterns": [
             "stage_singing_contest_performance",
@@ -207,85 +410,81 @@ GLOBAL_KEYWORD_RULES = [
         ],
         "priority": 6.0,
     },
+    {
+        "name": "城市游行封路与夜间庆典灯光",
+        "keywords": [
+            "新年游行", "游行", "花车", "城市灯光", "灯光秀", "倒数", "封路",
+            "武吉免登", "跨年", "烟花"
+        ],
+        "patterns": [
+            "lanterns_glowing_at_night_market",
+            "night_market_street_illustration",
+            "train_and_airplane_streaking_sky",
+            "taxis_lined_up_at_hub",
+        ],
+        "priority": 5.8,
+    },
 
     # ------------------------------------------------------------------
-    # 优先级 5.0: 司法反贪、治安排爆、道路基建、公用设施、水患与生态
+    # 优先级 5.0: 司法反贪、治安排爆、道路基建、暴雨灾害与生态
     # ------------------------------------------------------------------
-    # 0.1 智能手机与数码科技
     {
         "name": "智能手机数码科技",
-        "keywords": ["小米", "手机", "数码", "开卖", "发布", "xiaomi", "apple", "5g", "芯片", "数码产品", "智能设备", "电子产品", "ai", "人工智能", "科技"],
+        "keywords": ["小米", "手机", "数码", "xiaomi", "apple", "5g", "芯片", "数码产品", "智能设备", "电子产品", "人工智能"],
         "patterns": ["digital_shield_and_circuit_nodes", "golden_digital_shield"],
         "priority": 5.0,
     },
-    # 0.2 司法审判与法庭反贪
     {
         "name": "法庭司法反贪",
         "keywords": [
             "法庭", "审讯", "反贪", "控状", "司法", "法院", "审理", "判决", "上诉", "律师",
-            "提控", "官司", "法官", "合议庭", "净税收", "判刑", "入狱", "坐牢", "判监", "煽动", "控告", "起诉", "罪名", "定罪"
+            "提控", "官司", "法官", "合议庭", "净税收", "判刑", "入狱", "坐牢", "判监", "煽动", "控告", "起诉", "罪名", "定罪", "法令"
         ],
         "patterns": ["golden_scales_and_gavel", "golden_scales_of_justice", "golden_scales"],
         "priority": 5.0,
     },
-    # 0.3 财政税收与政府经济预算
-    {
-        "name": "财政税收经济预算",
-        "keywords": ["财政", "突破30亿", "收入突破", "税收", "预算", "超出原定目标", "超额", "公账会", "拨款", "州收入", "国库", "储备金", "投资额", "经贸", "经济增长"],
-        "patterns": ["administrative_center_with_econo", "governmental_pillars", "handshake_in_corporate_boardroom"],
-        "priority": 5.0,
-    },
-    # 0.4 历史路线与自然生态景观
     {
         "name": "历史路线自然生态",
         "keywords": [
-            "丹南", "rundum", "历史路线", "修复", "景观", "自然景观", "历史与自然",
-            "雨林", "热带雨林", "观鸟", "犀鸟", "生态", "神山", "森林", "野生动物", "动植物",
+            "丹南", "rundum", "历史路线", "自然景观", "历史与自然",
+            "雨林", "热带雨林", "观鸟", "犀鸟", "生态", "神山", "森林", "林业", "野生动物", "动植物",
             "大象", "象群", "野象", "特鲁必", "特鲁皮德"
         ],
         "patterns": ["borneo_rainforest", "rainforest_at_twilight", "rhinoceros_hornbill"],
         "priority": 5.0,
     },
-    # 0.5 暴雨气象与水灾救援
     {
         "name": "暴雨气象水灾",
         "keywords": [
-            "水灾", "灾黎", "灾民", "水位", "淹水", "救援单位", "避难中心", "暴雨", "洪灾", "积水",
+            "水灾", "灾黎", "灾民", "水位", "淹水", "救援单位", "避难中心", "疏散中心", "暴雨", "洪灾", "积水",
             "季候风", "风潮", "气象", "救援艇", "救援船", "海浪", "雷暴", "豪雨", "强风", "狂风",
             "恶劣天气", "降雨", "气象局", "警报"
         ],
-        "patterns": ["tropical_rainstorm", "rainstorm", "rescue-boat", "image_20261109_210317", "image_20261109_210433", "image_20261109_210247"],
-        "priority": 5.0,
+        "patterns": ["tropical_rainstorm", "rainstorm", "rescue-boat", "image_20261109_210317", "image_20261109_210433", "image_20261109_210247", "image_20261109_210226"],
+        "priority": 5.5,
     },
-    # 0.6 未爆弹与现场排爆警戒
     {
         "name": "未爆弹与现场排爆警戒",
-        "keywords": ["未爆弹", "销毁", "千磅", "两枚", "炸弹", "排爆", "爆炸物", "警戒", "弹头", "空投炸弹"],
+        "keywords": ["未爆弹", "销毁", "千磅", "两枚", "炸弹", "排爆", "爆炸物", "弹头", "空投炸弹"],
         "patterns": ["officers_inspecting_bus_at_check"],
         "priority": 5.0,
     },
-    # 0.7 警方斗殴缉捕治安
     {
         "name": "警方斗殴缉捕治安",
-        "keywords": ["两派人马", "斗殴", "警方", "逮捕", "防暴", "伤亡", "命案", "嫌犯", "扣留", "打架", "械斗", "追捕", "落网", "扫荡", "突击", "盘查", "搜查", "抓捕", "警区", "联合行动"],
+        "keywords": [
+            "两派人马", "斗殴", "警方", "逮捕", "再拘", "拘捕", "贩毒", "毒品", "涉毒", "缉毒",
+            "防暴", "伤亡", "命案", "嫌犯", "扣留", "打架", "械斗", "追捕", "落网", "扫荡",
+            "突击", "盘查", "搜查", "抓捕", "警区", "联合行动"
+        ],
         "patterns": ["investigators_outside_tropical", "investigators_at_tropical_villa"],
-        "priority": 5.0,
+        "priority": 5.5,
     },
-    # 0.8 道路基建工程与泛婆大道 (限定公路/桥梁/修路工程，杜绝吞并市场改造)
     {
         "name": "道路基建工程",
-        "keywords": ["泛婆大道", "泛婆", "调查泛婆", "公路工程", "大道工程", "修路", "铺路", "大桥工程", "路段维修", "公路建设", "高架桥工程", "桥梁建设"],
+        "keywords": ["泛婆大道", "泛婆", "调查泛婆", "公路工程", "大道工程", "修路", "铺路", "大桥工程", "路段维修", "公路建设", "高架桥工程", "桥梁建设", "山坡修复"],
         "patterns": ["engineers_overlooking_highway", "drivers_conversing_at_transport_hub"],
         "priority": 5.0,
     },
-    # 0.9 电网电缆与水务抢修公用设施
-    {
-        "name": "公用事业抢修",
-        "keywords": ["海底电缆", "铺设", "电缆", "东盟电网", "互联", "电网", "变电站", "电供", "供水", "水槽车", "电力", "断电", "停水", "sesb", "水务局", "jans", "抢修", "检修", "电塔"],
-        "patterns": ["power_towers_and_water_infrastru", "power_transmission_towers", "utility_workers", "image_20261109_210654", "image_20261109_210740"],
-        "priority": 5.0,
-    },
-    # 0.10 田径短跑运动
     {
         "name": "田径短跑",
         "keywords": ["田径", "短跑", "起跑", "飞人", "金牌", "健儿", "跨栏", "百米", "接力", "短跑好手"],
@@ -294,102 +493,77 @@ GLOBAL_KEYWORD_RULES = [
     },
 
     # ------------------------------------------------------------------
-    # 优先级 4.0: 外交商贸、内阁政局要闻
+    # 优先级 4.0: 外交商贸、国家旅游启动与内阁政局要闻
     # ------------------------------------------------------------------
-    # 1.1 外交伙伴与战略经贸
     {
         "name": "外交经贸伙伴",
-        "keywords": ["马法", "战略伙伴", "稀土", "出口管制", "放宽", "外交", "双边", "建交", "备忘录", "mou", "签约"],
+        "keywords": ["马法", "战略伙伴", "稀土", "出口管制", "放宽", "外交", "双边", "建交", "备忘录", "mou", "签约", "商业合作"],
         "patterns": ["handshake_in_corporate_boardroom", "governmental_pillars"],
-        "priority": 4.0,
+        "priority": 4.5,
     },
-    # 1.2 内阁改组与政局要闻
+    {
+        "name": "国家旅游年与地标推广",
+        "keywords": ["visit malaysia", "visit sabah", "旅游年", "旅游推广", "大马旅游"],
+        "patterns": ["train_and_airplane_streaking_sky", "administrative_center_with_econo", "governmental_pillars_and_modern"],
+        "priority": 4.5,
+    },
     {
         "name": "内阁政局要闻",
-        "keywords": ["安华", "政府稳固", "改组内阁", "内阁", "大臣", "辞职信", "御准", "生效", "首长", "首相", "国会", "州务大臣", "竞选", "助选", "政党", "部长", "州政府", "议席", "解散国会", "提前解散", "执政", "希盟", "国盟", "国阵", "沙盟"],
-        "patterns": ["governmental_pillars", "golden_scales", "handshake_in_corporate_boardroom", "administrative_center", "sabah_state_administrative"],
+        "keywords": ["安华", "政府稳固", "改组内阁", "内阁", "大臣", "辞职信", "御准", "首长", "首相", "国会", "州务大臣", "竞选", "助选", "政党", "部长", "州政府", "议席", "解散国会", "提前解散", "执政", "希盟", "国盟", "国阵", "沙盟"],
+        "patterns": ["governmental_pillars", "administrative_center", "sabah_state_administrative", "handshake_in_corporate_boardroom", "golden_scales"],
         "priority": 4.0,
     },
 
     # ------------------------------------------------------------------
-    # 优先级 3.0: 选举、海事、民生福利、医疗、教育、农业、航空、交通事故等
+    # 优先级 3.0: 选举、海事、民生福利、医疗、农业、交通事故、网络安全、海洋
     # ------------------------------------------------------------------
-    # 2.1 选举投票与选情
     {
         "name": "选举投票与选情",
         "keywords": ["州选", "大选", "补选", "投票", "选民", "选委会", "胜选", "席位"],
         "patterns": ["ballots_cast_in_ballot_box", "casting_ballot_in_civic_hall"],
-        "priority": 3.0,
+        "priority": 4.0,
     },
-    # 2.2 海上搜救与海事执法
     {
         "name": "海上搜救与海事执法",
         "keywords": ["失踪", "寻人", "搜救", "海警", "水警", "海上", "海域", "渔船", "溺水", "巡逻艇", "截查", "走私", "偷渡"],
         "patterns": ["maritime_patrol_boat", "patrol_boat_scanning"],
-        "priority": 3.0,
+        "priority": 4.0,
     },
-    # 2.3 民生福利与社区家庭
     {
         "name": "民生福利与社区家庭",
-        "keywords": ["福利", "主妇", "妇女", "援助金", "津贴", "民生", "社区", "家庭", "亲子", "公园"],
+        "keywords": ["福利", "主妇", "妇女", "弱势群体", "援助金", "津贴", "社区", "亲子", "公园"],
         "patterns": ["family_in_community_park"],
         "priority": 3.0,
     },
-    # 2.4 医疗卫生与医院
     {
         "name": "医疗卫生与医院",
         "keywords": ["医院", "医疗", "医生", "卫生部", "病患", "诊所", "疫苗", "骨痛热症"],
         "patterns": ["medical_staff_reviewing_digital"],
-        "priority": 3.0,
+        "priority": 3.5,
     },
-    # 2.5 学校教育与校园
-    {
-        "name": "学校教育与校园",
-        "keywords": ["学校", "学生", "教师", "华校", "独中", "教育部", "SPM", "spm", "校舍"],
-        "patterns": ["students_raising_hands_in_classroom"],
-        "priority": 3.0,
-    },
-    # 2.6 油棕种植与农业
     {
         "name": "油棕种植与农业",
-        "keywords": ["油棕", "棕油", "种植", "农业", "农民", "原产品", "出口", "园丘"],
+        "keywords": ["油棕", "棕油", "种植", "农业", "农民", "原产品", "园丘"],
         "patterns": ["oil_palm_plantation", "sabah_oil_palm_plantation"],
-        "priority": 3.0,
+        "priority": 3.5,
     },
-    # 2.7 机场航空与航线
-    {
-        "name": "机场航空与旅游",
-        "keywords": ["机场", "航班", "直飞", "航线", "航空", "客机", "民航", "搭客大厦", "跑道", "机舱", "停机坪"],
-        "patterns": ["airplane_taxiing"],
-        "priority": 3.0,
-    },
-    # 2.8 陆路交通与事故 (精准限定长巴/路障/车祸事故，避免误判政务开会)
     {
         "name": "陆路交通与事故",
         "keywords": ["车祸", "碰撞", "路障", "查大巴", "长巴取缔", "截查长巴", "德士违规", "客货车事故", "翻车", "追尾", "交通违规", "交警执勤", "路检", "长巴", "德士"],
-        "patterns": ["officers_inspecting_bus", "taxis_lined_up", "drivers_conversing"],
-        "priority": 3.0,
+        "patterns": ["officers_inspecting_bus", "image_20261109_205524", "image_20261109_205602", "image_20261109_205757", "taxis_lined_up", "drivers_conversing"],
+        "priority": 3.5,
     },
-    # 2.9 铁道高铁与火车
-    {
-        "name": "铁道列车交通",
-        "keywords": ["铁道", "高铁", "列车", "火车"],
-        "patterns": ["train_and_airplane"],
-        "priority": 3.0,
-    },
-    # 2.10 网络安全与数字科技
     {
         "name": "网络科技安全",
-        "keywords": ["诈骗", "黑客", "网络安全", "数字", "科技", "防骗", "电诈", "人工智能", "信息安全", "科技教育"],
+        "keywords": ["诈骗", "黑客", "网络安全", "防骗", "电诈", "网络犯罪", "信息安全", "科技教育"],
         "patterns": ["digital_shield", "golden_digital_shield"],
-        "priority": 3.0,
+        "priority": 3.5,
     },
-    # 2.11 海洋海岛与珊瑚潜水
     {
-        "name": "海洋海岛潜水",
-        "keywords": ["海洋", "潜水", "珊瑚", "海龟", "仙本那", "海岛", "浮潜", "海洋公园"],
+        "name": "海洋海岛与珊瑚潜水",
+        "keywords": ["海洋", "潜水", "珊瑚", "海龟", "海岛", "浮潜", "海洋公园"],
         "patterns": ["underwater_coral_reef", "split_ocean_coral_reef"],
-        "priority": 3.0,
+        "priority": 3.5,
     },
 ]
 
@@ -530,22 +704,32 @@ class CoverGenerator:
                 self.pool_map[cat] = sorted_imgs
                 self.all_images.extend(sorted_imgs)
 
+    def _get_forbidden_patterns(self, clean_title: str, clean_detail_head: str) -> Set[str]:
+        """根据标题（及正文首段）高敏主题返回绝对禁止匹配的底图前缀/模式集合"""
+        forbidden: Set[str] = set()
+        for guard in FORBIDDEN_SCENE_GUARDRAILS:
+            if any(t in clean_title for t in guard["triggers"]) or any(t in clean_detail_head for t in guard["triggers"]):
+                for pat in guard["forbidden_patterns"]:
+                    forbidden.add(pat.lower())
+        return forbidden
+
     def select_background(self, category: str, title: str, detail: str = "") -> Path:
         """
-        全局标题语义关键词优先匹配（跨全部 4 个子文件夹检索）：
-        1. 优先扫描全局高优先级关键词映射规则：
-           若标题（或详情）命中特定高优先级关键词，在全库 (assets/bg_pool/**) 未使用的底图中挑选最契合的底图；
-        2. 若未命中全局高优先级关键词，才回退到当前板块子目录 (assets/bg_pool/<category>/) 中抽取未用底图；
-        3. 维护已用集合，确保同一日内 12~15 条新闻绝不重复使用同一张底图；
-        4. 终极兜底确保绝不空缺报错。
+        严格主题-视觉映射引擎（禁止通用/随机错配）：
+        1. 先清洗标题与正文首段中的干扰词/比喻词（如“国际舞台”、“家庭用户”、“议员促”）；
+        2. 触发高敏主题禁配黑名单（如讣告禁配舞台、涨潮禁配会议室、电费禁配野餐、铁路禁配盾牌）；
+        3. 第一阶段仅按清洗后的【标题】做全局语义精准匹配，避免长报道正文旁支词劫持配图；
+        4. 第二阶段仅在标题无命中时，才回退到正文前 220 字做辅助匹配；
+        5. 第三阶段使用中性编辑白名单兜底（严禁按字母序落入投票箱/数字盾牌/演唱会等强特征图）；
+        6. 全程保证同日 12~15 条新闻零撞图。
         """
-        search_title = title.lower()
-        search_detail = detail.lower()
+        search_title = sanitize_text_for_matching(title)
+        search_detail_head = sanitize_text_for_matching((detail or "")[:220])
 
         # 体育类关键词自动将归类修正为 sports
         is_sports_topic = any(kw in search_title for kw in [
             "足球", "u16", "u17", "u18", "u19", "u20", "u23", "青年队", "迎战", "球赛",
-            "进球", "羽球", "羽毛球", "大师赛", "公开赛", "男双", "女双", "混双", "男单", "女单", "友谊赛"
+            "进球", "羽球", "羽毛球", "大师赛", "公开赛", "男双", "女双", "混双", "男单", "女单", "友谊赛", "足总杯", "超级联赛"
         ])
         if is_sports_topic:
             category = "sports"
@@ -556,72 +740,98 @@ class CoverGenerator:
             if not available_pool:
                 available_pool = self.pool_map.get("sports", [])
         else:
-            # 非体育新闻：彻底排除 sports 目录
             available_pool = [img for img in self.all_images if img.parent.name != "sports" and img.name not in self.used_images_today]
             if category == "national":
-                # 全国新闻：排除包含 sabah_ 或 borneo_ 的沙巴本土专有底图
                 available_pool = [img for img in available_pool if not (img.name.lower().startswith("sabah_") or img.name.lower().startswith("borneo_"))]
 
+        # 应用主题禁配护栏（从候选池中硬剔除不合规底图）
+        forbidden_pats = self._get_forbidden_patterns(search_title, search_detail_head)
+        if forbidden_pats:
+            guarded_pool = [
+                img for img in available_pool
+                if not any(fp in img.name.lower() for fp in forbidden_pats)
+            ]
+            if guarded_pool:
+                available_pool = guarded_pool
+
+        def _score_against_text(text_to_match: str, use_priority: bool) -> Optional[Path]:
+            best_cand: Optional[Path] = None
+            best_score = 0.0
+            for rule in GLOBAL_KEYWORD_RULES:
+                hits = sum(1 for kw in rule["keywords"] if kw.lower() in text_to_match)
+                if hits == 0:
+                    continue
+                priority = rule.get("priority", 1.0) if use_priority else min(rule.get("priority", 1.0), 4.0)
+                rule_weight = (hits * 10.0) * priority
+                patterns = rule["patterns"]
+                for img in available_pool:
+                    fname_lower = img.name.lower()
+                    for pat_idx, pat in enumerate(patterns):
+                        pat_lower = pat.lower()
+                        if pat_lower in fname_lower:
+                            pat_rank_bonus = (len(patterns) - pat_idx) * 8.0
+                            score = (rule_weight * 10.0) + pat_rank_bonus
+                            if fname_lower.startswith(pat_lower):
+                                score += 6.0
+                            if img.parent.name == category:
+                                score += 12.0
+                            if score > best_score:
+                                best_score = score
+                                best_cand = img
+            return best_cand
+
         # ------------------------------------------------------------------
-        # 步骤 1: 全局高优先级标题语义关键词匹配
+        # 步骤 1: 标题优先精准匹配（绝不被正文旁支词劫持）
         # ------------------------------------------------------------------
-        best_candidate: Optional[Path] = None
-        best_rule_score = 0
+        best_candidate = _score_against_text(search_title, use_priority=True)
 
-        for rule in GLOBAL_KEYWORD_RULES:
-            # 计算命中数：标题命中权重为 10，详情为 1
-            title_hits = sum(1 for kw in rule["keywords"] if kw.lower() in search_title)
-            detail_hits = sum(1 for kw in rule["keywords"] if kw.lower() in search_detail)
-
-            if title_hits == 0 and detail_hits == 0:
-                continue
-
-            # 只有标题实际命中高优先级关键词时，才享受高优先级权重加成；
-            # 若仅详情偶发提及而标题未命中，降为常态权重 1.0，避免正文旁支细节抢占稀缺底图
-            priority = rule.get("priority", 1.0) if title_hits > 0 else 1.0
-            rule_weight = ((title_hits * 10) + detail_hits) * priority
-            patterns = rule["patterns"]
-
-            for img in available_pool:
-                fname_lower = img.name.lower()
-                for pat_idx, pat in enumerate(patterns):
-                    pat_lower = pat.lower()
-                    if pat_lower in fname_lower:
-                        # 模式顺序加权：排在前面的优先底图模式获得更高分数
-                        pat_rank_bonus = (len(patterns) - pat_idx) * 5
-                        score = (rule_weight * 10) + pat_rank_bonus
-                        if fname_lower.startswith(pat_lower):
-                            score += 5
-                        # 如果底图所属目录与当前分类一致，给予加分，优先同板块底图
-                        if img.parent.name == category:
-                            score += 15
-                        if score > best_rule_score:
-                            best_rule_score = score
-                            best_candidate = img
+        # ------------------------------------------------------------------
+        # 步骤 2: 标题无命中时，才回退到正文前 220 字做辅助匹配
+        # ------------------------------------------------------------------
+        if best_candidate is None and search_detail_head:
+            best_candidate = _score_against_text(search_detail_head, use_priority=False)
 
         if best_candidate is not None:
             self.used_images_today.add(best_candidate.name)
             return best_candidate
 
         # ------------------------------------------------------------------
-        # 步骤 2: 回退规则 - 未命中高优先级关键词，回退到对应板块文件夹抽取未用底图
+        # 步骤 3: 中性白名单安全兜底（禁止随机/字母序落到投票箱、演唱会、数字盾牌等）
         # ------------------------------------------------------------------
         cat = category if category in self.pool_map else "general"
+        neutral_pats = NEUTRAL_FALLBACK_PATTERNS.get(cat, NEUTRAL_FALLBACK_PATTERNS["general"])
+        for npat in neutral_pats:
+            for img in available_pool:
+                if npat in img.name.lower():
+                    self.used_images_today.add(img.name)
+                    return img
+
+        # 跨板块中性兜底（非体育）
+        if cat != "sports":
+            all_neutral = (
+                NEUTRAL_FALLBACK_PATTERNS["national"]
+                + NEUTRAL_FALLBACK_PATTERNS["general"]
+                + NEUTRAL_FALLBACK_PATTERNS["sabah"]
+            )
+            for npat in all_neutral:
+                for img in available_pool:
+                    if npat in img.name.lower():
+                        self.used_images_today.add(img.name)
+                        return img
+
+        # 极端兜底：从剩余合规池中剔除强特征误配底图后选择
         cat_unused = [img for img in available_pool if img.parent.name == cat]
-
-        # 过滤高度专用的具象底图（客机、海警巡逻艇、海洋珊瑚等），确保兜底使用稳健中性的政务/交通/社区插画
-        specific_prefixes = ("airplane_", "maritime_patrol_boat", "patrol_boat", "split_ocean", "underwater_coral")
-        generic_cat_unused = [img for img in cat_unused if not img.name.lower().startswith(specific_prefixes)]
-        if generic_cat_unused:
-            cat_unused = generic_cat_unused
-
-        if not cat_unused:
-            # 当前板块已用尽，从候选池其他合规底图中找
-            cat_unused = available_pool
-
-        if not cat_unused:
-            # 极端兜底：全部用尽，从板块全量中允许复用
-            cat_unused = self.pool_map.get(cat, []) or self.all_images
+        hyper_specific_prefixes = (
+            "airplane_", "maritime_patrol_boat", "patrol_boat", "split_ocean", "underwater_coral",
+            "ballots_cast", "casting_ballot", "stage_singing", "digital_shield", "golden_digital_shield",
+            "medical_staff", "students_raising_hands", "family_in_community_park",
+            "local_pasar", "oil_palm", "sabah_oil_palm", "rhinoceros_hornbill", "image_20261109_205"
+        )
+        safe_unused = [img for img in cat_unused if not img.name.lower().startswith(hyper_specific_prefixes)]
+        if safe_unused:
+            cat_unused = safe_unused
+        elif not cat_unused:
+            cat_unused = available_pool or self.pool_map.get(cat, []) or self.all_images
 
         if not cat_unused:
             raise FileNotFoundError(f"底图库 assets/bg_pool/ 中没有可用图片！请先运行 scripts/import_bg_pool.py。")
@@ -640,18 +850,30 @@ class CoverGenerator:
         if (bbox[2] - bbox[0]) <= max_width:
             return [clean_text]
 
-        # 拆分为 2 行
+        # 拆分为 2 行：优先在中文标点（，：；、—）处折行，其次才考虑空格（避免拆开“1 月”、“2027 年”等数字+单位组合）
         total_len = len(clean_text)
         mid = total_len // 2
-        # 寻找标点或空格作为优先折行点
         break_point = mid
-        for offset in range(total_len // 4):
+        punct_found = False
+        for offset in range(max(1, total_len // 3)):
             for cand in [mid - offset, mid + offset]:
-                if 0 < cand < total_len and clean_text[cand] in ["，", "、", " ", "：", "；", "—", "-"]:
-                    break_point = cand + (0 if clean_text[cand] == " " else 1)
+                if 0 < cand < total_len - 1 and clean_text[cand] in ["，", "：", "；", "、", "—"]:
+                    break_point = cand + 1
+                    punct_found = True
                     break
-            if break_point != mid:
+            if punct_found:
                 break
+        if not punct_found:
+            for offset in range(max(1, total_len // 4)):
+                for cand in [mid - offset, mid + offset]:
+                    if 0 < cand < total_len - 1 and clean_text[cand] in [" ", "-"]:
+                        # 避免在数字与中文时间/量词（如 1 月、2027 年、10 项）之间断行
+                        if clean_text[cand] == " " and clean_text[cand - 1].isdigit() and clean_text[cand + 1] in "年月日项人名条度仙":
+                            continue
+                        break_point = cand + (0 if clean_text[cand] == " " else 1)
+                        break
+                if break_point != mid:
+                    break
 
         line1 = clean_text[:break_point].strip()
         line2 = clean_text[break_point:].strip()
